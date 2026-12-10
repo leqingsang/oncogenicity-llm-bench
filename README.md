@@ -1,4 +1,4 @@
-# pathogenicity-llm-bench
+# oncogenicity-llm-bench
 
 Benchmarking large language models (LLMs) for somatic variant pathogenicity classification in cancer.
 

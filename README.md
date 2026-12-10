@@ -1,12 +1,12 @@
 # oncogenicity-llm-bench
 
-Benchmarking large language models (LLMs) for somatic variant pathogenicity classification in cancer.
+Benchmarking large language models (LLMs) for somatic variant oncogenicity classification in cancer.
 
 ## Overview
 
 This repository contains the evaluation pipeline, prompt templates, benchmark dataset metadata, and statistical analysis scripts accompanying the study:
 
-> **Benchmarking large language models for classifying the pathogenicity of somatic variants in cancer**  
+> **Benchmarking large language models for classifying the oncogenicity of somatic variants in cancer**  
 > Leqing Sang, Yunjin Wang, Yifeng Jiao, Sha Liu, Zhenzhen Niu, Tian Tang, Li Guo, and Ying Yu
 
 We systematically evaluate **12 LLMs** spanning three functional categories across **840 curated somatic cancer variants** under the ClinGen/CGC/VICC standard operating procedure (SOP) framework:
@@ -24,7 +24,7 @@ We systematically evaluate **12 LLMs** spanning three functional categories acro
 ## Repository Structure
 
 ```text
-pathogenicity-llm-bench/
+oncogenicity-llm-bench/
 ├── data/                   # Input variant lists and ground-truth labels
 ├── prompts/                # Standardized Basic and ClinGen/CGC/VICC SOP prompt templates
 ├── scripts/

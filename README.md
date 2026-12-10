@@ -1,6 +1,6 @@
 # oncogenicity-llm-bench
 
-Benchmarking large language models (LLMs) for somatic variant oncogenicity classification in cancer.
+Benchmarking large language models for classifying the oncogenicity of cancer somatic variants
 
 ## Overview
 

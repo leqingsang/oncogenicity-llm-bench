@@ -1,0 +1,1251 @@
+"dataset","model","prompt","reference","predicted","Freq"
+"clinvar","biomedlm","basic","Oncogenic","Oncogenic",22
+"clinvar","biomedlm","basic","Likely Oncogenic","Oncogenic",50
+"clinvar","biomedlm","basic","VUS","Oncogenic",35
+"clinvar","biomedlm","basic","Likely Benign","Oncogenic",2
+"clinvar","biomedlm","basic","Benign","Oncogenic",0
+"clinvar","biomedlm","basic","Oncogenic","Likely Oncogenic",0
+"clinvar","biomedlm","basic","Likely Oncogenic","Likely Oncogenic",0
+"clinvar","biomedlm","basic","VUS","Likely Oncogenic",0
+"clinvar","biomedlm","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","biomedlm","basic","Benign","Likely Oncogenic",0
+"clinvar","biomedlm","basic","Oncogenic","VUS",0
+"clinvar","biomedlm","basic","Likely Oncogenic","VUS",0
+"clinvar","biomedlm","basic","VUS","VUS",0
+"clinvar","biomedlm","basic","Likely Benign","VUS",0
+"clinvar","biomedlm","basic","Benign","VUS",0
+"clinvar","biomedlm","basic","Oncogenic","Likely Benign",0
+"clinvar","biomedlm","basic","Likely Oncogenic","Likely Benign",1
+"clinvar","biomedlm","basic","VUS","Likely Benign",0
+"clinvar","biomedlm","basic","Likely Benign","Likely Benign",0
+"clinvar","biomedlm","basic","Benign","Likely Benign",0
+"clinvar","biomedlm","basic","Oncogenic","Benign",5
+"clinvar","biomedlm","basic","Likely Oncogenic","Benign",12
+"clinvar","biomedlm","basic","VUS","Benign",7
+"clinvar","biomedlm","basic","Likely Benign","Benign",0
+"clinvar","biomedlm","basic","Benign","Benign",0
+"expert","biomedlm","basic","Oncogenic","Oncogenic",18
+"expert","biomedlm","basic","Likely Oncogenic","Oncogenic",22
+"expert","biomedlm","basic","VUS","Oncogenic",37
+"expert","biomedlm","basic","Likely Benign","Oncogenic",4
+"expert","biomedlm","basic","Benign","Oncogenic",4
+"expert","biomedlm","basic","Oncogenic","Likely Oncogenic",0
+"expert","biomedlm","basic","Likely Oncogenic","Likely Oncogenic",0
+"expert","biomedlm","basic","VUS","Likely Oncogenic",0
+"expert","biomedlm","basic","Likely Benign","Likely Oncogenic",0
+"expert","biomedlm","basic","Benign","Likely Oncogenic",0
+"expert","biomedlm","basic","Oncogenic","VUS",0
+"expert","biomedlm","basic","Likely Oncogenic","VUS",0
+"expert","biomedlm","basic","VUS","VUS",0
+"expert","biomedlm","basic","Likely Benign","VUS",0
+"expert","biomedlm","basic","Benign","VUS",0
+"expert","biomedlm","basic","Oncogenic","Likely Benign",0
+"expert","biomedlm","basic","Likely Oncogenic","Likely Benign",0
+"expert","biomedlm","basic","VUS","Likely Benign",0
+"expert","biomedlm","basic","Likely Benign","Likely Benign",0
+"expert","biomedlm","basic","Benign","Likely Benign",0
+"expert","biomedlm","basic","Oncogenic","Benign",0
+"expert","biomedlm","basic","Likely Oncogenic","Benign",0
+"expert","biomedlm","basic","VUS","Benign",0
+"expert","biomedlm","basic","Likely Benign","Benign",0
+"expert","biomedlm","basic","Benign","Benign",0
+"clinvar","deepseek","basic","Oncogenic","Oncogenic",145
+"clinvar","deepseek","basic","Likely Oncogenic","Oncogenic",279
+"clinvar","deepseek","basic","VUS","Oncogenic",78
+"clinvar","deepseek","basic","Likely Benign","Oncogenic",1
+"clinvar","deepseek","basic","Benign","Oncogenic",1
+"clinvar","deepseek","basic","Oncogenic","Likely Oncogenic",10
+"clinvar","deepseek","basic","Likely Oncogenic","Likely Oncogenic",40
+"clinvar","deepseek","basic","VUS","Likely Oncogenic",39
+"clinvar","deepseek","basic","Likely Benign","Likely Oncogenic",1
+"clinvar","deepseek","basic","Benign","Likely Oncogenic",0
+"clinvar","deepseek","basic","Oncogenic","VUS",11
+"clinvar","deepseek","basic","Likely Oncogenic","VUS",24
+"clinvar","deepseek","basic","VUS","VUS",101
+"clinvar","deepseek","basic","Likely Benign","VUS",0
+"clinvar","deepseek","basic","Benign","VUS",2
+"clinvar","deepseek","basic","Oncogenic","Likely Benign",0
+"clinvar","deepseek","basic","Likely Oncogenic","Likely Benign",0
+"clinvar","deepseek","basic","VUS","Likely Benign",6
+"clinvar","deepseek","basic","Likely Benign","Likely Benign",1
+"clinvar","deepseek","basic","Benign","Likely Benign",0
+"clinvar","deepseek","basic","Oncogenic","Benign",1
+"clinvar","deepseek","basic","Likely Oncogenic","Benign",2
+"clinvar","deepseek","basic","VUS","Benign",1
+"clinvar","deepseek","basic","Likely Benign","Benign",2
+"clinvar","deepseek","basic","Benign","Benign",1
+"expert","deepseek","basic","Oncogenic","Oncogenic",18
+"expert","deepseek","basic","Likely Oncogenic","Oncogenic",20
+"expert","deepseek","basic","VUS","Oncogenic",12
+"expert","deepseek","basic","Likely Benign","Oncogenic",2
+"expert","deepseek","basic","Benign","Oncogenic",2
+"expert","deepseek","basic","Oncogenic","Likely Oncogenic",0
+"expert","deepseek","basic","Likely Oncogenic","Likely Oncogenic",5
+"expert","deepseek","basic","VUS","Likely Oncogenic",9
+"expert","deepseek","basic","Likely Benign","Likely Oncogenic",1
+"expert","deepseek","basic","Benign","Likely Oncogenic",0
+"expert","deepseek","basic","Oncogenic","VUS",0
+"expert","deepseek","basic","Likely Oncogenic","VUS",0
+"expert","deepseek","basic","VUS","VUS",14
+"expert","deepseek","basic","Likely Benign","VUS",2
+"expert","deepseek","basic","Benign","VUS",5
+"expert","deepseek","basic","Oncogenic","Likely Benign",0
+"expert","deepseek","basic","Likely Oncogenic","Likely Benign",0
+"expert","deepseek","basic","VUS","Likely Benign",2
+"expert","deepseek","basic","Likely Benign","Likely Benign",0
+"expert","deepseek","basic","Benign","Likely Benign",1
+"expert","deepseek","basic","Oncogenic","Benign",0
+"expert","deepseek","basic","Likely Oncogenic","Benign",0
+"expert","deepseek","basic","VUS","Benign",1
+"expert","deepseek","basic","Likely Benign","Benign",0
+"expert","deepseek","basic","Benign","Benign",0
+"clinvar","gemini","basic","Oncogenic","Oncogenic",156
+"clinvar","gemini","basic","Likely Oncogenic","Oncogenic",281
+"clinvar","gemini","basic","VUS","Oncogenic",84
+"clinvar","gemini","basic","Likely Benign","Oncogenic",0
+"clinvar","gemini","basic","Benign","Oncogenic",0
+"clinvar","gemini","basic","Oncogenic","Likely Oncogenic",5
+"clinvar","gemini","basic","Likely Oncogenic","Likely Oncogenic",37
+"clinvar","gemini","basic","VUS","Likely Oncogenic",27
+"clinvar","gemini","basic","Likely Benign","Likely Oncogenic",2
+"clinvar","gemini","basic","Benign","Likely Oncogenic",0
+"clinvar","gemini","basic","Oncogenic","VUS",3
+"clinvar","gemini","basic","Likely Oncogenic","VUS",15
+"clinvar","gemini","basic","VUS","VUS",69
+"clinvar","gemini","basic","Likely Benign","VUS",0
+"clinvar","gemini","basic","Benign","VUS",1
+"clinvar","gemini","basic","Oncogenic","Likely Benign",1
+"clinvar","gemini","basic","Likely Oncogenic","Likely Benign",5
+"clinvar","gemini","basic","VUS","Likely Benign",17
+"clinvar","gemini","basic","Likely Benign","Likely Benign",0
+"clinvar","gemini","basic","Benign","Likely Benign",1
+"clinvar","gemini","basic","Oncogenic","Benign",2
+"clinvar","gemini","basic","Likely Oncogenic","Benign",7
+"clinvar","gemini","basic","VUS","Benign",28
+"clinvar","gemini","basic","Likely Benign","Benign",3
+"clinvar","gemini","basic","Benign","Benign",2
+"expert","gemini","basic","Oncogenic","Oncogenic",18
+"expert","gemini","basic","Likely Oncogenic","Oncogenic",22
+"expert","gemini","basic","VUS","Oncogenic",12
+"expert","gemini","basic","Likely Benign","Oncogenic",1
+"expert","gemini","basic","Benign","Oncogenic",1
+"expert","gemini","basic","Oncogenic","Likely Oncogenic",0
+"expert","gemini","basic","Likely Oncogenic","Likely Oncogenic",2
+"expert","gemini","basic","VUS","Likely Oncogenic",6
+"expert","gemini","basic","Likely Benign","Likely Oncogenic",0
+"expert","gemini","basic","Benign","Likely Oncogenic",0
+"expert","gemini","basic","Oncogenic","VUS",0
+"expert","gemini","basic","Likely Oncogenic","VUS",1
+"expert","gemini","basic","VUS","VUS",13
+"expert","gemini","basic","Likely Benign","VUS",1
+"expert","gemini","basic","Benign","VUS",1
+"expert","gemini","basic","Oncogenic","Likely Benign",0
+"expert","gemini","basic","Likely Oncogenic","Likely Benign",0
+"expert","gemini","basic","VUS","Likely Benign",3
+"expert","gemini","basic","Likely Benign","Likely Benign",2
+"expert","gemini","basic","Benign","Likely Benign",1
+"expert","gemini","basic","Oncogenic","Benign",0
+"expert","gemini","basic","Likely Oncogenic","Benign",0
+"expert","gemini","basic","VUS","Benign",4
+"expert","gemini","basic","Likely Benign","Benign",1
+"expert","gemini","basic","Benign","Benign",5
+"clinvar","genegpt","basic","Oncogenic","Oncogenic",34
+"clinvar","genegpt","basic","Likely Oncogenic","Oncogenic",61
+"clinvar","genegpt","basic","VUS","Oncogenic",34
+"clinvar","genegpt","basic","Likely Benign","Oncogenic",0
+"clinvar","genegpt","basic","Benign","Oncogenic",0
+"clinvar","genegpt","basic","Oncogenic","Likely Oncogenic",96
+"clinvar","genegpt","basic","Likely Oncogenic","Likely Oncogenic",163
+"clinvar","genegpt","basic","VUS","Likely Oncogenic",66
+"clinvar","genegpt","basic","Likely Benign","Likely Oncogenic",3
+"clinvar","genegpt","basic","Benign","Likely Oncogenic",2
+"clinvar","genegpt","basic","Oncogenic","VUS",30
+"clinvar","genegpt","basic","Likely Oncogenic","VUS",109
+"clinvar","genegpt","basic","VUS","VUS",107
+"clinvar","genegpt","basic","Likely Benign","VUS",0
+"clinvar","genegpt","basic","Benign","VUS",2
+"clinvar","genegpt","basic","Oncogenic","Likely Benign",0
+"clinvar","genegpt","basic","Likely Oncogenic","Likely Benign",9
+"clinvar","genegpt","basic","VUS","Likely Benign",12
+"clinvar","genegpt","basic","Likely Benign","Likely Benign",2
+"clinvar","genegpt","basic","Benign","Likely Benign",0
+"clinvar","genegpt","basic","Oncogenic","Benign",7
+"clinvar","genegpt","basic","Likely Oncogenic","Benign",3
+"clinvar","genegpt","basic","VUS","Benign",6
+"clinvar","genegpt","basic","Likely Benign","Benign",0
+"clinvar","genegpt","basic","Benign","Benign",0
+"expert","genegpt","basic","Oncogenic","Oncogenic",7
+"expert","genegpt","basic","Likely Oncogenic","Oncogenic",5
+"expert","genegpt","basic","VUS","Oncogenic",11
+"expert","genegpt","basic","Likely Benign","Oncogenic",1
+"expert","genegpt","basic","Benign","Oncogenic",3
+"expert","genegpt","basic","Oncogenic","Likely Oncogenic",9
+"expert","genegpt","basic","Likely Oncogenic","Likely Oncogenic",16
+"expert","genegpt","basic","VUS","Likely Oncogenic",19
+"expert","genegpt","basic","Likely Benign","Likely Oncogenic",3
+"expert","genegpt","basic","Benign","Likely Oncogenic",4
+"expert","genegpt","basic","Oncogenic","VUS",2
+"expert","genegpt","basic","Likely Oncogenic","VUS",4
+"expert","genegpt","basic","VUS","VUS",8
+"expert","genegpt","basic","Likely Benign","VUS",0
+"expert","genegpt","basic","Benign","VUS",1
+"expert","genegpt","basic","Oncogenic","Likely Benign",0
+"expert","genegpt","basic","Likely Oncogenic","Likely Benign",0
+"expert","genegpt","basic","VUS","Likely Benign",0
+"expert","genegpt","basic","Likely Benign","Likely Benign",0
+"expert","genegpt","basic","Benign","Likely Benign",0
+"expert","genegpt","basic","Oncogenic","Benign",0
+"expert","genegpt","basic","Likely Oncogenic","Benign",0
+"expert","genegpt","basic","VUS","Benign",0
+"expert","genegpt","basic","Likely Benign","Benign",1
+"expert","genegpt","basic","Benign","Benign",0
+"clinvar","gpt5_1","basic","Oncogenic","Oncogenic",136
+"clinvar","gpt5_1","basic","Likely Oncogenic","Oncogenic",180
+"clinvar","gpt5_1","basic","VUS","Oncogenic",32
+"clinvar","gpt5_1","basic","Likely Benign","Oncogenic",0
+"clinvar","gpt5_1","basic","Benign","Oncogenic",1
+"clinvar","gpt5_1","basic","Oncogenic","Likely Oncogenic",13
+"clinvar","gpt5_1","basic","Likely Oncogenic","Likely Oncogenic",54
+"clinvar","gpt5_1","basic","VUS","Likely Oncogenic",24
+"clinvar","gpt5_1","basic","Likely Benign","Likely Oncogenic",1
+"clinvar","gpt5_1","basic","Benign","Likely Oncogenic",0
+"clinvar","gpt5_1","basic","Oncogenic","VUS",17
+"clinvar","gpt5_1","basic","Likely Oncogenic","VUS",104
+"clinvar","gpt5_1","basic","VUS","VUS",163
+"clinvar","gpt5_1","basic","Likely Benign","VUS",2
+"clinvar","gpt5_1","basic","Benign","VUS",2
+"clinvar","gpt5_1","basic","Oncogenic","Likely Benign",1
+"clinvar","gpt5_1","basic","Likely Oncogenic","Likely Benign",7
+"clinvar","gpt5_1","basic","VUS","Likely Benign",5
+"clinvar","gpt5_1","basic","Likely Benign","Likely Benign",0
+"clinvar","gpt5_1","basic","Benign","Likely Benign",1
+"clinvar","gpt5_1","basic","Oncogenic","Benign",0
+"clinvar","gpt5_1","basic","Likely Oncogenic","Benign",0
+"clinvar","gpt5_1","basic","VUS","Benign",1
+"clinvar","gpt5_1","basic","Likely Benign","Benign",2
+"clinvar","gpt5_1","basic","Benign","Benign",0
+"expert","gpt5_1","basic","Oncogenic","Oncogenic",17
+"expert","gpt5_1","basic","Likely Oncogenic","Oncogenic",15
+"expert","gpt5_1","basic","VUS","Oncogenic",9
+"expert","gpt5_1","basic","Likely Benign","Oncogenic",1
+"expert","gpt5_1","basic","Benign","Oncogenic",3
+"expert","gpt5_1","basic","Oncogenic","Likely Oncogenic",0
+"expert","gpt5_1","basic","Likely Oncogenic","Likely Oncogenic",5
+"expert","gpt5_1","basic","VUS","Likely Oncogenic",6
+"expert","gpt5_1","basic","Likely Benign","Likely Oncogenic",1
+"expert","gpt5_1","basic","Benign","Likely Oncogenic",1
+"expert","gpt5_1","basic","Oncogenic","VUS",1
+"expert","gpt5_1","basic","Likely Oncogenic","VUS",5
+"expert","gpt5_1","basic","VUS","VUS",22
+"expert","gpt5_1","basic","Likely Benign","VUS",1
+"expert","gpt5_1","basic","Benign","VUS",4
+"expert","gpt5_1","basic","Oncogenic","Likely Benign",0
+"expert","gpt5_1","basic","Likely Oncogenic","Likely Benign",0
+"expert","gpt5_1","basic","VUS","Likely Benign",1
+"expert","gpt5_1","basic","Likely Benign","Likely Benign",2
+"expert","gpt5_1","basic","Benign","Likely Benign",0
+"expert","gpt5_1","basic","Oncogenic","Benign",0
+"expert","gpt5_1","basic","Likely Oncogenic","Benign",0
+"expert","gpt5_1","basic","VUS","Benign",0
+"expert","gpt5_1","basic","Likely Benign","Benign",0
+"expert","gpt5_1","basic","Benign","Benign",0
+"clinvar","gptoss_120b","basic","Oncogenic","Oncogenic",137
+"clinvar","gptoss_120b","basic","Likely Oncogenic","Oncogenic",251
+"clinvar","gptoss_120b","basic","VUS","Oncogenic",51
+"clinvar","gptoss_120b","basic","Likely Benign","Oncogenic",0
+"clinvar","gptoss_120b","basic","Benign","Oncogenic",0
+"clinvar","gptoss_120b","basic","Oncogenic","Likely Oncogenic",8
+"clinvar","gptoss_120b","basic","Likely Oncogenic","Likely Oncogenic",34
+"clinvar","gptoss_120b","basic","VUS","Likely Oncogenic",11
+"clinvar","gptoss_120b","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","gptoss_120b","basic","Benign","Likely Oncogenic",0
+"clinvar","gptoss_120b","basic","Oncogenic","VUS",21
+"clinvar","gptoss_120b","basic","Likely Oncogenic","VUS",56
+"clinvar","gptoss_120b","basic","VUS","VUS",155
+"clinvar","gptoss_120b","basic","Likely Benign","VUS",3
+"clinvar","gptoss_120b","basic","Benign","VUS",3
+"clinvar","gptoss_120b","basic","Oncogenic","Likely Benign",0
+"clinvar","gptoss_120b","basic","Likely Oncogenic","Likely Benign",3
+"clinvar","gptoss_120b","basic","VUS","Likely Benign",5
+"clinvar","gptoss_120b","basic","Likely Benign","Likely Benign",1
+"clinvar","gptoss_120b","basic","Benign","Likely Benign",1
+"clinvar","gptoss_120b","basic","Oncogenic","Benign",1
+"clinvar","gptoss_120b","basic","Likely Oncogenic","Benign",1
+"clinvar","gptoss_120b","basic","VUS","Benign",3
+"clinvar","gptoss_120b","basic","Likely Benign","Benign",1
+"clinvar","gptoss_120b","basic","Benign","Benign",0
+"expert","gptoss_120b","basic","Oncogenic","Oncogenic",17
+"expert","gptoss_120b","basic","Likely Oncogenic","Oncogenic",15
+"expert","gptoss_120b","basic","VUS","Oncogenic",7
+"expert","gptoss_120b","basic","Likely Benign","Oncogenic",1
+"expert","gptoss_120b","basic","Benign","Oncogenic",0
+"expert","gptoss_120b","basic","Oncogenic","Likely Oncogenic",1
+"expert","gptoss_120b","basic","Likely Oncogenic","Likely Oncogenic",4
+"expert","gptoss_120b","basic","VUS","Likely Oncogenic",2
+"expert","gptoss_120b","basic","Likely Benign","Likely Oncogenic",0
+"expert","gptoss_120b","basic","Benign","Likely Oncogenic",0
+"expert","gptoss_120b","basic","Oncogenic","VUS",0
+"expert","gptoss_120b","basic","Likely Oncogenic","VUS",6
+"expert","gptoss_120b","basic","VUS","VUS",27
+"expert","gptoss_120b","basic","Likely Benign","VUS",4
+"expert","gptoss_120b","basic","Benign","VUS",7
+"expert","gptoss_120b","basic","Oncogenic","Likely Benign",0
+"expert","gptoss_120b","basic","Likely Oncogenic","Likely Benign",0
+"expert","gptoss_120b","basic","VUS","Likely Benign",2
+"expert","gptoss_120b","basic","Likely Benign","Likely Benign",0
+"expert","gptoss_120b","basic","Benign","Likely Benign",0
+"expert","gptoss_120b","basic","Oncogenic","Benign",0
+"expert","gptoss_120b","basic","Likely Oncogenic","Benign",0
+"expert","gptoss_120b","basic","VUS","Benign",0
+"expert","gptoss_120b","basic","Likely Benign","Benign",0
+"expert","gptoss_120b","basic","Benign","Benign",1
+"clinvar","gptoss_20b","basic","Oncogenic","Oncogenic",128
+"clinvar","gptoss_20b","basic","Likely Oncogenic","Oncogenic",256
+"clinvar","gptoss_20b","basic","VUS","Oncogenic",48
+"clinvar","gptoss_20b","basic","Likely Benign","Oncogenic",1
+"clinvar","gptoss_20b","basic","Benign","Oncogenic",0
+"clinvar","gptoss_20b","basic","Oncogenic","Likely Oncogenic",11
+"clinvar","gptoss_20b","basic","Likely Oncogenic","Likely Oncogenic",36
+"clinvar","gptoss_20b","basic","VUS","Likely Oncogenic",17
+"clinvar","gptoss_20b","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","gptoss_20b","basic","Benign","Likely Oncogenic",0
+"clinvar","gptoss_20b","basic","Oncogenic","VUS",28
+"clinvar","gptoss_20b","basic","Likely Oncogenic","VUS",47
+"clinvar","gptoss_20b","basic","VUS","VUS",149
+"clinvar","gptoss_20b","basic","Likely Benign","VUS",1
+"clinvar","gptoss_20b","basic","Benign","VUS",3
+"clinvar","gptoss_20b","basic","Oncogenic","Likely Benign",0
+"clinvar","gptoss_20b","basic","Likely Oncogenic","Likely Benign",4
+"clinvar","gptoss_20b","basic","VUS","Likely Benign",9
+"clinvar","gptoss_20b","basic","Likely Benign","Likely Benign",1
+"clinvar","gptoss_20b","basic","Benign","Likely Benign",0
+"clinvar","gptoss_20b","basic","Oncogenic","Benign",0
+"clinvar","gptoss_20b","basic","Likely Oncogenic","Benign",2
+"clinvar","gptoss_20b","basic","VUS","Benign",2
+"clinvar","gptoss_20b","basic","Likely Benign","Benign",2
+"clinvar","gptoss_20b","basic","Benign","Benign",1
+"expert","gptoss_20b","basic","Oncogenic","Oncogenic",17
+"expert","gptoss_20b","basic","Likely Oncogenic","Oncogenic",15
+"expert","gptoss_20b","basic","VUS","Oncogenic",10
+"expert","gptoss_20b","basic","Likely Benign","Oncogenic",2
+"expert","gptoss_20b","basic","Benign","Oncogenic",1
+"expert","gptoss_20b","basic","Oncogenic","Likely Oncogenic",0
+"expert","gptoss_20b","basic","Likely Oncogenic","Likely Oncogenic",3
+"expert","gptoss_20b","basic","VUS","Likely Oncogenic",2
+"expert","gptoss_20b","basic","Likely Benign","Likely Oncogenic",0
+"expert","gptoss_20b","basic","Benign","Likely Oncogenic",1
+"expert","gptoss_20b","basic","Oncogenic","VUS",1
+"expert","gptoss_20b","basic","Likely Oncogenic","VUS",7
+"expert","gptoss_20b","basic","VUS","VUS",23
+"expert","gptoss_20b","basic","Likely Benign","VUS",3
+"expert","gptoss_20b","basic","Benign","VUS",5
+"expert","gptoss_20b","basic","Oncogenic","Likely Benign",0
+"expert","gptoss_20b","basic","Likely Oncogenic","Likely Benign",0
+"expert","gptoss_20b","basic","VUS","Likely Benign",2
+"expert","gptoss_20b","basic","Likely Benign","Likely Benign",0
+"expert","gptoss_20b","basic","Benign","Likely Benign",1
+"expert","gptoss_20b","basic","Oncogenic","Benign",0
+"expert","gptoss_20b","basic","Likely Oncogenic","Benign",0
+"expert","gptoss_20b","basic","VUS","Benign",1
+"expert","gptoss_20b","basic","Likely Benign","Benign",0
+"expert","gptoss_20b","basic","Benign","Benign",0
+"clinvar","kimi","basic","Oncogenic","Oncogenic",122
+"clinvar","kimi","basic","Likely Oncogenic","Oncogenic",206
+"clinvar","kimi","basic","VUS","Oncogenic",61
+"clinvar","kimi","basic","Likely Benign","Oncogenic",0
+"clinvar","kimi","basic","Benign","Oncogenic",0
+"clinvar","kimi","basic","Oncogenic","Likely Oncogenic",36
+"clinvar","kimi","basic","Likely Oncogenic","Likely Oncogenic",119
+"clinvar","kimi","basic","VUS","Likely Oncogenic",65
+"clinvar","kimi","basic","Likely Benign","Likely Oncogenic",2
+"clinvar","kimi","basic","Benign","Likely Oncogenic",0
+"clinvar","kimi","basic","Oncogenic","VUS",8
+"clinvar","kimi","basic","Likely Oncogenic","VUS",10
+"clinvar","kimi","basic","VUS","VUS",73
+"clinvar","kimi","basic","Likely Benign","VUS",0
+"clinvar","kimi","basic","Benign","VUS",3
+"clinvar","kimi","basic","Oncogenic","Likely Benign",1
+"clinvar","kimi","basic","Likely Oncogenic","Likely Benign",7
+"clinvar","kimi","basic","VUS","Likely Benign",15
+"clinvar","kimi","basic","Likely Benign","Likely Benign",0
+"clinvar","kimi","basic","Benign","Likely Benign",0
+"clinvar","kimi","basic","Oncogenic","Benign",0
+"clinvar","kimi","basic","Likely Oncogenic","Benign",3
+"clinvar","kimi","basic","VUS","Benign",11
+"clinvar","kimi","basic","Likely Benign","Benign",3
+"clinvar","kimi","basic","Benign","Benign",1
+"expert","kimi","basic","Oncogenic","Oncogenic",11
+"expert","kimi","basic","Likely Oncogenic","Oncogenic",8
+"expert","kimi","basic","VUS","Oncogenic",8
+"expert","kimi","basic","Likely Benign","Oncogenic",0
+"expert","kimi","basic","Benign","Oncogenic",0
+"expert","kimi","basic","Oncogenic","Likely Oncogenic",6
+"expert","kimi","basic","Likely Oncogenic","Likely Oncogenic",15
+"expert","kimi","basic","VUS","Likely Oncogenic",9
+"expert","kimi","basic","Likely Benign","Likely Oncogenic",3
+"expert","kimi","basic","Benign","Likely Oncogenic",0
+"expert","kimi","basic","Oncogenic","VUS",0
+"expert","kimi","basic","Likely Oncogenic","VUS",2
+"expert","kimi","basic","VUS","VUS",14
+"expert","kimi","basic","Likely Benign","VUS",0
+"expert","kimi","basic","Benign","VUS",5
+"expert","kimi","basic","Oncogenic","Likely Benign",1
+"expert","kimi","basic","Likely Oncogenic","Likely Benign",0
+"expert","kimi","basic","VUS","Likely Benign",7
+"expert","kimi","basic","Likely Benign","Likely Benign",2
+"expert","kimi","basic","Benign","Likely Benign",3
+"expert","kimi","basic","Oncogenic","Benign",0
+"expert","kimi","basic","Likely Oncogenic","Benign",0
+"expert","kimi","basic","VUS","Benign",0
+"expert","kimi","basic","Likely Benign","Benign",0
+"expert","kimi","basic","Benign","Benign",0
+"clinvar","qwen3_14b","basic","Oncogenic","Oncogenic",116
+"clinvar","qwen3_14b","basic","Likely Oncogenic","Oncogenic",249
+"clinvar","qwen3_14b","basic","VUS","Oncogenic",66
+"clinvar","qwen3_14b","basic","Likely Benign","Oncogenic",1
+"clinvar","qwen3_14b","basic","Benign","Oncogenic",1
+"clinvar","qwen3_14b","basic","Oncogenic","Likely Oncogenic",5
+"clinvar","qwen3_14b","basic","Likely Oncogenic","Likely Oncogenic",29
+"clinvar","qwen3_14b","basic","VUS","Likely Oncogenic",8
+"clinvar","qwen3_14b","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","qwen3_14b","basic","Benign","Likely Oncogenic",0
+"clinvar","qwen3_14b","basic","Oncogenic","VUS",46
+"clinvar","qwen3_14b","basic","Likely Oncogenic","VUS",66
+"clinvar","qwen3_14b","basic","VUS","VUS",150
+"clinvar","qwen3_14b","basic","Likely Benign","VUS",2
+"clinvar","qwen3_14b","basic","Benign","VUS",3
+"clinvar","qwen3_14b","basic","Oncogenic","Likely Benign",0
+"clinvar","qwen3_14b","basic","Likely Oncogenic","Likely Benign",1
+"clinvar","qwen3_14b","basic","VUS","Likely Benign",0
+"clinvar","qwen3_14b","basic","Likely Benign","Likely Benign",0
+"clinvar","qwen3_14b","basic","Benign","Likely Benign",0
+"clinvar","qwen3_14b","basic","Oncogenic","Benign",0
+"clinvar","qwen3_14b","basic","Likely Oncogenic","Benign",0
+"clinvar","qwen3_14b","basic","VUS","Benign",1
+"clinvar","qwen3_14b","basic","Likely Benign","Benign",2
+"clinvar","qwen3_14b","basic","Benign","Benign",0
+"expert","qwen3_14b","basic","Oncogenic","Oncogenic",14
+"expert","qwen3_14b","basic","Likely Oncogenic","Oncogenic",7
+"expert","qwen3_14b","basic","VUS","Oncogenic",12
+"expert","qwen3_14b","basic","Likely Benign","Oncogenic",2
+"expert","qwen3_14b","basic","Benign","Oncogenic",1
+"expert","qwen3_14b","basic","Oncogenic","Likely Oncogenic",0
+"expert","qwen3_14b","basic","Likely Oncogenic","Likely Oncogenic",2
+"expert","qwen3_14b","basic","VUS","Likely Oncogenic",0
+"expert","qwen3_14b","basic","Likely Benign","Likely Oncogenic",0
+"expert","qwen3_14b","basic","Benign","Likely Oncogenic",1
+"expert","qwen3_14b","basic","Oncogenic","VUS",4
+"expert","qwen3_14b","basic","Likely Oncogenic","VUS",16
+"expert","qwen3_14b","basic","VUS","VUS",26
+"expert","qwen3_14b","basic","Likely Benign","VUS",3
+"expert","qwen3_14b","basic","Benign","VUS",6
+"expert","qwen3_14b","basic","Oncogenic","Likely Benign",0
+"expert","qwen3_14b","basic","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_14b","basic","VUS","Likely Benign",0
+"expert","qwen3_14b","basic","Likely Benign","Likely Benign",0
+"expert","qwen3_14b","basic","Benign","Likely Benign",0
+"expert","qwen3_14b","basic","Oncogenic","Benign",0
+"expert","qwen3_14b","basic","Likely Oncogenic","Benign",0
+"expert","qwen3_14b","basic","VUS","Benign",0
+"expert","qwen3_14b","basic","Likely Benign","Benign",0
+"expert","qwen3_14b","basic","Benign","Benign",0
+"clinvar","qwen3_235b","basic","Oncogenic","Oncogenic",161
+"clinvar","qwen3_235b","basic","Likely Oncogenic","Oncogenic",326
+"clinvar","qwen3_235b","basic","VUS","Oncogenic",150
+"clinvar","qwen3_235b","basic","Likely Benign","Oncogenic",2
+"clinvar","qwen3_235b","basic","Benign","Oncogenic",1
+"clinvar","qwen3_235b","basic","Oncogenic","Likely Oncogenic",0
+"clinvar","qwen3_235b","basic","Likely Oncogenic","Likely Oncogenic",3
+"clinvar","qwen3_235b","basic","VUS","Likely Oncogenic",11
+"clinvar","qwen3_235b","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","qwen3_235b","basic","Benign","Likely Oncogenic",0
+"clinvar","qwen3_235b","basic","Oncogenic","VUS",3
+"clinvar","qwen3_235b","basic","Likely Oncogenic","VUS",6
+"clinvar","qwen3_235b","basic","VUS","VUS",46
+"clinvar","qwen3_235b","basic","Likely Benign","VUS",0
+"clinvar","qwen3_235b","basic","Benign","VUS",2
+"clinvar","qwen3_235b","basic","Oncogenic","Likely Benign",0
+"clinvar","qwen3_235b","basic","Likely Oncogenic","Likely Benign",1
+"clinvar","qwen3_235b","basic","VUS","Likely Benign",0
+"clinvar","qwen3_235b","basic","Likely Benign","Likely Benign",0
+"clinvar","qwen3_235b","basic","Benign","Likely Benign",0
+"clinvar","qwen3_235b","basic","Oncogenic","Benign",3
+"clinvar","qwen3_235b","basic","Likely Oncogenic","Benign",9
+"clinvar","qwen3_235b","basic","VUS","Benign",18
+"clinvar","qwen3_235b","basic","Likely Benign","Benign",3
+"clinvar","qwen3_235b","basic","Benign","Benign",1
+"expert","qwen3_235b","basic","Oncogenic","Oncogenic",17
+"expert","qwen3_235b","basic","Likely Oncogenic","Oncogenic",25
+"expert","qwen3_235b","basic","VUS","Oncogenic",27
+"expert","qwen3_235b","basic","Likely Benign","Oncogenic",3
+"expert","qwen3_235b","basic","Benign","Oncogenic",4
+"expert","qwen3_235b","basic","Oncogenic","Likely Oncogenic",0
+"expert","qwen3_235b","basic","Likely Oncogenic","Likely Oncogenic",0
+"expert","qwen3_235b","basic","VUS","Likely Oncogenic",1
+"expert","qwen3_235b","basic","Likely Benign","Likely Oncogenic",0
+"expert","qwen3_235b","basic","Benign","Likely Oncogenic",0
+"expert","qwen3_235b","basic","Oncogenic","VUS",0
+"expert","qwen3_235b","basic","Likely Oncogenic","VUS",0
+"expert","qwen3_235b","basic","VUS","VUS",4
+"expert","qwen3_235b","basic","Likely Benign","VUS",1
+"expert","qwen3_235b","basic","Benign","VUS",3
+"expert","qwen3_235b","basic","Oncogenic","Likely Benign",0
+"expert","qwen3_235b","basic","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_235b","basic","VUS","Likely Benign",0
+"expert","qwen3_235b","basic","Likely Benign","Likely Benign",0
+"expert","qwen3_235b","basic","Benign","Likely Benign",0
+"expert","qwen3_235b","basic","Oncogenic","Benign",1
+"expert","qwen3_235b","basic","Likely Oncogenic","Benign",0
+"expert","qwen3_235b","basic","VUS","Benign",6
+"expert","qwen3_235b","basic","Likely Benign","Benign",1
+"expert","qwen3_235b","basic","Benign","Benign",1
+"clinvar","qwen3_32b","basic","Oncogenic","Oncogenic",134
+"clinvar","qwen3_32b","basic","Likely Oncogenic","Oncogenic",290
+"clinvar","qwen3_32b","basic","VUS","Oncogenic",107
+"clinvar","qwen3_32b","basic","Likely Benign","Oncogenic",2
+"clinvar","qwen3_32b","basic","Benign","Oncogenic",0
+"clinvar","qwen3_32b","basic","Oncogenic","Likely Oncogenic",9
+"clinvar","qwen3_32b","basic","Likely Oncogenic","Likely Oncogenic",17
+"clinvar","qwen3_32b","basic","VUS","Likely Oncogenic",18
+"clinvar","qwen3_32b","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","qwen3_32b","basic","Benign","Likely Oncogenic",0
+"clinvar","qwen3_32b","basic","Oncogenic","VUS",24
+"clinvar","qwen3_32b","basic","Likely Oncogenic","VUS",38
+"clinvar","qwen3_32b","basic","VUS","VUS",97
+"clinvar","qwen3_32b","basic","Likely Benign","VUS",0
+"clinvar","qwen3_32b","basic","Benign","VUS",4
+"clinvar","qwen3_32b","basic","Oncogenic","Likely Benign",0
+"clinvar","qwen3_32b","basic","Likely Oncogenic","Likely Benign",0
+"clinvar","qwen3_32b","basic","VUS","Likely Benign",1
+"clinvar","qwen3_32b","basic","Likely Benign","Likely Benign",0
+"clinvar","qwen3_32b","basic","Benign","Likely Benign",0
+"clinvar","qwen3_32b","basic","Oncogenic","Benign",0
+"clinvar","qwen3_32b","basic","Likely Oncogenic","Benign",0
+"clinvar","qwen3_32b","basic","VUS","Benign",2
+"clinvar","qwen3_32b","basic","Likely Benign","Benign",3
+"clinvar","qwen3_32b","basic","Benign","Benign",0
+"expert","qwen3_32b","basic","Oncogenic","Oncogenic",15
+"expert","qwen3_32b","basic","Likely Oncogenic","Oncogenic",18
+"expert","qwen3_32b","basic","VUS","Oncogenic",22
+"expert","qwen3_32b","basic","Likely Benign","Oncogenic",1
+"expert","qwen3_32b","basic","Benign","Oncogenic",3
+"expert","qwen3_32b","basic","Oncogenic","Likely Oncogenic",0
+"expert","qwen3_32b","basic","Likely Oncogenic","Likely Oncogenic",2
+"expert","qwen3_32b","basic","VUS","Likely Oncogenic",3
+"expert","qwen3_32b","basic","Likely Benign","Likely Oncogenic",0
+"expert","qwen3_32b","basic","Benign","Likely Oncogenic",1
+"expert","qwen3_32b","basic","Oncogenic","VUS",3
+"expert","qwen3_32b","basic","Likely Oncogenic","VUS",5
+"expert","qwen3_32b","basic","VUS","VUS",13
+"expert","qwen3_32b","basic","Likely Benign","VUS",3
+"expert","qwen3_32b","basic","Benign","VUS",4
+"expert","qwen3_32b","basic","Oncogenic","Likely Benign",0
+"expert","qwen3_32b","basic","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_32b","basic","VUS","Likely Benign",0
+"expert","qwen3_32b","basic","Likely Benign","Likely Benign",0
+"expert","qwen3_32b","basic","Benign","Likely Benign",0
+"expert","qwen3_32b","basic","Oncogenic","Benign",0
+"expert","qwen3_32b","basic","Likely Oncogenic","Benign",0
+"expert","qwen3_32b","basic","VUS","Benign",0
+"expert","qwen3_32b","basic","Likely Benign","Benign",1
+"expert","qwen3_32b","basic","Benign","Benign",0
+"clinvar","qwen3_8b","basic","Oncogenic","Oncogenic",117
+"clinvar","qwen3_8b","basic","Likely Oncogenic","Oncogenic",251
+"clinvar","qwen3_8b","basic","VUS","Oncogenic",77
+"clinvar","qwen3_8b","basic","Likely Benign","Oncogenic",2
+"clinvar","qwen3_8b","basic","Benign","Oncogenic",2
+"clinvar","qwen3_8b","basic","Oncogenic","Likely Oncogenic",1
+"clinvar","qwen3_8b","basic","Likely Oncogenic","Likely Oncogenic",6
+"clinvar","qwen3_8b","basic","VUS","Likely Oncogenic",2
+"clinvar","qwen3_8b","basic","Likely Benign","Likely Oncogenic",0
+"clinvar","qwen3_8b","basic","Benign","Likely Oncogenic",0
+"clinvar","qwen3_8b","basic","Oncogenic","VUS",48
+"clinvar","qwen3_8b","basic","Likely Oncogenic","VUS",88
+"clinvar","qwen3_8b","basic","VUS","VUS",146
+"clinvar","qwen3_8b","basic","Likely Benign","VUS",3
+"clinvar","qwen3_8b","basic","Benign","VUS",2
+"clinvar","qwen3_8b","basic","Oncogenic","Likely Benign",1
+"clinvar","qwen3_8b","basic","Likely Oncogenic","Likely Benign",0
+"clinvar","qwen3_8b","basic","VUS","Likely Benign",0
+"clinvar","qwen3_8b","basic","Likely Benign","Likely Benign",0
+"clinvar","qwen3_8b","basic","Benign","Likely Benign",0
+"clinvar","qwen3_8b","basic","Oncogenic","Benign",0
+"clinvar","qwen3_8b","basic","Likely Oncogenic","Benign",0
+"clinvar","qwen3_8b","basic","VUS","Benign",0
+"clinvar","qwen3_8b","basic","Likely Benign","Benign",0
+"clinvar","qwen3_8b","basic","Benign","Benign",0
+"expert","qwen3_8b","basic","Oncogenic","Oncogenic",13
+"expert","qwen3_8b","basic","Likely Oncogenic","Oncogenic",14
+"expert","qwen3_8b","basic","VUS","Oncogenic",18
+"expert","qwen3_8b","basic","Likely Benign","Oncogenic",1
+"expert","qwen3_8b","basic","Benign","Oncogenic",6
+"expert","qwen3_8b","basic","Oncogenic","Likely Oncogenic",0
+"expert","qwen3_8b","basic","Likely Oncogenic","Likely Oncogenic",0
+"expert","qwen3_8b","basic","VUS","Likely Oncogenic",0
+"expert","qwen3_8b","basic","Likely Benign","Likely Oncogenic",0
+"expert","qwen3_8b","basic","Benign","Likely Oncogenic",0
+"expert","qwen3_8b","basic","Oncogenic","VUS",5
+"expert","qwen3_8b","basic","Likely Oncogenic","VUS",11
+"expert","qwen3_8b","basic","VUS","VUS",20
+"expert","qwen3_8b","basic","Likely Benign","VUS",4
+"expert","qwen3_8b","basic","Benign","VUS",2
+"expert","qwen3_8b","basic","Oncogenic","Likely Benign",0
+"expert","qwen3_8b","basic","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_8b","basic","VUS","Likely Benign",0
+"expert","qwen3_8b","basic","Likely Benign","Likely Benign",0
+"expert","qwen3_8b","basic","Benign","Likely Benign",0
+"expert","qwen3_8b","basic","Oncogenic","Benign",0
+"expert","qwen3_8b","basic","Likely Oncogenic","Benign",0
+"expert","qwen3_8b","basic","VUS","Benign",0
+"expert","qwen3_8b","basic","Likely Benign","Benign",0
+"expert","qwen3_8b","basic","Benign","Benign",0
+"clinvar","SVOC","none","Oncogenic","Oncogenic",98
+"clinvar","SVOC","none","Likely Oncogenic","Oncogenic",172
+"clinvar","SVOC","none","VUS","Oncogenic",21
+"clinvar","SVOC","none","Likely Benign","Oncogenic",0
+"clinvar","SVOC","none","Benign","Oncogenic",0
+"clinvar","SVOC","none","Oncogenic","Likely Oncogenic",60
+"clinvar","SVOC","none","Likely Oncogenic","Likely Oncogenic",111
+"clinvar","SVOC","none","VUS","Likely Oncogenic",21
+"clinvar","SVOC","none","Likely Benign","Likely Oncogenic",0
+"clinvar","SVOC","none","Benign","Likely Oncogenic",0
+"clinvar","SVOC","none","Oncogenic","VUS",9
+"clinvar","SVOC","none","Likely Oncogenic","VUS",62
+"clinvar","SVOC","none","VUS","VUS",182
+"clinvar","SVOC","none","Likely Benign","VUS",4
+"clinvar","SVOC","none","Benign","VUS",0
+"clinvar","SVOC","none","Oncogenic","Likely Benign",0
+"clinvar","SVOC","none","Likely Oncogenic","Likely Benign",0
+"clinvar","SVOC","none","VUS","Likely Benign",1
+"clinvar","SVOC","none","Likely Benign","Likely Benign",1
+"clinvar","SVOC","none","Benign","Likely Benign",2
+"clinvar","SVOC","none","Oncogenic","Benign",0
+"clinvar","SVOC","none","Likely Oncogenic","Benign",0
+"clinvar","SVOC","none","VUS","Benign",0
+"clinvar","SVOC","none","Likely Benign","Benign",0
+"clinvar","SVOC","none","Benign","Benign",2
+"expert","SVOC","none","Oncogenic","Oncogenic",13
+"expert","SVOC","none","Likely Oncogenic","Oncogenic",6
+"expert","SVOC","none","VUS","Oncogenic",2
+"expert","SVOC","none","Likely Benign","Oncogenic",0
+"expert","SVOC","none","Benign","Oncogenic",0
+"expert","SVOC","none","Oncogenic","Likely Oncogenic",5
+"expert","SVOC","none","Likely Oncogenic","Likely Oncogenic",18
+"expert","SVOC","none","VUS","Likely Oncogenic",5
+"expert","SVOC","none","Likely Benign","Likely Oncogenic",0
+"expert","SVOC","none","Benign","Likely Oncogenic",0
+"expert","SVOC","none","Oncogenic","VUS",0
+"expert","SVOC","none","Likely Oncogenic","VUS",1
+"expert","SVOC","none","VUS","VUS",30
+"expert","SVOC","none","Likely Benign","VUS",2
+"expert","SVOC","none","Benign","VUS",0
+"expert","SVOC","none","Oncogenic","Likely Benign",0
+"expert","SVOC","none","Likely Oncogenic","Likely Benign",0
+"expert","SVOC","none","VUS","Likely Benign",1
+"expert","SVOC","none","Likely Benign","Likely Benign",3
+"expert","SVOC","none","Benign","Likely Benign",4
+"expert","SVOC","none","Oncogenic","Benign",0
+"expert","SVOC","none","Likely Oncogenic","Benign",0
+"expert","SVOC","none","VUS","Benign",0
+"expert","SVOC","none","Likely Benign","Benign",0
+"expert","SVOC","none","Benign","Benign",4
+"clinvar","biomedlm","sop","Oncogenic","Oncogenic",5
+"clinvar","biomedlm","sop","Likely Oncogenic","Oncogenic",7
+"clinvar","biomedlm","sop","VUS","Oncogenic",3
+"clinvar","biomedlm","sop","Likely Benign","Oncogenic",0
+"clinvar","biomedlm","sop","Benign","Oncogenic",0
+"clinvar","biomedlm","sop","Oncogenic","Likely Oncogenic",0
+"clinvar","biomedlm","sop","Likely Oncogenic","Likely Oncogenic",0
+"clinvar","biomedlm","sop","VUS","Likely Oncogenic",0
+"clinvar","biomedlm","sop","Likely Benign","Likely Oncogenic",0
+"clinvar","biomedlm","sop","Benign","Likely Oncogenic",0
+"clinvar","biomedlm","sop","Oncogenic","VUS",10
+"clinvar","biomedlm","sop","Likely Oncogenic","VUS",15
+"clinvar","biomedlm","sop","VUS","VUS",13
+"clinvar","biomedlm","sop","Likely Benign","VUS",1
+"clinvar","biomedlm","sop","Benign","VUS",0
+"clinvar","biomedlm","sop","Oncogenic","Likely Benign",7
+"clinvar","biomedlm","sop","Likely Oncogenic","Likely Benign",15
+"clinvar","biomedlm","sop","VUS","Likely Benign",8
+"clinvar","biomedlm","sop","Likely Benign","Likely Benign",1
+"clinvar","biomedlm","sop","Benign","Likely Benign",0
+"clinvar","biomedlm","sop","Oncogenic","Benign",21
+"clinvar","biomedlm","sop","Likely Oncogenic","Benign",57
+"clinvar","biomedlm","sop","VUS","Benign",49
+"clinvar","biomedlm","sop","Likely Benign","Benign",1
+"clinvar","biomedlm","sop","Benign","Benign",1
+"expert","biomedlm","sop","Oncogenic","Oncogenic",1
+"expert","biomedlm","sop","Likely Oncogenic","Oncogenic",0
+"expert","biomedlm","sop","VUS","Oncogenic",2
+"expert","biomedlm","sop","Likely Benign","Oncogenic",0
+"expert","biomedlm","sop","Benign","Oncogenic",0
+"expert","biomedlm","sop","Oncogenic","Likely Oncogenic",0
+"expert","biomedlm","sop","Likely Oncogenic","Likely Oncogenic",0
+"expert","biomedlm","sop","VUS","Likely Oncogenic",0
+"expert","biomedlm","sop","Likely Benign","Likely Oncogenic",0
+"expert","biomedlm","sop","Benign","Likely Oncogenic",0
+"expert","biomedlm","sop","Oncogenic","VUS",7
+"expert","biomedlm","sop","Likely Oncogenic","VUS",3
+"expert","biomedlm","sop","VUS","VUS",7
+"expert","biomedlm","sop","Likely Benign","VUS",4
+"expert","biomedlm","sop","Benign","VUS",0
+"expert","biomedlm","sop","Oncogenic","Likely Benign",0
+"expert","biomedlm","sop","Likely Oncogenic","Likely Benign",2
+"expert","biomedlm","sop","VUS","Likely Benign",3
+"expert","biomedlm","sop","Likely Benign","Likely Benign",0
+"expert","biomedlm","sop","Benign","Likely Benign",1
+"expert","biomedlm","sop","Oncogenic","Benign",5
+"expert","biomedlm","sop","Likely Oncogenic","Benign",6
+"expert","biomedlm","sop","VUS","Benign",3
+"expert","biomedlm","sop","Likely Benign","Benign",1
+"expert","biomedlm","sop","Benign","Benign",3
+"clinvar","deepseek","sop","Oncogenic","Oncogenic",124
+"clinvar","deepseek","sop","Likely Oncogenic","Oncogenic",230
+"clinvar","deepseek","sop","VUS","Oncogenic",59
+"clinvar","deepseek","sop","Likely Benign","Oncogenic",0
+"clinvar","deepseek","sop","Benign","Oncogenic",0
+"clinvar","deepseek","sop","Oncogenic","Likely Oncogenic",30
+"clinvar","deepseek","sop","Likely Oncogenic","Likely Oncogenic",81
+"clinvar","deepseek","sop","VUS","Likely Oncogenic",42
+"clinvar","deepseek","sop","Likely Benign","Likely Oncogenic",1
+"clinvar","deepseek","sop","Benign","Likely Oncogenic",0
+"clinvar","deepseek","sop","Oncogenic","VUS",12
+"clinvar","deepseek","sop","Likely Oncogenic","VUS",33
+"clinvar","deepseek","sop","VUS","VUS",122
+"clinvar","deepseek","sop","Likely Benign","VUS",1
+"clinvar","deepseek","sop","Benign","VUS",3
+"clinvar","deepseek","sop","Oncogenic","Likely Benign",0
+"clinvar","deepseek","sop","Likely Oncogenic","Likely Benign",1
+"clinvar","deepseek","sop","VUS","Likely Benign",2
+"clinvar","deepseek","sop","Likely Benign","Likely Benign",3
+"clinvar","deepseek","sop","Benign","Likely Benign",0
+"clinvar","deepseek","sop","Oncogenic","Benign",1
+"clinvar","deepseek","sop","Likely Oncogenic","Benign",0
+"clinvar","deepseek","sop","VUS","Benign",0
+"clinvar","deepseek","sop","Likely Benign","Benign",0
+"clinvar","deepseek","sop","Benign","Benign",1
+"expert","deepseek","sop","Oncogenic","Oncogenic",17
+"expert","deepseek","sop","Likely Oncogenic","Oncogenic",20
+"expert","deepseek","sop","VUS","Oncogenic",10
+"expert","deepseek","sop","Likely Benign","Oncogenic",2
+"expert","deepseek","sop","Benign","Oncogenic",4
+"expert","deepseek","sop","Oncogenic","Likely Oncogenic",1
+"expert","deepseek","sop","Likely Oncogenic","Likely Oncogenic",4
+"expert","deepseek","sop","VUS","Likely Oncogenic",15
+"expert","deepseek","sop","Likely Benign","Likely Oncogenic",1
+"expert","deepseek","sop","Benign","Likely Oncogenic",1
+"expert","deepseek","sop","Oncogenic","VUS",0
+"expert","deepseek","sop","Likely Oncogenic","VUS",1
+"expert","deepseek","sop","VUS","VUS",12
+"expert","deepseek","sop","Likely Benign","VUS",2
+"expert","deepseek","sop","Benign","VUS",3
+"expert","deepseek","sop","Oncogenic","Likely Benign",0
+"expert","deepseek","sop","Likely Oncogenic","Likely Benign",0
+"expert","deepseek","sop","VUS","Likely Benign",0
+"expert","deepseek","sop","Likely Benign","Likely Benign",0
+"expert","deepseek","sop","Benign","Likely Benign",0
+"expert","deepseek","sop","Oncogenic","Benign",0
+"expert","deepseek","sop","Likely Oncogenic","Benign",0
+"expert","deepseek","sop","VUS","Benign",1
+"expert","deepseek","sop","Likely Benign","Benign",0
+"expert","deepseek","sop","Benign","Benign",0
+"clinvar","gemini","sop","Oncogenic","Oncogenic",155
+"clinvar","gemini","sop","Likely Oncogenic","Oncogenic",295
+"clinvar","gemini","sop","VUS","Oncogenic",85
+"clinvar","gemini","sop","Likely Benign","Oncogenic",2
+"clinvar","gemini","sop","Benign","Oncogenic",0
+"clinvar","gemini","sop","Oncogenic","Likely Oncogenic",5
+"clinvar","gemini","sop","Likely Oncogenic","Likely Oncogenic",24
+"clinvar","gemini","sop","VUS","Likely Oncogenic",21
+"clinvar","gemini","sop","Likely Benign","Likely Oncogenic",0
+"clinvar","gemini","sop","Benign","Likely Oncogenic",0
+"clinvar","gemini","sop","Oncogenic","VUS",3
+"clinvar","gemini","sop","Likely Oncogenic","VUS",13
+"clinvar","gemini","sop","VUS","VUS",76
+"clinvar","gemini","sop","Likely Benign","VUS",0
+"clinvar","gemini","sop","Benign","VUS",0
+"clinvar","gemini","sop","Oncogenic","Likely Benign",3
+"clinvar","gemini","sop","Likely Oncogenic","Likely Benign",9
+"clinvar","gemini","sop","VUS","Likely Benign",29
+"clinvar","gemini","sop","Likely Benign","Likely Benign",2
+"clinvar","gemini","sop","Benign","Likely Benign",1
+"clinvar","gemini","sop","Oncogenic","Benign",1
+"clinvar","gemini","sop","Likely Oncogenic","Benign",4
+"clinvar","gemini","sop","VUS","Benign",14
+"clinvar","gemini","sop","Likely Benign","Benign",1
+"clinvar","gemini","sop","Benign","Benign",3
+"expert","gemini","sop","Oncogenic","Oncogenic",16
+"expert","gemini","sop","Likely Oncogenic","Oncogenic",18
+"expert","gemini","sop","VUS","Oncogenic",11
+"expert","gemini","sop","Likely Benign","Oncogenic",1
+"expert","gemini","sop","Benign","Oncogenic",1
+"expert","gemini","sop","Oncogenic","Likely Oncogenic",2
+"expert","gemini","sop","Likely Oncogenic","Likely Oncogenic",4
+"expert","gemini","sop","VUS","Likely Oncogenic",5
+"expert","gemini","sop","Likely Benign","Likely Oncogenic",0
+"expert","gemini","sop","Benign","Likely Oncogenic",1
+"expert","gemini","sop","Oncogenic","VUS",0
+"expert","gemini","sop","Likely Oncogenic","VUS",1
+"expert","gemini","sop","VUS","VUS",18
+"expert","gemini","sop","Likely Benign","VUS",1
+"expert","gemini","sop","Benign","VUS",0
+"expert","gemini","sop","Oncogenic","Likely Benign",0
+"expert","gemini","sop","Likely Oncogenic","Likely Benign",2
+"expert","gemini","sop","VUS","Likely Benign",4
+"expert","gemini","sop","Likely Benign","Likely Benign",1
+"expert","gemini","sop","Benign","Likely Benign",1
+"expert","gemini","sop","Oncogenic","Benign",0
+"expert","gemini","sop","Likely Oncogenic","Benign",0
+"expert","gemini","sop","VUS","Benign",0
+"expert","gemini","sop","Likely Benign","Benign",2
+"expert","gemini","sop","Benign","Benign",5
+"clinvar","genegpt","sop","Oncogenic","Oncogenic",2
+"clinvar","genegpt","sop","Likely Oncogenic","Oncogenic",3
+"clinvar","genegpt","sop","VUS","Oncogenic",0
+"clinvar","genegpt","sop","Likely Benign","Oncogenic",0
+"clinvar","genegpt","sop","Benign","Oncogenic",0
+"clinvar","genegpt","sop","Oncogenic","Likely Oncogenic",159
+"clinvar","genegpt","sop","Likely Oncogenic","Likely Oncogenic",319
+"clinvar","genegpt","sop","VUS","Likely Oncogenic",173
+"clinvar","genegpt","sop","Likely Benign","Likely Oncogenic",3
+"clinvar","genegpt","sop","Benign","Likely Oncogenic",3
+"clinvar","genegpt","sop","Oncogenic","VUS",2
+"clinvar","genegpt","sop","Likely Oncogenic","VUS",4
+"clinvar","genegpt","sop","VUS","VUS",2
+"clinvar","genegpt","sop","Likely Benign","VUS",0
+"clinvar","genegpt","sop","Benign","VUS",0
+"clinvar","genegpt","sop","Oncogenic","Likely Benign",4
+"clinvar","genegpt","sop","Likely Oncogenic","Likely Benign",16
+"clinvar","genegpt","sop","VUS","Likely Benign",50
+"clinvar","genegpt","sop","Likely Benign","Likely Benign",2
+"clinvar","genegpt","sop","Benign","Likely Benign",1
+"clinvar","genegpt","sop","Oncogenic","Benign",0
+"clinvar","genegpt","sop","Likely Oncogenic","Benign",3
+"clinvar","genegpt","sop","VUS","Benign",0
+"clinvar","genegpt","sop","Likely Benign","Benign",0
+"clinvar","genegpt","sop","Benign","Benign",0
+"expert","genegpt","sop","Oncogenic","Oncogenic",0
+"expert","genegpt","sop","Likely Oncogenic","Oncogenic",0
+"expert","genegpt","sop","VUS","Oncogenic",0
+"expert","genegpt","sop","Likely Benign","Oncogenic",0
+"expert","genegpt","sop","Benign","Oncogenic",0
+"expert","genegpt","sop","Oncogenic","Likely Oncogenic",18
+"expert","genegpt","sop","Likely Oncogenic","Likely Oncogenic",25
+"expert","genegpt","sop","VUS","Likely Oncogenic",38
+"expert","genegpt","sop","Likely Benign","Likely Oncogenic",5
+"expert","genegpt","sop","Benign","Likely Oncogenic",8
+"expert","genegpt","sop","Oncogenic","VUS",0
+"expert","genegpt","sop","Likely Oncogenic","VUS",0
+"expert","genegpt","sop","VUS","VUS",0
+"expert","genegpt","sop","Likely Benign","VUS",0
+"expert","genegpt","sop","Benign","VUS",0
+"expert","genegpt","sop","Oncogenic","Likely Benign",0
+"expert","genegpt","sop","Likely Oncogenic","Likely Benign",0
+"expert","genegpt","sop","VUS","Likely Benign",0
+"expert","genegpt","sop","Likely Benign","Likely Benign",0
+"expert","genegpt","sop","Benign","Likely Benign",0
+"expert","genegpt","sop","Oncogenic","Benign",0
+"expert","genegpt","sop","Likely Oncogenic","Benign",0
+"expert","genegpt","sop","VUS","Benign",0
+"expert","genegpt","sop","Likely Benign","Benign",0
+"expert","genegpt","sop","Benign","Benign",0
+"clinvar","gpt5_1","sop","Oncogenic","Oncogenic",135
+"clinvar","gpt5_1","sop","Likely Oncogenic","Oncogenic",192
+"clinvar","gpt5_1","sop","VUS","Oncogenic",28
+"clinvar","gpt5_1","sop","Likely Benign","Oncogenic",0
+"clinvar","gpt5_1","sop","Benign","Oncogenic",0
+"clinvar","gpt5_1","sop","Oncogenic","Likely Oncogenic",7
+"clinvar","gpt5_1","sop","Likely Oncogenic","Likely Oncogenic",77
+"clinvar","gpt5_1","sop","VUS","Likely Oncogenic",18
+"clinvar","gpt5_1","sop","Likely Benign","Likely Oncogenic",0
+"clinvar","gpt5_1","sop","Benign","Likely Oncogenic",0
+"clinvar","gpt5_1","sop","Oncogenic","VUS",24
+"clinvar","gpt5_1","sop","Likely Oncogenic","VUS",74
+"clinvar","gpt5_1","sop","VUS","VUS",177
+"clinvar","gpt5_1","sop","Likely Benign","VUS",3
+"clinvar","gpt5_1","sop","Benign","VUS",3
+"clinvar","gpt5_1","sop","Oncogenic","Likely Benign",0
+"clinvar","gpt5_1","sop","Likely Oncogenic","Likely Benign",2
+"clinvar","gpt5_1","sop","VUS","Likely Benign",2
+"clinvar","gpt5_1","sop","Likely Benign","Likely Benign",2
+"clinvar","gpt5_1","sop","Benign","Likely Benign",0
+"clinvar","gpt5_1","sop","Oncogenic","Benign",1
+"clinvar","gpt5_1","sop","Likely Oncogenic","Benign",0
+"clinvar","gpt5_1","sop","VUS","Benign",0
+"clinvar","gpt5_1","sop","Likely Benign","Benign",0
+"clinvar","gpt5_1","sop","Benign","Benign",1
+"expert","gpt5_1","sop","Oncogenic","Oncogenic",17
+"expert","gpt5_1","sop","Likely Oncogenic","Oncogenic",12
+"expert","gpt5_1","sop","VUS","Oncogenic",3
+"expert","gpt5_1","sop","Likely Benign","Oncogenic",2
+"expert","gpt5_1","sop","Benign","Oncogenic",0
+"expert","gpt5_1","sop","Oncogenic","Likely Oncogenic",0
+"expert","gpt5_1","sop","Likely Oncogenic","Likely Oncogenic",6
+"expert","gpt5_1","sop","VUS","Likely Oncogenic",1
+"expert","gpt5_1","sop","Likely Benign","Likely Oncogenic",0
+"expert","gpt5_1","sop","Benign","Likely Oncogenic",1
+"expert","gpt5_1","sop","Oncogenic","VUS",1
+"expert","gpt5_1","sop","Likely Oncogenic","VUS",7
+"expert","gpt5_1","sop","VUS","VUS",34
+"expert","gpt5_1","sop","Likely Benign","VUS",2
+"expert","gpt5_1","sop","Benign","VUS",7
+"expert","gpt5_1","sop","Oncogenic","Likely Benign",0
+"expert","gpt5_1","sop","Likely Oncogenic","Likely Benign",0
+"expert","gpt5_1","sop","VUS","Likely Benign",0
+"expert","gpt5_1","sop","Likely Benign","Likely Benign",1
+"expert","gpt5_1","sop","Benign","Likely Benign",0
+"expert","gpt5_1","sop","Oncogenic","Benign",0
+"expert","gpt5_1","sop","Likely Oncogenic","Benign",0
+"expert","gpt5_1","sop","VUS","Benign",0
+"expert","gpt5_1","sop","Likely Benign","Benign",0
+"expert","gpt5_1","sop","Benign","Benign",0
+"clinvar","gptoss_120b","sop","Oncogenic","Oncogenic",79
+"clinvar","gptoss_120b","sop","Likely Oncogenic","Oncogenic",38
+"clinvar","gptoss_120b","sop","VUS","Oncogenic",21
+"clinvar","gptoss_120b","sop","Likely Benign","Oncogenic",0
+"clinvar","gptoss_120b","sop","Benign","Oncogenic",0
+"clinvar","gptoss_120b","sop","Oncogenic","Likely Oncogenic",53
+"clinvar","gptoss_120b","sop","Likely Oncogenic","Likely Oncogenic",150
+"clinvar","gptoss_120b","sop","VUS","Likely Oncogenic",32
+"clinvar","gptoss_120b","sop","Likely Benign","Likely Oncogenic",0
+"clinvar","gptoss_120b","sop","Benign","Likely Oncogenic",0
+"clinvar","gptoss_120b","sop","Oncogenic","VUS",34
+"clinvar","gptoss_120b","sop","Likely Oncogenic","VUS",155
+"clinvar","gptoss_120b","sop","VUS","VUS",171
+"clinvar","gptoss_120b","sop","Likely Benign","VUS",4
+"clinvar","gptoss_120b","sop","Benign","VUS",3
+"clinvar","gptoss_120b","sop","Oncogenic","Likely Benign",0
+"clinvar","gptoss_120b","sop","Likely Oncogenic","Likely Benign",2
+"clinvar","gptoss_120b","sop","VUS","Likely Benign",1
+"clinvar","gptoss_120b","sop","Likely Benign","Likely Benign",1
+"clinvar","gptoss_120b","sop","Benign","Likely Benign",0
+"clinvar","gptoss_120b","sop","Oncogenic","Benign",1
+"clinvar","gptoss_120b","sop","Likely Oncogenic","Benign",0
+"clinvar","gptoss_120b","sop","VUS","Benign",0
+"clinvar","gptoss_120b","sop","Likely Benign","Benign",0
+"clinvar","gptoss_120b","sop","Benign","Benign",1
+"expert","gptoss_120b","sop","Oncogenic","Oncogenic",13
+"expert","gptoss_120b","sop","Likely Oncogenic","Oncogenic",10
+"expert","gptoss_120b","sop","VUS","Oncogenic",3
+"expert","gptoss_120b","sop","Likely Benign","Oncogenic",1
+"expert","gptoss_120b","sop","Benign","Oncogenic",0
+"expert","gptoss_120b","sop","Oncogenic","Likely Oncogenic",4
+"expert","gptoss_120b","sop","Likely Oncogenic","Likely Oncogenic",8
+"expert","gptoss_120b","sop","VUS","Likely Oncogenic",7
+"expert","gptoss_120b","sop","Likely Benign","Likely Oncogenic",1
+"expert","gptoss_120b","sop","Benign","Likely Oncogenic",1
+"expert","gptoss_120b","sop","Oncogenic","VUS",1
+"expert","gptoss_120b","sop","Likely Oncogenic","VUS",7
+"expert","gptoss_120b","sop","VUS","VUS",28
+"expert","gptoss_120b","sop","Likely Benign","VUS",2
+"expert","gptoss_120b","sop","Benign","VUS",7
+"expert","gptoss_120b","sop","Oncogenic","Likely Benign",0
+"expert","gptoss_120b","sop","Likely Oncogenic","Likely Benign",0
+"expert","gptoss_120b","sop","VUS","Likely Benign",0
+"expert","gptoss_120b","sop","Likely Benign","Likely Benign",1
+"expert","gptoss_120b","sop","Benign","Likely Benign",0
+"expert","gptoss_120b","sop","Oncogenic","Benign",0
+"expert","gptoss_120b","sop","Likely Oncogenic","Benign",0
+"expert","gptoss_120b","sop","VUS","Benign",0
+"expert","gptoss_120b","sop","Likely Benign","Benign",0
+"expert","gptoss_120b","sop","Benign","Benign",0
+"clinvar","gptoss_20b","sop","Oncogenic","Oncogenic",72
+"clinvar","gptoss_20b","sop","Likely Oncogenic","Oncogenic",21
+"clinvar","gptoss_20b","sop","VUS","Oncogenic",12
+"clinvar","gptoss_20b","sop","Likely Benign","Oncogenic",0
+"clinvar","gptoss_20b","sop","Benign","Oncogenic",0
+"clinvar","gptoss_20b","sop","Oncogenic","Likely Oncogenic",47
+"clinvar","gptoss_20b","sop","Likely Oncogenic","Likely Oncogenic",164
+"clinvar","gptoss_20b","sop","VUS","Likely Oncogenic",36
+"clinvar","gptoss_20b","sop","Likely Benign","Likely Oncogenic",1
+"clinvar","gptoss_20b","sop","Benign","Likely Oncogenic",0
+"clinvar","gptoss_20b","sop","Oncogenic","VUS",48
+"clinvar","gptoss_20b","sop","Likely Oncogenic","VUS",157
+"clinvar","gptoss_20b","sop","VUS","VUS",177
+"clinvar","gptoss_20b","sop","Likely Benign","VUS",2
+"clinvar","gptoss_20b","sop","Benign","VUS",3
+"clinvar","gptoss_20b","sop","Oncogenic","Likely Benign",0
+"clinvar","gptoss_20b","sop","Likely Oncogenic","Likely Benign",3
+"clinvar","gptoss_20b","sop","VUS","Likely Benign",0
+"clinvar","gptoss_20b","sop","Likely Benign","Likely Benign",2
+"clinvar","gptoss_20b","sop","Benign","Likely Benign",0
+"clinvar","gptoss_20b","sop","Oncogenic","Benign",0
+"clinvar","gptoss_20b","sop","Likely Oncogenic","Benign",0
+"clinvar","gptoss_20b","sop","VUS","Benign",0
+"clinvar","gptoss_20b","sop","Likely Benign","Benign",0
+"clinvar","gptoss_20b","sop","Benign","Benign",1
+"expert","gptoss_20b","sop","Oncogenic","Oncogenic",11
+"expert","gptoss_20b","sop","Likely Oncogenic","Oncogenic",7
+"expert","gptoss_20b","sop","VUS","Oncogenic",2
+"expert","gptoss_20b","sop","Likely Benign","Oncogenic",0
+"expert","gptoss_20b","sop","Benign","Oncogenic",0
+"expert","gptoss_20b","sop","Oncogenic","Likely Oncogenic",6
+"expert","gptoss_20b","sop","Likely Oncogenic","Likely Oncogenic",7
+"expert","gptoss_20b","sop","VUS","Likely Oncogenic",4
+"expert","gptoss_20b","sop","Likely Benign","Likely Oncogenic",1
+"expert","gptoss_20b","sop","Benign","Likely Oncogenic",1
+"expert","gptoss_20b","sop","Oncogenic","VUS",1
+"expert","gptoss_20b","sop","Likely Oncogenic","VUS",11
+"expert","gptoss_20b","sop","VUS","VUS",32
+"expert","gptoss_20b","sop","Likely Benign","VUS",3
+"expert","gptoss_20b","sop","Benign","VUS",6
+"expert","gptoss_20b","sop","Oncogenic","Likely Benign",0
+"expert","gptoss_20b","sop","Likely Oncogenic","Likely Benign",0
+"expert","gptoss_20b","sop","VUS","Likely Benign",0
+"expert","gptoss_20b","sop","Likely Benign","Likely Benign",1
+"expert","gptoss_20b","sop","Benign","Likely Benign",0
+"expert","gptoss_20b","sop","Oncogenic","Benign",0
+"expert","gptoss_20b","sop","Likely Oncogenic","Benign",0
+"expert","gptoss_20b","sop","VUS","Benign",0
+"expert","gptoss_20b","sop","Likely Benign","Benign",0
+"expert","gptoss_20b","sop","Benign","Benign",1
+"clinvar","kimi","sop","Oncogenic","Oncogenic",118
+"clinvar","kimi","sop","Likely Oncogenic","Oncogenic",210
+"clinvar","kimi","sop","VUS","Oncogenic",49
+"clinvar","kimi","sop","Likely Benign","Oncogenic",1
+"clinvar","kimi","sop","Benign","Oncogenic",0
+"clinvar","kimi","sop","Oncogenic","Likely Oncogenic",37
+"clinvar","kimi","sop","Likely Oncogenic","Likely Oncogenic",103
+"clinvar","kimi","sop","VUS","Likely Oncogenic",60
+"clinvar","kimi","sop","Likely Benign","Likely Oncogenic",0
+"clinvar","kimi","sop","Benign","Likely Oncogenic",1
+"clinvar","kimi","sop","Oncogenic","VUS",11
+"clinvar","kimi","sop","Likely Oncogenic","VUS",29
+"clinvar","kimi","sop","VUS","VUS",109
+"clinvar","kimi","sop","Likely Benign","VUS",2
+"clinvar","kimi","sop","Benign","VUS",2
+"clinvar","kimi","sop","Oncogenic","Likely Benign",0
+"clinvar","kimi","sop","Likely Oncogenic","Likely Benign",2
+"clinvar","kimi","sop","VUS","Likely Benign",7
+"clinvar","kimi","sop","Likely Benign","Likely Benign",2
+"clinvar","kimi","sop","Benign","Likely Benign",0
+"clinvar","kimi","sop","Oncogenic","Benign",1
+"clinvar","kimi","sop","Likely Oncogenic","Benign",1
+"clinvar","kimi","sop","VUS","Benign",0
+"clinvar","kimi","sop","Likely Benign","Benign",0
+"clinvar","kimi","sop","Benign","Benign",1
+"expert","kimi","sop","Oncogenic","Oncogenic",14
+"expert","kimi","sop","Likely Oncogenic","Oncogenic",16
+"expert","kimi","sop","VUS","Oncogenic",8
+"expert","kimi","sop","Likely Benign","Oncogenic",0
+"expert","kimi","sop","Benign","Oncogenic",0
+"expert","kimi","sop","Oncogenic","Likely Oncogenic",4
+"expert","kimi","sop","Likely Oncogenic","Likely Oncogenic",7
+"expert","kimi","sop","VUS","Likely Oncogenic",15
+"expert","kimi","sop","Likely Benign","Likely Oncogenic",2
+"expert","kimi","sop","Benign","Likely Oncogenic",2
+"expert","kimi","sop","Oncogenic","VUS",0
+"expert","kimi","sop","Likely Oncogenic","VUS",2
+"expert","kimi","sop","VUS","VUS",12
+"expert","kimi","sop","Likely Benign","VUS",2
+"expert","kimi","sop","Benign","VUS",5
+"expert","kimi","sop","Oncogenic","Likely Benign",0
+"expert","kimi","sop","Likely Oncogenic","Likely Benign",0
+"expert","kimi","sop","VUS","Likely Benign",3
+"expert","kimi","sop","Likely Benign","Likely Benign",1
+"expert","kimi","sop","Benign","Likely Benign",1
+"expert","kimi","sop","Oncogenic","Benign",0
+"expert","kimi","sop","Likely Oncogenic","Benign",0
+"expert","kimi","sop","VUS","Benign",0
+"expert","kimi","sop","Likely Benign","Benign",0
+"expert","kimi","sop","Benign","Benign",0
+"clinvar","qwen3_14b","sop","Oncogenic","Oncogenic",79
+"clinvar","qwen3_14b","sop","Likely Oncogenic","Oncogenic",168
+"clinvar","qwen3_14b","sop","VUS","Oncogenic",24
+"clinvar","qwen3_14b","sop","Likely Benign","Oncogenic",0
+"clinvar","qwen3_14b","sop","Benign","Oncogenic",0
+"clinvar","qwen3_14b","sop","Oncogenic","Likely Oncogenic",48
+"clinvar","qwen3_14b","sop","Likely Oncogenic","Likely Oncogenic",109
+"clinvar","qwen3_14b","sop","VUS","Likely Oncogenic",54
+"clinvar","qwen3_14b","sop","Likely Benign","Likely Oncogenic",1
+"clinvar","qwen3_14b","sop","Benign","Likely Oncogenic",3
+"clinvar","qwen3_14b","sop","Oncogenic","VUS",40
+"clinvar","qwen3_14b","sop","Likely Oncogenic","VUS",67
+"clinvar","qwen3_14b","sop","VUS","VUS",145
+"clinvar","qwen3_14b","sop","Likely Benign","VUS",3
+"clinvar","qwen3_14b","sop","Benign","VUS",1
+"clinvar","qwen3_14b","sop","Oncogenic","Likely Benign",0
+"clinvar","qwen3_14b","sop","Likely Oncogenic","Likely Benign",1
+"clinvar","qwen3_14b","sop","VUS","Likely Benign",1
+"clinvar","qwen3_14b","sop","Likely Benign","Likely Benign",0
+"clinvar","qwen3_14b","sop","Benign","Likely Benign",0
+"clinvar","qwen3_14b","sop","Oncogenic","Benign",0
+"clinvar","qwen3_14b","sop","Likely Oncogenic","Benign",0
+"clinvar","qwen3_14b","sop","VUS","Benign",0
+"clinvar","qwen3_14b","sop","Likely Benign","Benign",1
+"clinvar","qwen3_14b","sop","Benign","Benign",0
+"expert","qwen3_14b","sop","Oncogenic","Oncogenic",9
+"expert","qwen3_14b","sop","Likely Oncogenic","Oncogenic",4
+"expert","qwen3_14b","sop","VUS","Oncogenic",9
+"expert","qwen3_14b","sop","Likely Benign","Oncogenic",1
+"expert","qwen3_14b","sop","Benign","Oncogenic",2
+"expert","qwen3_14b","sop","Oncogenic","Likely Oncogenic",6
+"expert","qwen3_14b","sop","Likely Oncogenic","Likely Oncogenic",4
+"expert","qwen3_14b","sop","VUS","Likely Oncogenic",6
+"expert","qwen3_14b","sop","Likely Benign","Likely Oncogenic",1
+"expert","qwen3_14b","sop","Benign","Likely Oncogenic",1
+"expert","qwen3_14b","sop","Oncogenic","VUS",3
+"expert","qwen3_14b","sop","Likely Oncogenic","VUS",17
+"expert","qwen3_14b","sop","VUS","VUS",23
+"expert","qwen3_14b","sop","Likely Benign","VUS",3
+"expert","qwen3_14b","sop","Benign","VUS",5
+"expert","qwen3_14b","sop","Oncogenic","Likely Benign",0
+"expert","qwen3_14b","sop","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_14b","sop","VUS","Likely Benign",0
+"expert","qwen3_14b","sop","Likely Benign","Likely Benign",0
+"expert","qwen3_14b","sop","Benign","Likely Benign",0
+"expert","qwen3_14b","sop","Oncogenic","Benign",0
+"expert","qwen3_14b","sop","Likely Oncogenic","Benign",0
+"expert","qwen3_14b","sop","VUS","Benign",0
+"expert","qwen3_14b","sop","Likely Benign","Benign",0
+"expert","qwen3_14b","sop","Benign","Benign",0
+"clinvar","qwen3_235b","sop","Oncogenic","Oncogenic",97
+"clinvar","qwen3_235b","sop","Likely Oncogenic","Oncogenic",104
+"clinvar","qwen3_235b","sop","VUS","Oncogenic",60
+"clinvar","qwen3_235b","sop","Likely Benign","Oncogenic",0
+"clinvar","qwen3_235b","sop","Benign","Oncogenic",1
+"clinvar","qwen3_235b","sop","Oncogenic","Likely Oncogenic",58
+"clinvar","qwen3_235b","sop","Likely Oncogenic","Likely Oncogenic",211
+"clinvar","qwen3_235b","sop","VUS","Likely Oncogenic",68
+"clinvar","qwen3_235b","sop","Likely Benign","Likely Oncogenic",2
+"clinvar","qwen3_235b","sop","Benign","Likely Oncogenic",1
+"clinvar","qwen3_235b","sop","Oncogenic","VUS",11
+"clinvar","qwen3_235b","sop","Likely Oncogenic","VUS",25
+"clinvar","qwen3_235b","sop","VUS","VUS",94
+"clinvar","qwen3_235b","sop","Likely Benign","VUS",0
+"clinvar","qwen3_235b","sop","Benign","VUS",2
+"clinvar","qwen3_235b","sop","Oncogenic","Likely Benign",1
+"clinvar","qwen3_235b","sop","Likely Oncogenic","Likely Benign",5
+"clinvar","qwen3_235b","sop","VUS","Likely Benign",1
+"clinvar","qwen3_235b","sop","Likely Benign","Likely Benign",2
+"clinvar","qwen3_235b","sop","Benign","Likely Benign",0
+"clinvar","qwen3_235b","sop","Oncogenic","Benign",0
+"clinvar","qwen3_235b","sop","Likely Oncogenic","Benign",0
+"clinvar","qwen3_235b","sop","VUS","Benign",2
+"clinvar","qwen3_235b","sop","Likely Benign","Benign",1
+"clinvar","qwen3_235b","sop","Benign","Benign",0
+"expert","qwen3_235b","sop","Oncogenic","Oncogenic",11
+"expert","qwen3_235b","sop","Likely Oncogenic","Oncogenic",16
+"expert","qwen3_235b","sop","VUS","Oncogenic",16
+"expert","qwen3_235b","sop","Likely Benign","Oncogenic",2
+"expert","qwen3_235b","sop","Benign","Oncogenic",4
+"expert","qwen3_235b","sop","Oncogenic","Likely Oncogenic",4
+"expert","qwen3_235b","sop","Likely Oncogenic","Likely Oncogenic",7
+"expert","qwen3_235b","sop","VUS","Likely Oncogenic",12
+"expert","qwen3_235b","sop","Likely Benign","Likely Oncogenic",0
+"expert","qwen3_235b","sop","Benign","Likely Oncogenic",2
+"expert","qwen3_235b","sop","Oncogenic","VUS",2
+"expert","qwen3_235b","sop","Likely Oncogenic","VUS",2
+"expert","qwen3_235b","sop","VUS","VUS",10
+"expert","qwen3_235b","sop","Likely Benign","VUS",3
+"expert","qwen3_235b","sop","Benign","VUS",2
+"expert","qwen3_235b","sop","Oncogenic","Likely Benign",1
+"expert","qwen3_235b","sop","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_235b","sop","VUS","Likely Benign",0
+"expert","qwen3_235b","sop","Likely Benign","Likely Benign",0
+"expert","qwen3_235b","sop","Benign","Likely Benign",0
+"expert","qwen3_235b","sop","Oncogenic","Benign",0
+"expert","qwen3_235b","sop","Likely Oncogenic","Benign",0
+"expert","qwen3_235b","sop","VUS","Benign",0
+"expert","qwen3_235b","sop","Likely Benign","Benign",0
+"expert","qwen3_235b","sop","Benign","Benign",0
+"clinvar","qwen3_32b","sop","Oncogenic","Oncogenic",86
+"clinvar","qwen3_32b","sop","Likely Oncogenic","Oncogenic",178
+"clinvar","qwen3_32b","sop","VUS","Oncogenic",44
+"clinvar","qwen3_32b","sop","Likely Benign","Oncogenic",0
+"clinvar","qwen3_32b","sop","Benign","Oncogenic",1
+"clinvar","qwen3_32b","sop","Oncogenic","Likely Oncogenic",59
+"clinvar","qwen3_32b","sop","Likely Oncogenic","Likely Oncogenic",137
+"clinvar","qwen3_32b","sop","VUS","Likely Oncogenic",99
+"clinvar","qwen3_32b","sop","Likely Benign","Likely Oncogenic",1
+"clinvar","qwen3_32b","sop","Benign","Likely Oncogenic",0
+"clinvar","qwen3_32b","sop","Oncogenic","VUS",22
+"clinvar","qwen3_32b","sop","Likely Oncogenic","VUS",29
+"clinvar","qwen3_32b","sop","VUS","VUS",82
+"clinvar","qwen3_32b","sop","Likely Benign","VUS",3
+"clinvar","qwen3_32b","sop","Benign","VUS",3
+"clinvar","qwen3_32b","sop","Oncogenic","Likely Benign",0
+"clinvar","qwen3_32b","sop","Likely Oncogenic","Likely Benign",1
+"clinvar","qwen3_32b","sop","VUS","Likely Benign",0
+"clinvar","qwen3_32b","sop","Likely Benign","Likely Benign",1
+"clinvar","qwen3_32b","sop","Benign","Likely Benign",0
+"clinvar","qwen3_32b","sop","Oncogenic","Benign",0
+"clinvar","qwen3_32b","sop","Likely Oncogenic","Benign",0
+"clinvar","qwen3_32b","sop","VUS","Benign",0
+"clinvar","qwen3_32b","sop","Likely Benign","Benign",0
+"clinvar","qwen3_32b","sop","Benign","Benign",0
+"expert","qwen3_32b","sop","Oncogenic","Oncogenic",12
+"expert","qwen3_32b","sop","Likely Oncogenic","Oncogenic",16
+"expert","qwen3_32b","sop","VUS","Oncogenic",9
+"expert","qwen3_32b","sop","Likely Benign","Oncogenic",1
+"expert","qwen3_32b","sop","Benign","Oncogenic",0
+"expert","qwen3_32b","sop","Oncogenic","Likely Oncogenic",4
+"expert","qwen3_32b","sop","Likely Oncogenic","Likely Oncogenic",7
+"expert","qwen3_32b","sop","VUS","Likely Oncogenic",21
+"expert","qwen3_32b","sop","Likely Benign","Likely Oncogenic",1
+"expert","qwen3_32b","sop","Benign","Likely Oncogenic",2
+"expert","qwen3_32b","sop","Oncogenic","VUS",2
+"expert","qwen3_32b","sop","Likely Oncogenic","VUS",2
+"expert","qwen3_32b","sop","VUS","VUS",8
+"expert","qwen3_32b","sop","Likely Benign","VUS",3
+"expert","qwen3_32b","sop","Benign","VUS",6
+"expert","qwen3_32b","sop","Oncogenic","Likely Benign",0
+"expert","qwen3_32b","sop","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_32b","sop","VUS","Likely Benign",0
+"expert","qwen3_32b","sop","Likely Benign","Likely Benign",0
+"expert","qwen3_32b","sop","Benign","Likely Benign",0
+"expert","qwen3_32b","sop","Oncogenic","Benign",0
+"expert","qwen3_32b","sop","Likely Oncogenic","Benign",0
+"expert","qwen3_32b","sop","VUS","Benign",0
+"expert","qwen3_32b","sop","Likely Benign","Benign",0
+"expert","qwen3_32b","sop","Benign","Benign",0
+"clinvar","qwen3_8b","sop","Oncogenic","Oncogenic",32
+"clinvar","qwen3_8b","sop","Likely Oncogenic","Oncogenic",8
+"clinvar","qwen3_8b","sop","VUS","Oncogenic",5
+"clinvar","qwen3_8b","sop","Likely Benign","Oncogenic",1
+"clinvar","qwen3_8b","sop","Benign","Oncogenic",0
+"clinvar","qwen3_8b","sop","Oncogenic","Likely Oncogenic",43
+"clinvar","qwen3_8b","sop","Likely Oncogenic","Likely Oncogenic",64
+"clinvar","qwen3_8b","sop","VUS","Likely Oncogenic",25
+"clinvar","qwen3_8b","sop","Likely Benign","Likely Oncogenic",0
+"clinvar","qwen3_8b","sop","Benign","Likely Oncogenic",2
+"clinvar","qwen3_8b","sop","Oncogenic","VUS",92
+"clinvar","qwen3_8b","sop","Likely Oncogenic","VUS",273
+"clinvar","qwen3_8b","sop","VUS","VUS",193
+"clinvar","qwen3_8b","sop","Likely Benign","VUS",3
+"clinvar","qwen3_8b","sop","Benign","VUS",2
+"clinvar","qwen3_8b","sop","Oncogenic","Likely Benign",0
+"clinvar","qwen3_8b","sop","Likely Oncogenic","Likely Benign",0
+"clinvar","qwen3_8b","sop","VUS","Likely Benign",2
+"clinvar","qwen3_8b","sop","Likely Benign","Likely Benign",1
+"clinvar","qwen3_8b","sop","Benign","Likely Benign",0
+"clinvar","qwen3_8b","sop","Oncogenic","Benign",0
+"clinvar","qwen3_8b","sop","Likely Oncogenic","Benign",0
+"clinvar","qwen3_8b","sop","VUS","Benign",0
+"clinvar","qwen3_8b","sop","Likely Benign","Benign",0
+"clinvar","qwen3_8b","sop","Benign","Benign",0
+"expert","qwen3_8b","sop","Oncogenic","Oncogenic",5
+"expert","qwen3_8b","sop","Likely Oncogenic","Oncogenic",4
+"expert","qwen3_8b","sop","VUS","Oncogenic",2
+"expert","qwen3_8b","sop","Likely Benign","Oncogenic",1
+"expert","qwen3_8b","sop","Benign","Oncogenic",2
+"expert","qwen3_8b","sop","Oncogenic","Likely Oncogenic",7
+"expert","qwen3_8b","sop","Likely Oncogenic","Likely Oncogenic",6
+"expert","qwen3_8b","sop","VUS","Likely Oncogenic",7
+"expert","qwen3_8b","sop","Likely Benign","Likely Oncogenic",1
+"expert","qwen3_8b","sop","Benign","Likely Oncogenic",1
+"expert","qwen3_8b","sop","Oncogenic","VUS",6
+"expert","qwen3_8b","sop","Likely Oncogenic","VUS",15
+"expert","qwen3_8b","sop","VUS","VUS",29
+"expert","qwen3_8b","sop","Likely Benign","VUS",2
+"expert","qwen3_8b","sop","Benign","VUS",5
+"expert","qwen3_8b","sop","Oncogenic","Likely Benign",0
+"expert","qwen3_8b","sop","Likely Oncogenic","Likely Benign",0
+"expert","qwen3_8b","sop","VUS","Likely Benign",0
+"expert","qwen3_8b","sop","Likely Benign","Likely Benign",1
+"expert","qwen3_8b","sop","Benign","Likely Benign",0
+"expert","qwen3_8b","sop","Oncogenic","Benign",0
+"expert","qwen3_8b","sop","Likely Oncogenic","Benign",0
+"expert","qwen3_8b","sop","VUS","Benign",0
+"expert","qwen3_8b","sop","Likely Benign","Benign",0
+"expert","qwen3_8b","sop","Benign","Benign",0

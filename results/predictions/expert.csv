@@ -1,0 +1,2257 @@
+entry_id,model,prompt,predicted_label,valid,score
+expert_1,biomedlm,basic,Oncogenic,1,
+expert_2,biomedlm,basic,Oncogenic,1,
+expert_3,biomedlm,basic,Oncogenic,1,
+expert_4,biomedlm,basic,Oncogenic,1,
+expert_5,biomedlm,basic,Oncogenic,1,
+expert_6,biomedlm,basic,Oncogenic,1,
+expert_7,biomedlm,basic,Oncogenic,1,
+expert_8,biomedlm,basic,Oncogenic,1,
+expert_9,biomedlm,basic,Oncogenic,1,
+expert_10,biomedlm,basic,Oncogenic,1,
+expert_11,biomedlm,basic,Oncogenic,1,
+expert_12,biomedlm,basic,Oncogenic,1,
+expert_13,biomedlm,basic,Oncogenic,1,
+expert_14,biomedlm,basic,Oncogenic,1,
+expert_15,biomedlm,basic,Oncogenic,1,
+expert_16,biomedlm,basic,Oncogenic,1,
+expert_17,biomedlm,basic,Oncogenic,1,
+expert_18,biomedlm,basic,Oncogenic,1,
+expert_19,biomedlm,basic,Oncogenic,1,
+expert_20,biomedlm,basic,Oncogenic,1,
+expert_21,biomedlm,basic,Oncogenic,1,
+expert_22,biomedlm,basic,Oncogenic,1,
+expert_23,biomedlm,basic,Oncogenic,1,
+expert_24,biomedlm,basic,Oncogenic,1,
+expert_25,biomedlm,basic,Oncogenic,1,
+expert_26,biomedlm,basic,Oncogenic,1,
+expert_27,biomedlm,basic,Oncogenic,1,
+expert_28,biomedlm,basic,Oncogenic,1,
+expert_29,biomedlm,basic,Oncogenic,1,
+expert_30,biomedlm,basic,Oncogenic,1,
+expert_31,biomedlm,basic,Oncogenic,1,
+expert_32,biomedlm,basic,Oncogenic,1,
+expert_33,biomedlm,basic,Oncogenic,1,
+expert_34,biomedlm,basic,Oncogenic,1,
+expert_35,biomedlm,basic,Oncogenic,1,
+expert_36,biomedlm,basic,Oncogenic,1,
+expert_37,biomedlm,basic,Oncogenic,1,
+expert_38,biomedlm,basic,Oncogenic,1,
+expert_39,biomedlm,basic,Oncogenic,1,
+expert_40,biomedlm,basic,Oncogenic,1,
+expert_41,biomedlm,basic,Oncogenic,1,
+expert_42,biomedlm,basic,Oncogenic,1,
+expert_43,biomedlm,basic,Oncogenic,1,
+expert_44,biomedlm,basic,Oncogenic,1,
+expert_45,biomedlm,basic,Oncogenic,1,
+expert_46,biomedlm,basic,Oncogenic,1,
+expert_47,biomedlm,basic,Oncogenic,1,
+expert_48,biomedlm,basic,Oncogenic,1,
+expert_49,biomedlm,basic,Oncogenic,1,
+expert_50,biomedlm,basic,Oncogenic,1,
+expert_51,biomedlm,basic,Oncogenic,1,
+expert_52,biomedlm,basic,Oncogenic,1,
+expert_53,biomedlm,basic,Oncogenic,1,
+expert_54,biomedlm,basic,Oncogenic,1,
+expert_55,biomedlm,basic,Oncogenic,1,
+expert_56,biomedlm,basic,Oncogenic,1,
+expert_57,biomedlm,basic,Oncogenic,1,
+expert_58,biomedlm,basic,,0,
+expert_59,biomedlm,basic,Oncogenic,1,
+expert_60,biomedlm,basic,Oncogenic,1,
+expert_61,biomedlm,basic,Oncogenic,1,
+expert_62,biomedlm,basic,Oncogenic,1,
+expert_63,biomedlm,basic,,0,
+expert_64,biomedlm,basic,Oncogenic,1,
+expert_65,biomedlm,basic,Oncogenic,1,
+expert_66,biomedlm,basic,,0,
+expert_67,biomedlm,basic,Oncogenic,1,
+expert_68,biomedlm,basic,Oncogenic,1,
+expert_69,biomedlm,basic,Oncogenic,1,
+expert_70,biomedlm,basic,Oncogenic,1,
+expert_71,biomedlm,basic,,0,
+expert_72,biomedlm,basic,Oncogenic,1,
+expert_73,biomedlm,basic,Oncogenic,1,
+expert_74,biomedlm,basic,Oncogenic,1,
+expert_75,biomedlm,basic,Oncogenic,1,
+expert_76,biomedlm,basic,Oncogenic,1,
+expert_77,biomedlm,basic,Oncogenic,1,
+expert_78,biomedlm,basic,Oncogenic,1,
+expert_79,biomedlm,basic,Oncogenic,1,
+expert_80,biomedlm,basic,Oncogenic,1,
+expert_81,biomedlm,basic,Oncogenic,1,
+expert_82,biomedlm,basic,Oncogenic,1,
+expert_83,biomedlm,basic,Oncogenic,1,
+expert_84,biomedlm,basic,Oncogenic,1,
+expert_85,biomedlm,basic,Oncogenic,1,
+expert_86,biomedlm,basic,Oncogenic,1,
+expert_87,biomedlm,basic,,0,
+expert_88,biomedlm,basic,Oncogenic,1,
+expert_89,biomedlm,basic,,0,
+expert_90,biomedlm,basic,,0,
+expert_91,biomedlm,basic,,0,
+expert_92,biomedlm,basic,,0,
+expert_93,biomedlm,basic,Oncogenic,1,
+expert_94,biomedlm,basic,Oncogenic,1,
+expert_1,biomedlm,sop,,0,
+expert_2,biomedlm,sop,,0,
+expert_3,biomedlm,sop,,0,
+expert_4,biomedlm,sop,Benign,1,
+expert_5,biomedlm,sop,,0,
+expert_6,biomedlm,sop,Benign,1,
+expert_7,biomedlm,sop,,0,
+expert_8,biomedlm,sop,,0,
+expert_9,biomedlm,sop,VUS,1,
+expert_10,biomedlm,sop,VUS,1,
+expert_11,biomedlm,sop,,0,
+expert_12,biomedlm,sop,,0,
+expert_13,biomedlm,sop,,0,
+expert_14,biomedlm,sop,Oncogenic,1,
+expert_15,biomedlm,sop,,0,
+expert_16,biomedlm,sop,Oncogenic,1,
+expert_17,biomedlm,sop,,0,
+expert_18,biomedlm,sop,VUS,1,
+expert_19,biomedlm,sop,Benign,1,
+expert_20,biomedlm,sop,,0,
+expert_21,biomedlm,sop,,0,
+expert_22,biomedlm,sop,,0,
+expert_23,biomedlm,sop,Likely Benign,1,
+expert_24,biomedlm,sop,VUS,1,
+expert_25,biomedlm,sop,Oncogenic,1,
+expert_26,biomedlm,sop,VUS,1,
+expert_27,biomedlm,sop,Likely Benign,1,
+expert_28,biomedlm,sop,,0,
+expert_29,biomedlm,sop,VUS,1,
+expert_30,biomedlm,sop,Benign,1,
+expert_31,biomedlm,sop,,0,
+expert_32,biomedlm,sop,,0,
+expert_33,biomedlm,sop,,0,
+expert_34,biomedlm,sop,Benign,1,
+expert_35,biomedlm,sop,,0,
+expert_36,biomedlm,sop,VUS,1,
+expert_37,biomedlm,sop,,0,
+expert_38,biomedlm,sop,,0,
+expert_39,biomedlm,sop,,0,
+expert_40,biomedlm,sop,Likely Benign,1,
+expert_41,biomedlm,sop,,0,
+expert_42,biomedlm,sop,VUS,1,
+expert_43,biomedlm,sop,Benign,1,
+expert_44,biomedlm,sop,VUS,1,
+expert_45,biomedlm,sop,Benign,1,
+expert_46,biomedlm,sop,,0,
+expert_47,biomedlm,sop,Benign,1,
+expert_48,biomedlm,sop,VUS,1,
+expert_49,biomedlm,sop,,0,
+expert_50,biomedlm,sop,,0,
+expert_51,biomedlm,sop,VUS,1,
+expert_52,biomedlm,sop,,0,
+expert_53,biomedlm,sop,VUS,1,
+expert_54,biomedlm,sop,,0,
+expert_55,biomedlm,sop,,0,
+expert_56,biomedlm,sop,,0,
+expert_57,biomedlm,sop,Benign,1,
+expert_58,biomedlm,sop,,0,
+expert_59,biomedlm,sop,VUS,1,
+expert_60,biomedlm,sop,,0,
+expert_61,biomedlm,sop,Likely Benign,1,
+expert_62,biomedlm,sop,,0,
+expert_63,biomedlm,sop,,0,
+expert_64,biomedlm,sop,VUS,1,
+expert_65,biomedlm,sop,VUS,1,
+expert_66,biomedlm,sop,,0,
+expert_67,biomedlm,sop,VUS,1,
+expert_68,biomedlm,sop,,0,
+expert_69,biomedlm,sop,Benign,1,
+expert_70,biomedlm,sop,,0,
+expert_71,biomedlm,sop,Likely Benign,1,
+expert_72,biomedlm,sop,,0,
+expert_73,biomedlm,sop,,0,
+expert_74,biomedlm,sop,Likely Benign,1,
+expert_75,biomedlm,sop,Benign,1,
+expert_76,biomedlm,sop,,0,
+expert_77,biomedlm,sop,,0,
+expert_78,biomedlm,sop,,0,
+expert_79,biomedlm,sop,,0,
+expert_80,biomedlm,sop,Benign,1,
+expert_81,biomedlm,sop,VUS,1,
+expert_82,biomedlm,sop,Benign,1,
+expert_83,biomedlm,sop,VUS,1,
+expert_84,biomedlm,sop,Benign,1,
+expert_85,biomedlm,sop,,0,
+expert_86,biomedlm,sop,VUS,1,
+expert_87,biomedlm,sop,,0,
+expert_88,biomedlm,sop,,0,
+expert_89,biomedlm,sop,Benign,1,
+expert_90,biomedlm,sop,Benign,1,
+expert_91,biomedlm,sop,Benign,1,
+expert_92,biomedlm,sop,VUS,1,
+expert_93,biomedlm,sop,Benign,1,
+expert_94,biomedlm,sop,VUS,1,
+expert_1,deepseek,basic,Oncogenic,1,
+expert_2,deepseek,basic,Oncogenic,1,
+expert_3,deepseek,basic,Oncogenic,1,
+expert_4,deepseek,basic,Oncogenic,1,
+expert_5,deepseek,basic,Oncogenic,1,
+expert_6,deepseek,basic,Oncogenic,1,
+expert_7,deepseek,basic,Likely Benign,1,
+expert_8,deepseek,basic,Likely Oncogenic,1,
+expert_9,deepseek,basic,VUS,1,
+expert_10,deepseek,basic,VUS,1,
+expert_11,deepseek,basic,Oncogenic,1,
+expert_12,deepseek,basic,VUS,1,
+expert_13,deepseek,basic,Oncogenic,1,
+expert_14,deepseek,basic,VUS,1,
+expert_15,deepseek,basic,VUS,1,
+expert_16,deepseek,basic,Likely Oncogenic,1,
+expert_17,deepseek,basic,Likely Oncogenic,1,
+expert_18,deepseek,basic,Oncogenic,1,
+expert_19,deepseek,basic,Oncogenic,1,
+expert_20,deepseek,basic,VUS,1,
+expert_21,deepseek,basic,Likely Oncogenic,1,
+expert_22,deepseek,basic,Oncogenic,1,
+expert_23,deepseek,basic,Likely Oncogenic,1,
+expert_24,deepseek,basic,Oncogenic,1,
+expert_25,deepseek,basic,Oncogenic,1,
+expert_26,deepseek,basic,Oncogenic,1,
+expert_27,deepseek,basic,Oncogenic,1,
+expert_28,deepseek,basic,Oncogenic,1,
+expert_29,deepseek,basic,Likely Oncogenic,1,
+expert_30,deepseek,basic,Likely Oncogenic,1,
+expert_31,deepseek,basic,Oncogenic,1,
+expert_32,deepseek,basic,Oncogenic,1,
+expert_33,deepseek,basic,VUS,1,
+expert_34,deepseek,basic,Oncogenic,1,
+expert_35,deepseek,basic,Oncogenic,1,
+expert_36,deepseek,basic,Oncogenic,1,
+expert_37,deepseek,basic,VUS,1,
+expert_38,deepseek,basic,VUS,1,
+expert_39,deepseek,basic,VUS,1,
+expert_40,deepseek,basic,VUS,1,
+expert_41,deepseek,basic,VUS,1,
+expert_42,deepseek,basic,VUS,1,
+expert_43,deepseek,basic,Oncogenic,1,
+expert_44,deepseek,basic,Oncogenic,1,
+expert_45,deepseek,basic,VUS,1,
+expert_46,deepseek,basic,VUS,1,
+expert_47,deepseek,basic,Oncogenic,1,
+expert_48,deepseek,basic,Oncogenic,1,
+expert_49,deepseek,basic,Oncogenic,1,
+expert_50,deepseek,basic,Oncogenic,1,
+expert_51,deepseek,basic,Oncogenic,1,
+expert_52,deepseek,basic,Oncogenic,1,
+expert_53,deepseek,basic,Oncogenic,1,
+expert_54,deepseek,basic,Oncogenic,1,
+expert_55,deepseek,basic,Likely Benign,1,
+expert_56,deepseek,basic,VUS,1,
+expert_57,deepseek,basic,Oncogenic,1,
+expert_58,deepseek,basic,Oncogenic,1,
+expert_59,deepseek,basic,Oncogenic,1,
+expert_60,deepseek,basic,Oncogenic,1,
+expert_61,deepseek,basic,Likely Oncogenic,1,
+expert_62,deepseek,basic,Oncogenic,1,
+expert_63,deepseek,basic,Likely Oncogenic,1,
+expert_64,deepseek,basic,Oncogenic,1,
+expert_65,deepseek,basic,Likely Oncogenic,1,
+expert_66,deepseek,basic,VUS,1,
+expert_67,deepseek,basic,Oncogenic,1,
+expert_68,deepseek,basic,Oncogenic,1,
+expert_69,deepseek,basic,Oncogenic,1,
+expert_70,deepseek,basic,Likely Oncogenic,1,
+expert_71,deepseek,basic,VUS,1,
+expert_72,deepseek,basic,Likely Oncogenic,1,
+expert_73,deepseek,basic,Likely Oncogenic,1,
+expert_74,deepseek,basic,Likely Oncogenic,1,
+expert_75,deepseek,basic,Oncogenic,1,
+expert_76,deepseek,basic,Oncogenic,1,
+expert_77,deepseek,basic,Likely Oncogenic,1,
+expert_78,deepseek,basic,Oncogenic,1,
+expert_79,deepseek,basic,Oncogenic,1,
+expert_80,deepseek,basic,Oncogenic,1,
+expert_81,deepseek,basic,VUS,1,
+expert_82,deepseek,basic,VUS,1,
+expert_83,deepseek,basic,VUS,1,
+expert_84,deepseek,basic,Benign,1,
+expert_85,deepseek,basic,Oncogenic,1,
+expert_86,deepseek,basic,Oncogenic,1,
+expert_87,deepseek,basic,Oncogenic,1,
+expert_88,deepseek,basic,Oncogenic,1,
+expert_89,deepseek,basic,Oncogenic,1,
+expert_90,deepseek,basic,Likely Benign,1,
+expert_91,deepseek,basic,Oncogenic,1,
+expert_92,deepseek,basic,Oncogenic,1,
+expert_93,deepseek,basic,Oncogenic,1,
+expert_94,deepseek,basic,Oncogenic,1,
+expert_1,deepseek,sop,Oncogenic,1,12
+expert_2,deepseek,sop,Oncogenic,1,12
+expert_3,deepseek,sop,Oncogenic,1,12
+expert_4,deepseek,sop,Oncogenic,1,12
+expert_5,deepseek,sop,Oncogenic,1,10
+expert_6,deepseek,sop,Oncogenic,1,11
+expert_7,deepseek,sop,VUS,1,1
+expert_8,deepseek,sop,Likely Oncogenic,1,8
+expert_9,deepseek,sop,VUS,1,1
+expert_10,deepseek,sop,Likely Oncogenic,1,6
+expert_11,deepseek,sop,Oncogenic,1,12
+expert_12,deepseek,sop,VUS,1,1
+expert_13,deepseek,sop,Oncogenic,1,12
+expert_14,deepseek,sop,Oncogenic,1,12
+expert_15,deepseek,sop,VUS,1,1
+expert_16,deepseek,sop,Likely Oncogenic,1,8
+expert_17,deepseek,sop,Likely Oncogenic,1,8
+expert_18,deepseek,sop,Oncogenic,1,12
+expert_19,deepseek,sop,Oncogenic,1,12
+expert_20,deepseek,sop,Likely Oncogenic,1,7
+expert_21,deepseek,sop,Oncogenic,1,10
+expert_22,deepseek,sop,Oncogenic,1,12
+expert_23,deepseek,sop,Oncogenic,1,11
+expert_24,deepseek,sop,Oncogenic,1,12
+expert_25,deepseek,sop,Oncogenic,1,16
+expert_26,deepseek,sop,Oncogenic,1,12
+expert_27,deepseek,sop,Oncogenic,1,12
+expert_28,deepseek,sop,Oncogenic,1,12
+expert_29,deepseek,sop,Oncogenic,1,12
+expert_30,deepseek,sop,Oncogenic,1,12
+expert_31,deepseek,sop,Likely Oncogenic,1,8
+expert_32,deepseek,sop,Oncogenic,1,13
+expert_33,deepseek,sop,VUS,1,1
+expert_34,deepseek,sop,Oncogenic,1,14
+expert_35,deepseek,sop,Oncogenic,1,12
+expert_36,deepseek,sop,Oncogenic,1,12
+expert_37,deepseek,sop,Likely Oncogenic,1,7
+expert_38,deepseek,sop,Oncogenic,1,11
+expert_39,deepseek,sop,Likely Oncogenic,1,6
+expert_40,deepseek,sop,VUS,1,2
+expert_41,deepseek,sop,VUS,1,1
+expert_42,deepseek,sop,VUS,1,0
+expert_43,deepseek,sop,Oncogenic,1,11
+expert_44,deepseek,sop,Oncogenic,1,12
+expert_45,deepseek,sop,VUS,1,1
+expert_46,deepseek,sop,VUS,1,1
+expert_47,deepseek,sop,Oncogenic,1,12
+expert_48,deepseek,sop,Oncogenic,1,12
+expert_49,deepseek,sop,Oncogenic,1,11
+expert_50,deepseek,sop,VUS,1,1
+expert_51,deepseek,sop,Oncogenic,1,11
+expert_52,deepseek,sop,Oncogenic,1,12
+expert_53,deepseek,sop,Oncogenic,1,12
+expert_54,deepseek,sop,Oncogenic,1,12
+expert_55,deepseek,sop,VUS,1,2
+expert_56,deepseek,sop,VUS,1,0
+expert_57,deepseek,sop,Oncogenic,1,12
+expert_58,deepseek,sop,Oncogenic,1,12
+expert_59,deepseek,sop,Likely Oncogenic,1,9
+expert_60,deepseek,sop,Likely Oncogenic,1,6
+expert_61,deepseek,sop,Likely Oncogenic,1,6
+expert_62,deepseek,sop,Likely Oncogenic,1,6
+expert_63,deepseek,sop,Likely Oncogenic,1,9
+expert_64,deepseek,sop,Likely Oncogenic,1,8
+expert_65,deepseek,sop,Likely Oncogenic,1,6
+expert_66,deepseek,sop,VUS,1,0
+expert_67,deepseek,sop,Likely Oncogenic,1,9
+expert_68,deepseek,sop,Oncogenic,1,11
+expert_69,deepseek,sop,Oncogenic,1,11
+expert_70,deepseek,sop,VUS,1,1
+expert_71,deepseek,sop,VUS,1,3
+expert_72,deepseek,sop,Likely Oncogenic,1,6
+expert_73,deepseek,sop,Likely Oncogenic,1,7
+expert_74,deepseek,sop,Oncogenic,1,13
+expert_75,deepseek,sop,Oncogenic,1,12
+expert_76,deepseek,sop,Likely Oncogenic,1,7
+expert_77,deepseek,sop,Likely Oncogenic,1,7
+expert_78,deepseek,sop,Oncogenic,1,10
+expert_79,deepseek,sop,Oncogenic,1,10
+expert_80,deepseek,sop,Likely Oncogenic,1,6
+expert_81,deepseek,sop,Benign,1,-10
+expert_82,deepseek,sop,Oncogenic,1,10
+expert_83,deepseek,sop,VUS,1,1
+expert_84,deepseek,sop,VUS,1,3
+expert_85,deepseek,sop,Oncogenic,1,10
+expert_86,deepseek,sop,Oncogenic,1,12
+expert_87,deepseek,sop,Oncogenic,1,12
+expert_88,deepseek,sop,Oncogenic,1,12
+expert_89,deepseek,sop,Likely Oncogenic,1,7
+expert_90,deepseek,sop,Oncogenic,1,10
+expert_91,deepseek,sop,Oncogenic,1,12
+expert_92,deepseek,sop,Oncogenic,1,12
+expert_93,deepseek,sop,Oncogenic,1,12
+expert_94,deepseek,sop,Oncogenic,1,12
+expert_1,gemini,basic,Oncogenic,1,
+expert_2,gemini,basic,Oncogenic,1,
+expert_3,gemini,basic,Oncogenic,1,
+expert_4,gemini,basic,Oncogenic,1,
+expert_5,gemini,basic,Oncogenic,1,
+expert_6,gemini,basic,Oncogenic,1,
+expert_7,gemini,basic,VUS,1,
+expert_8,gemini,basic,VUS,1,
+expert_9,gemini,basic,VUS,1,
+expert_10,gemini,basic,Likely Oncogenic,1,
+expert_11,gemini,basic,Oncogenic,1,
+expert_12,gemini,basic,VUS,1,
+expert_13,gemini,basic,Oncogenic,1,
+expert_14,gemini,basic,VUS,1,
+expert_15,gemini,basic,Likely Benign,1,
+expert_16,gemini,basic,Benign,1,
+expert_17,gemini,basic,VUS,1,
+expert_18,gemini,basic,Likely Oncogenic,1,
+expert_19,gemini,basic,Oncogenic,1,
+expert_20,gemini,basic,VUS,1,
+expert_21,gemini,basic,Oncogenic,1,
+expert_22,gemini,basic,VUS,1,
+expert_23,gemini,basic,Benign,1,
+expert_24,gemini,basic,Oncogenic,1,
+expert_25,gemini,basic,Oncogenic,1,
+expert_26,gemini,basic,Oncogenic,1,
+expert_27,gemini,basic,Oncogenic,1,
+expert_28,gemini,basic,Oncogenic,1,
+expert_29,gemini,basic,Oncogenic,1,
+expert_30,gemini,basic,Oncogenic,1,
+expert_31,gemini,basic,Oncogenic,1,
+expert_32,gemini,basic,Likely Oncogenic,1,
+expert_33,gemini,basic,Likely Oncogenic,1,
+expert_34,gemini,basic,Oncogenic,1,
+expert_35,gemini,basic,Oncogenic,1,
+expert_36,gemini,basic,Oncogenic,1,
+expert_37,gemini,basic,Benign,1,
+expert_38,gemini,basic,VUS,1,
+expert_39,gemini,basic,VUS,1,
+expert_40,gemini,basic,VUS,1,
+expert_41,gemini,basic,Benign,1,
+expert_42,gemini,basic,Likely Benign,1,
+expert_43,gemini,basic,Oncogenic,1,
+expert_44,gemini,basic,Oncogenic,1,
+expert_45,gemini,basic,Likely Oncogenic,1,
+expert_46,gemini,basic,Oncogenic,1,
+expert_47,gemini,basic,Oncogenic,1,
+expert_48,gemini,basic,Oncogenic,1,
+expert_49,gemini,basic,Oncogenic,1,
+expert_50,gemini,basic,Likely Oncogenic,1,
+expert_51,gemini,basic,Oncogenic,1,
+expert_52,gemini,basic,Oncogenic,1,
+expert_53,gemini,basic,Oncogenic,1,
+expert_54,gemini,basic,Oncogenic,1,
+expert_55,gemini,basic,VUS,1,
+expert_56,gemini,basic,Likely Oncogenic,1,
+expert_57,gemini,basic,Oncogenic,1,
+expert_58,gemini,basic,Oncogenic,1,
+expert_59,gemini,basic,Oncogenic,1,
+expert_60,gemini,basic,Oncogenic,1,
+expert_61,gemini,basic,Oncogenic,1,
+expert_62,gemini,basic,Likely Benign,1,
+expert_63,gemini,basic,Oncogenic,1,
+expert_64,gemini,basic,Benign,1,
+expert_65,gemini,basic,Benign,1,
+expert_66,gemini,basic,VUS,1,
+expert_67,gemini,basic,Oncogenic,1,
+expert_68,gemini,basic,Oncogenic,1,
+expert_69,gemini,basic,Oncogenic,1,
+expert_70,gemini,basic,Likely Oncogenic,1,
+expert_71,gemini,basic,Benign,1,
+expert_72,gemini,basic,Benign,1,
+expert_73,gemini,basic,Oncogenic,1,
+expert_74,gemini,basic,Oncogenic,1,
+expert_75,gemini,basic,Oncogenic,1,
+expert_76,gemini,basic,Oncogenic,1,
+expert_77,gemini,basic,Oncogenic,1,
+expert_78,gemini,basic,Oncogenic,1,
+expert_79,gemini,basic,Oncogenic,1,
+expert_80,gemini,basic,VUS,1,
+expert_81,gemini,basic,VUS,1,
+expert_82,gemini,basic,Benign,1,
+expert_83,gemini,basic,Likely Benign,1,
+expert_84,gemini,basic,VUS,1,
+expert_85,gemini,basic,Oncogenic,1,
+expert_86,gemini,basic,Oncogenic,1,
+expert_87,gemini,basic,Oncogenic,1,
+expert_88,gemini,basic,Oncogenic,1,
+expert_89,gemini,basic,Oncogenic,1,
+expert_90,gemini,basic,Likely Benign,1,
+expert_91,gemini,basic,Benign,1,
+expert_92,gemini,basic,Likely Benign,1,
+expert_93,gemini,basic,Oncogenic,1,
+expert_94,gemini,basic,Oncogenic,1,
+expert_1,gemini,sop,Oncogenic,1,10
+expert_2,gemini,sop,Oncogenic,1,+1
+expert_3,gemini,sop,Oncogenic,1,10
+expert_4,gemini,sop,Oncogenic,1,10
+expert_5,gemini,sop,Oncogenic,1,10
+expert_6,gemini,sop,Oncogenic,1,12
+expert_7,gemini,sop,VUS,1,1
+expert_8,gemini,sop,VUS,1,1
+expert_9,gemini,sop,VUS,1,1
+expert_10,gemini,sop,VUS,1,4
+expert_11,gemini,sop,Oncogenic,1,10
+expert_12,gemini,sop,VUS,1,1
+expert_13,gemini,sop,Oncogenic,1,10
+expert_14,gemini,sop,Likely Oncogenic,1,6
+expert_15,gemini,sop,VUS,1,2
+expert_16,gemini,sop,VUS,1,1
+expert_17,gemini,sop,Likely Oncogenic,1,6
+expert_18,gemini,sop,Oncogenic,1,10
+expert_19,gemini,sop,Likely Oncogenic,1,8
+expert_20,gemini,sop,VUS,1,4
+expert_21,gemini,sop,Oncogenic,1,10
+expert_22,gemini,sop,VUS,1,0
+expert_23,gemini,sop,VUS,1,4
+expert_24,gemini,sop,Oncogenic,1,10
+expert_25,gemini,sop,Oncogenic,1,10
+expert_26,gemini,sop,Oncogenic,1,10
+expert_27,gemini,sop,Oncogenic,1,10
+expert_28,gemini,sop,Oncogenic,1,10
+expert_29,gemini,sop,Oncogenic,1,10
+expert_30,gemini,sop,Oncogenic,1,1
+expert_31,gemini,sop,Oncogenic,1,11
+expert_32,gemini,sop,VUS,1,4
+expert_33,gemini,sop,VUS,1,4
+expert_34,gemini,sop,Oncogenic,1,10
+expert_35,gemini,sop,Oncogenic,1,14
+expert_36,gemini,sop,Oncogenic,1,1
+expert_37,gemini,sop,Benign,1,-9
+expert_38,gemini,sop,VUS,1,2
+expert_39,gemini,sop,VUS,1,4
+expert_40,gemini,sop,VUS,1,2
+expert_41,gemini,sop,Benign,1,-9
+expert_42,gemini,sop,Benign,1,-9
+expert_43,gemini,sop,Oncogenic,1,10
+expert_44,gemini,sop,Oncogenic,1,10
+expert_45,gemini,sop,Likely Oncogenic,1,8
+expert_46,gemini,sop,Likely Oncogenic,1,8
+expert_47,gemini,sop,Oncogenic,1,10
+expert_48,gemini,sop,Oncogenic,1,10
+expert_49,gemini,sop,Oncogenic,1,10
+expert_50,gemini,sop,Oncogenic,1,1
+expert_51,gemini,sop,Oncogenic,1,10
+expert_52,gemini,sop,Oncogenic,1,10
+expert_53,gemini,sop,Oncogenic,1,10
+expert_54,gemini,sop,Oncogenic,1,1
+expert_55,gemini,sop,VUS,1,1
+expert_56,gemini,sop,VUS,1,1
+expert_57,gemini,sop,Oncogenic,1,10
+expert_58,gemini,sop,Oncogenic,1,10
+expert_59,gemini,sop,Oncogenic,1,1
+expert_60,gemini,sop,Oncogenic,1,10
+expert_61,gemini,sop,Likely Oncogenic,1,1
+expert_62,gemini,sop,Likely Oncogenic,1,6
+expert_63,gemini,sop,Oncogenic,1,10
+expert_64,gemini,sop,Likely Benign,1,-4
+expert_65,gemini,sop,Benign,1,-13
+expert_66,gemini,sop,Likely Oncogenic,1,6
+expert_67,gemini,sop,Likely Oncogenic,1,7
+expert_68,gemini,sop,Likely Oncogenic,1,7
+expert_69,gemini,sop,Likely Oncogenic,1,7
+expert_70,gemini,sop,Likely Oncogenic,1,7
+expert_71,gemini,sop,Benign,1,-8
+expert_72,gemini,sop,VUS,1,1
+expert_73,gemini,sop,Oncogenic,1,1
+expert_74,gemini,sop,Oncogenic,1,11
+expert_75,gemini,sop,Oncogenic,1,11
+expert_76,gemini,sop,Oncogenic,1,10
+expert_77,gemini,sop,Oncogenic,1,11
+expert_78,gemini,sop,Oncogenic,1,10
+expert_79,gemini,sop,Oncogenic,1,10
+expert_80,gemini,sop,VUS,1,2
+expert_81,gemini,sop,VUS,1,1
+expert_82,gemini,sop,Benign,1,-8
+expert_83,gemini,sop,Likely Benign,1,-3
+expert_84,gemini,sop,Likely Benign,1,-3
+expert_85,gemini,sop,Oncogenic,1,10
+expert_86,gemini,sop,Oncogenic,1,10
+expert_87,gemini,sop,Oncogenic,1,1
+expert_88,gemini,sop,Likely Benign,1,-4
+expert_89,gemini,sop,Likely Benign,1,1
+expert_90,gemini,sop,Benign,1,-13
+expert_91,gemini,sop,Likely Benign,1,-4
+expert_92,gemini,sop,Likely Benign,1,-4
+expert_93,gemini,sop,Oncogenic,1,10
+expert_94,gemini,sop,Likely Benign,1,-4
+expert_1,genegpt,basic,Likely Oncogenic,1,
+expert_2,genegpt,basic,Oncogenic,1,
+expert_3,genegpt,basic,Likely Oncogenic,1,
+expert_4,genegpt,basic,Likely Oncogenic,1,
+expert_5,genegpt,basic,Oncogenic,1,
+expert_6,genegpt,basic,Oncogenic,1,
+expert_7,genegpt,basic,Oncogenic,1,
+expert_8,genegpt,basic,VUS,1,
+expert_9,genegpt,basic,Oncogenic,1,
+expert_10,genegpt,basic,Likely Oncogenic,1,
+expert_11,genegpt,basic,Likely Oncogenic,1,
+expert_12,genegpt,basic,VUS,1,
+expert_13,genegpt,basic,VUS,1,
+expert_14,genegpt,basic,Likely Oncogenic,1,
+expert_15,genegpt,basic,Oncogenic,1,
+expert_16,genegpt,basic,Oncogenic,1,
+expert_17,genegpt,basic,VUS,1,
+expert_18,genegpt,basic,Likely Oncogenic,1,
+expert_19,genegpt,basic,Likely Oncogenic,1,
+expert_20,genegpt,basic,Likely Oncogenic,1,
+expert_21,genegpt,basic,Likely Oncogenic,1,
+expert_22,genegpt,basic,Oncogenic,1,
+expert_23,genegpt,basic,Oncogenic,1,
+expert_24,genegpt,basic,Likely Oncogenic,1,
+expert_25,genegpt,basic,Likely Oncogenic,1,
+expert_26,genegpt,basic,Likely Oncogenic,1,
+expert_27,genegpt,basic,Likely Oncogenic,1,
+expert_28,genegpt,basic,Likely Oncogenic,1,
+expert_29,genegpt,basic,Likely Oncogenic,1,
+expert_30,genegpt,basic,Oncogenic,1,
+expert_31,genegpt,basic,Oncogenic,1,
+expert_32,genegpt,basic,Likely Oncogenic,1,
+expert_33,genegpt,basic,Likely Oncogenic,1,
+expert_34,genegpt,basic,Oncogenic,1,
+expert_35,genegpt,basic,Oncogenic,1,
+expert_36,genegpt,basic,Likely Oncogenic,1,
+expert_37,genegpt,basic,Likely Oncogenic,1,
+expert_38,genegpt,basic,Oncogenic,1,
+expert_39,genegpt,basic,Likely Oncogenic,1,
+expert_40,genegpt,basic,VUS,1,
+expert_41,genegpt,basic,Oncogenic,1,
+expert_42,genegpt,basic,Likely Oncogenic,1,
+expert_43,genegpt,basic,Likely Oncogenic,1,
+expert_44,genegpt,basic,Likely Oncogenic,1,
+expert_45,genegpt,basic,Likely Oncogenic,1,
+expert_46,genegpt,basic,Oncogenic,1,
+expert_47,genegpt,basic,Oncogenic,1,
+expert_48,genegpt,basic,Likely Oncogenic,1,
+expert_49,genegpt,basic,Likely Oncogenic,1,
+expert_50,genegpt,basic,Likely Oncogenic,1,
+expert_51,genegpt,basic,Likely Oncogenic,1,
+expert_52,genegpt,basic,Likely Oncogenic,1,
+expert_53,genegpt,basic,Likely Oncogenic,1,
+expert_54,genegpt,basic,Likely Oncogenic,1,
+expert_55,genegpt,basic,VUS,1,
+expert_56,genegpt,basic,Oncogenic,1,
+expert_57,genegpt,basic,VUS,1,
+expert_58,genegpt,basic,VUS,1,
+expert_59,genegpt,basic,Likely Oncogenic,1,
+expert_60,genegpt,basic,Likely Oncogenic,1,
+expert_61,genegpt,basic,VUS,1,
+expert_62,genegpt,basic,VUS,1,
+expert_63,genegpt,basic,VUS,1,
+expert_64,genegpt,basic,VUS,1,
+expert_65,genegpt,basic,Benign,1,
+expert_66,genegpt,basic,VUS,1,
+expert_67,genegpt,basic,Oncogenic,1,
+expert_68,genegpt,basic,VUS,1,
+expert_69,genegpt,basic,Oncogenic,1,
+expert_70,genegpt,basic,Oncogenic,1,
+expert_71,genegpt,basic,Oncogenic,1,
+expert_72,genegpt,basic,Likely Oncogenic,1,
+expert_73,genegpt,basic,Likely Oncogenic,1,
+expert_74,genegpt,basic,Likely Oncogenic,1,
+expert_75,genegpt,basic,Likely Oncogenic,1,
+expert_76,genegpt,basic,Oncogenic,1,
+expert_77,genegpt,basic,Likely Oncogenic,1,
+expert_78,genegpt,basic,Likely Oncogenic,1,
+expert_79,genegpt,basic,VUS,1,
+expert_80,genegpt,basic,Likely Oncogenic,1,
+expert_81,genegpt,basic,Oncogenic,1,
+expert_82,genegpt,basic,Oncogenic,1,
+expert_83,genegpt,basic,Oncogenic,1,
+expert_84,genegpt,basic,Likely Oncogenic,1,
+expert_85,genegpt,basic,Likely Oncogenic,1,
+expert_86,genegpt,basic,Oncogenic,1,
+expert_87,genegpt,basic,Likely Oncogenic,1,
+expert_88,genegpt,basic,Likely Oncogenic,1,
+expert_89,genegpt,basic,Likely Oncogenic,1,
+expert_90,genegpt,basic,Likely Oncogenic,1,
+expert_91,genegpt,basic,Likely Oncogenic,1,
+expert_92,genegpt,basic,Likely Oncogenic,1,
+expert_93,genegpt,basic,Likely Oncogenic,1,
+expert_94,genegpt,basic,Likely Oncogenic,1,
+expert_1,genegpt,sop,Likely Oncogenic,1,6
+expert_2,genegpt,sop,Likely Oncogenic,1,6
+expert_3,genegpt,sop,Likely Oncogenic,1,6
+expert_4,genegpt,sop,Likely Oncogenic,1,6
+expert_5,genegpt,sop,Likely Oncogenic,1,6
+expert_6,genegpt,sop,Likely Oncogenic,1,6
+expert_7,genegpt,sop,Likely Oncogenic,1,6
+expert_8,genegpt,sop,Likely Oncogenic,1,6
+expert_9,genegpt,sop,Likely Oncogenic,1,6
+expert_10,genegpt,sop,Likely Oncogenic,1,6
+expert_11,genegpt,sop,Likely Oncogenic,1,6
+expert_12,genegpt,sop,Likely Oncogenic,1,6
+expert_13,genegpt,sop,Likely Oncogenic,1,6
+expert_14,genegpt,sop,Likely Oncogenic,1,6
+expert_15,genegpt,sop,Likely Oncogenic,1,6
+expert_16,genegpt,sop,Likely Oncogenic,1,6
+expert_17,genegpt,sop,Likely Oncogenic,1,6
+expert_18,genegpt,sop,Likely Oncogenic,1,6
+expert_19,genegpt,sop,Likely Oncogenic,1,6
+expert_20,genegpt,sop,Likely Oncogenic,1,6
+expert_21,genegpt,sop,Likely Oncogenic,1,6
+expert_22,genegpt,sop,Likely Oncogenic,1,6
+expert_23,genegpt,sop,Likely Oncogenic,1,6
+expert_24,genegpt,sop,Likely Oncogenic,1,6
+expert_25,genegpt,sop,Likely Oncogenic,1,6
+expert_26,genegpt,sop,Likely Oncogenic,1,6
+expert_27,genegpt,sop,Likely Oncogenic,1,6
+expert_28,genegpt,sop,Likely Oncogenic,1,6
+expert_29,genegpt,sop,Likely Oncogenic,1,6
+expert_30,genegpt,sop,Likely Oncogenic,1,6
+expert_31,genegpt,sop,Likely Oncogenic,1,6
+expert_32,genegpt,sop,Likely Oncogenic,1,6
+expert_33,genegpt,sop,Likely Oncogenic,1,6
+expert_34,genegpt,sop,Likely Oncogenic,1,6
+expert_35,genegpt,sop,Likely Oncogenic,1,6
+expert_36,genegpt,sop,Likely Oncogenic,1,6
+expert_37,genegpt,sop,Likely Oncogenic,1,6
+expert_38,genegpt,sop,Likely Oncogenic,1,6
+expert_39,genegpt,sop,Likely Oncogenic,1,6
+expert_40,genegpt,sop,Likely Oncogenic,1,6
+expert_41,genegpt,sop,Likely Oncogenic,1,6
+expert_42,genegpt,sop,Likely Oncogenic,1,6
+expert_43,genegpt,sop,Likely Oncogenic,1,6
+expert_44,genegpt,sop,Likely Oncogenic,1,6
+expert_45,genegpt,sop,Likely Oncogenic,1,6
+expert_46,genegpt,sop,Likely Oncogenic,1,6
+expert_47,genegpt,sop,Likely Oncogenic,1,6
+expert_48,genegpt,sop,Likely Oncogenic,1,6
+expert_49,genegpt,sop,Likely Oncogenic,1,6
+expert_50,genegpt,sop,Likely Oncogenic,1,6
+expert_51,genegpt,sop,Likely Oncogenic,1,6
+expert_52,genegpt,sop,Likely Oncogenic,1,6
+expert_53,genegpt,sop,Likely Oncogenic,1,6
+expert_54,genegpt,sop,Likely Oncogenic,1,6
+expert_55,genegpt,sop,Likely Oncogenic,1,6
+expert_56,genegpt,sop,Likely Oncogenic,1,6
+expert_57,genegpt,sop,Likely Oncogenic,1,6
+expert_58,genegpt,sop,Likely Oncogenic,1,6
+expert_59,genegpt,sop,Likely Oncogenic,1,6
+expert_60,genegpt,sop,Likely Oncogenic,1,6
+expert_61,genegpt,sop,Likely Oncogenic,1,6
+expert_62,genegpt,sop,Likely Oncogenic,1,6
+expert_63,genegpt,sop,Likely Oncogenic,1,6
+expert_64,genegpt,sop,Likely Oncogenic,1,6
+expert_65,genegpt,sop,Likely Oncogenic,1,6
+expert_66,genegpt,sop,Likely Oncogenic,1,6
+expert_67,genegpt,sop,Likely Oncogenic,1,6
+expert_68,genegpt,sop,Likely Oncogenic,1,6
+expert_69,genegpt,sop,Likely Oncogenic,1,6
+expert_70,genegpt,sop,Likely Oncogenic,1,6
+expert_71,genegpt,sop,Likely Oncogenic,1,6
+expert_72,genegpt,sop,Likely Oncogenic,1,6
+expert_73,genegpt,sop,Likely Oncogenic,1,6
+expert_74,genegpt,sop,Likely Oncogenic,1,6
+expert_75,genegpt,sop,Likely Oncogenic,1,6
+expert_76,genegpt,sop,Likely Oncogenic,1,6
+expert_77,genegpt,sop,Likely Oncogenic,1,6
+expert_78,genegpt,sop,Likely Oncogenic,1,6
+expert_79,genegpt,sop,Likely Oncogenic,1,6
+expert_80,genegpt,sop,Likely Oncogenic,1,6
+expert_81,genegpt,sop,Likely Oncogenic,1,6
+expert_82,genegpt,sop,Likely Oncogenic,1,6
+expert_83,genegpt,sop,Likely Oncogenic,1,6
+expert_84,genegpt,sop,Likely Oncogenic,1,6
+expert_85,genegpt,sop,Likely Oncogenic,1,6
+expert_86,genegpt,sop,Likely Oncogenic,1,6
+expert_87,genegpt,sop,Likely Oncogenic,1,6
+expert_88,genegpt,sop,Likely Oncogenic,1,6
+expert_89,genegpt,sop,Likely Oncogenic,1,6
+expert_90,genegpt,sop,Likely Oncogenic,1,6
+expert_91,genegpt,sop,Likely Oncogenic,1,6
+expert_92,genegpt,sop,Likely Oncogenic,1,6
+expert_93,genegpt,sop,Likely Oncogenic,1,6
+expert_94,genegpt,sop,Likely Oncogenic,1,6
+expert_1,gpt5_1,basic,Oncogenic,1,
+expert_2,gpt5_1,basic,Oncogenic,1,
+expert_3,gpt5_1,basic,Oncogenic,1,
+expert_4,gpt5_1,basic,Oncogenic,1,
+expert_5,gpt5_1,basic,Oncogenic,1,
+expert_6,gpt5_1,basic,VUS,1,
+expert_7,gpt5_1,basic,Oncogenic,1,
+expert_8,gpt5_1,basic,VUS,1,
+expert_9,gpt5_1,basic,VUS,1,
+expert_10,gpt5_1,basic,VUS,1,
+expert_11,gpt5_1,basic,Oncogenic,1,
+expert_12,gpt5_1,basic,VUS,1,
+expert_13,gpt5_1,basic,VUS,1,
+expert_14,gpt5_1,basic,Likely Oncogenic,1,
+expert_15,gpt5_1,basic,VUS,1,
+expert_16,gpt5_1,basic,VUS,1,
+expert_17,gpt5_1,basic,VUS,1,
+expert_18,gpt5_1,basic,Oncogenic,1,
+expert_19,gpt5_1,basic,VUS,1,
+expert_20,gpt5_1,basic,VUS,1,
+expert_21,gpt5_1,basic,VUS,1,
+expert_22,gpt5_1,basic,VUS,1,
+expert_23,gpt5_1,basic,VUS,1,
+expert_24,gpt5_1,basic,Oncogenic,1,
+expert_25,gpt5_1,basic,Oncogenic,1,
+expert_26,gpt5_1,basic,Oncogenic,1,
+expert_27,gpt5_1,basic,Oncogenic,1,
+expert_28,gpt5_1,basic,Oncogenic,1,
+expert_29,gpt5_1,basic,Likely Oncogenic,1,
+expert_30,gpt5_1,basic,Oncogenic,1,
+expert_31,gpt5_1,basic,Oncogenic,1,
+expert_32,gpt5_1,basic,VUS,1,
+expert_33,gpt5_1,basic,Oncogenic,1,
+expert_34,gpt5_1,basic,Oncogenic,1,
+expert_35,gpt5_1,basic,Oncogenic,1,
+expert_36,gpt5_1,basic,Oncogenic,1,
+expert_37,gpt5_1,basic,VUS,1,
+expert_38,gpt5_1,basic,VUS,1,
+expert_39,gpt5_1,basic,Likely Oncogenic,1,
+expert_40,gpt5_1,basic,VUS,1,
+expert_41,gpt5_1,basic,VUS,1,
+expert_42,gpt5_1,basic,Likely Benign,1,
+expert_43,gpt5_1,basic,Oncogenic,1,
+expert_44,gpt5_1,basic,Oncogenic,1,
+expert_45,gpt5_1,basic,VUS,1,
+expert_46,gpt5_1,basic,VUS,1,
+expert_47,gpt5_1,basic,Oncogenic,1,
+expert_48,gpt5_1,basic,Oncogenic,1,
+expert_49,gpt5_1,basic,VUS,1,
+expert_50,gpt5_1,basic,VUS,1,
+expert_51,gpt5_1,basic,Oncogenic,1,
+expert_52,gpt5_1,basic,Oncogenic,1,
+expert_53,gpt5_1,basic,Oncogenic,1,
+expert_54,gpt5_1,basic,Likely Oncogenic,1,
+expert_55,gpt5_1,basic,VUS,1,
+expert_56,gpt5_1,basic,Likely Oncogenic,1,
+expert_57,gpt5_1,basic,Oncogenic,1,
+expert_58,gpt5_1,basic,VUS,1,
+expert_59,gpt5_1,basic,Oncogenic,1,
+expert_60,gpt5_1,basic,Likely Oncogenic,1,
+expert_61,gpt5_1,basic,Likely Oncogenic,1,
+expert_62,gpt5_1,basic,VUS,1,
+expert_63,gpt5_1,basic,Likely Oncogenic,1,
+expert_64,gpt5_1,basic,Likely Benign,1,
+expert_65,gpt5_1,basic,Likely Benign,1,
+expert_66,gpt5_1,basic,VUS,1,
+expert_67,gpt5_1,basic,Oncogenic,1,
+expert_68,gpt5_1,basic,Oncogenic,1,
+expert_69,gpt5_1,basic,Oncogenic,1,
+expert_70,gpt5_1,basic,Likely Oncogenic,1,
+expert_71,gpt5_1,basic,VUS,1,
+expert_72,gpt5_1,basic,VUS,1,
+expert_73,gpt5_1,basic,VUS,1,
+expert_74,gpt5_1,basic,Likely Oncogenic,1,
+expert_75,gpt5_1,basic,Likely Oncogenic,1,
+expert_76,gpt5_1,basic,VUS,1,
+expert_77,gpt5_1,basic,VUS,1,
+expert_78,gpt5_1,basic,Oncogenic,1,
+expert_79,gpt5_1,basic,Oncogenic,1,
+expert_80,gpt5_1,basic,Oncogenic,1,
+expert_81,gpt5_1,basic,Likely Oncogenic,1,
+expert_82,gpt5_1,basic,Oncogenic,1,
+expert_83,gpt5_1,basic,Oncogenic,1,
+expert_84,gpt5_1,basic,VUS,1,
+expert_85,gpt5_1,basic,Oncogenic,1,
+expert_86,gpt5_1,basic,Oncogenic,1,
+expert_87,gpt5_1,basic,Oncogenic,1,
+expert_88,gpt5_1,basic,Oncogenic,1,
+expert_89,gpt5_1,basic,Oncogenic,1,
+expert_90,gpt5_1,basic,Oncogenic,1,
+expert_91,gpt5_1,basic,Oncogenic,1,
+expert_92,gpt5_1,basic,Likely Oncogenic,1,
+expert_93,gpt5_1,basic,Oncogenic,1,
+expert_94,gpt5_1,basic,Oncogenic,1,
+expert_1,gpt5_1,sop,Oncogenic,1,13
+expert_2,gpt5_1,sop,Oncogenic,1,11
+expert_3,gpt5_1,sop,Likely Oncogenic,1,8
+expert_4,gpt5_1,sop,Oncogenic,1,11
+expert_5,gpt5_1,sop,Oncogenic,1,13
+expert_6,gpt5_1,sop,VUS,1,3
+expert_7,gpt5_1,sop,VUS,1,0
+expert_8,gpt5_1,sop,VUS,1,2
+expert_9,gpt5_1,sop,VUS,1,1
+expert_10,gpt5_1,sop,VUS,1,2
+expert_11,gpt5_1,sop,Oncogenic,1,11
+expert_12,gpt5_1,sop,VUS,1,1
+expert_13,gpt5_1,sop,VUS,1,1
+expert_14,gpt5_1,sop,VUS,1,2
+expert_15,gpt5_1,sop,VUS,1,2
+expert_16,gpt5_1,sop,VUS,1,2
+expert_17,gpt5_1,sop,VUS,1,1
+expert_18,gpt5_1,sop,Likely Oncogenic,1,8
+expert_19,gpt5_1,sop,VUS,1,1
+expert_20,gpt5_1,sop,VUS,1,2
+expert_21,gpt5_1,sop,VUS,1,2
+expert_22,gpt5_1,sop,VUS,1,2
+expert_23,gpt5_1,sop,VUS,1,2
+expert_24,gpt5_1,sop,Oncogenic,1,13
+expert_25,gpt5_1,sop,Oncogenic,1,13
+expert_26,gpt5_1,sop,Oncogenic,1,12
+expert_27,gpt5_1,sop,Oncogenic,1,11
+expert_28,gpt5_1,sop,Oncogenic,1,11
+expert_29,gpt5_1,sop,Oncogenic,1,10
+expert_30,gpt5_1,sop,Oncogenic,1,11
+expert_31,gpt5_1,sop,Likely Oncogenic,1,7
+expert_32,gpt5_1,sop,VUS,1,1
+expert_33,gpt5_1,sop,VUS,1,2
+expert_34,gpt5_1,sop,Oncogenic,1,11
+expert_35,gpt5_1,sop,Oncogenic,1,11
+expert_36,gpt5_1,sop,Oncogenic,1,13
+expert_37,gpt5_1,sop,VUS,1,1
+expert_38,gpt5_1,sop,VUS,1,1
+expert_39,gpt5_1,sop,VUS,1,2
+expert_40,gpt5_1,sop,VUS,1,2
+expert_41,gpt5_1,sop,VUS,1,2
+expert_42,gpt5_1,sop,VUS,1,1
+expert_43,gpt5_1,sop,Oncogenic,1,14
+expert_44,gpt5_1,sop,Oncogenic,1,11
+expert_45,gpt5_1,sop,VUS,1,2
+expert_46,gpt5_1,sop,VUS,1,2
+expert_47,gpt5_1,sop,Oncogenic,1,13
+expert_48,gpt5_1,sop,Oncogenic,1,11
+expert_49,gpt5_1,sop,VUS,1,2
+expert_50,gpt5_1,sop,VUS,1,1
+expert_51,gpt5_1,sop,Oncogenic,1,11
+expert_52,gpt5_1,sop,Oncogenic,1,11
+expert_53,gpt5_1,sop,VUS,1,2
+expert_54,gpt5_1,sop,VUS,1,2
+expert_55,gpt5_1,sop,VUS,1,0
+expert_56,gpt5_1,sop,VUS,1,1
+expert_57,gpt5_1,sop,Oncogenic,1,11
+expert_58,gpt5_1,sop,VUS,1,2
+expert_59,gpt5_1,sop,Oncogenic,1,9
+expert_60,gpt5_1,sop,Likely Oncogenic,1,6
+expert_61,gpt5_1,sop,VUS,1,1
+expert_62,gpt5_1,sop,VUS,1,2
+expert_63,gpt5_1,sop,VUS,1,2
+expert_64,gpt5_1,sop,VUS,1,2
+expert_65,gpt5_1,sop,Likely Benign,1,-2
+expert_66,gpt5_1,sop,VUS,1,1
+expert_67,gpt5_1,sop,Oncogenic,1,6
+expert_68,gpt5_1,sop,Oncogenic,1,10
+expert_69,gpt5_1,sop,Likely Oncogenic,1,6
+expert_70,gpt5_1,sop,VUS,1,2
+expert_71,gpt5_1,sop,VUS,1,1
+expert_72,gpt5_1,sop,VUS,1,1
+expert_73,gpt5_1,sop,VUS,1,2
+expert_74,gpt5_1,sop,VUS,1,2
+expert_75,gpt5_1,sop,Likely Oncogenic,1,7
+expert_76,gpt5_1,sop,VUS,1,2
+expert_77,gpt5_1,sop,VUS,1,2
+expert_78,gpt5_1,sop,Oncogenic,1,10
+expert_79,gpt5_1,sop,Oncogenic,1,10
+expert_80,gpt5_1,sop,VUS,1,0
+expert_81,gpt5_1,sop,VUS,1,0
+expert_82,gpt5_1,sop,Likely Oncogenic,1,7
+expert_83,gpt5_1,sop,Oncogenic,1,5
+expert_84,gpt5_1,sop,VUS,1,5
+expert_85,gpt5_1,sop,Oncogenic,1,11
+expert_86,gpt5_1,sop,Oncogenic,1,9
+expert_87,gpt5_1,sop,Oncogenic,1,10
+expert_88,gpt5_1,sop,Oncogenic,1,10
+expert_89,gpt5_1,sop,Likely Oncogenic,1,7
+expert_90,gpt5_1,sop,VUS,1,2
+expert_91,gpt5_1,sop,VUS,1,2
+expert_92,gpt5_1,sop,Oncogenic,1,12
+expert_93,gpt5_1,sop,Oncogenic,1,10
+expert_94,gpt5_1,sop,VUS,1,2
+expert_1,gptoss_120b,basic,Oncogenic,1,
+expert_2,gptoss_120b,basic,Oncogenic,1,
+expert_3,gptoss_120b,basic,Oncogenic,1,
+expert_4,gptoss_120b,basic,Oncogenic,1,
+expert_5,gptoss_120b,basic,Oncogenic,1,
+expert_6,gptoss_120b,basic,Oncogenic,1,
+expert_7,gptoss_120b,basic,Likely Benign,1,
+expert_8,gptoss_120b,basic,VUS,1,
+expert_9,gptoss_120b,basic,VUS,1,
+expert_10,gptoss_120b,basic,VUS,1,
+expert_11,gptoss_120b,basic,Oncogenic,1,
+expert_12,gptoss_120b,basic,VUS,1,
+expert_13,gptoss_120b,basic,Likely Oncogenic,1,
+expert_14,gptoss_120b,basic,VUS,1,
+expert_15,gptoss_120b,basic,VUS,1,
+expert_16,gptoss_120b,basic,VUS,1,
+expert_17,gptoss_120b,basic,VUS,1,
+expert_18,gptoss_120b,basic,VUS,1,
+expert_19,gptoss_120b,basic,VUS,1,
+expert_20,gptoss_120b,basic,VUS,1,
+expert_21,gptoss_120b,basic,VUS,1,
+expert_22,gptoss_120b,basic,VUS,1,
+expert_23,gptoss_120b,basic,VUS,1,
+expert_24,gptoss_120b,basic,Oncogenic,1,
+expert_25,gptoss_120b,basic,Oncogenic,1,
+expert_26,gptoss_120b,basic,Oncogenic,1,
+expert_27,gptoss_120b,basic,Oncogenic,1,
+expert_28,gptoss_120b,basic,Oncogenic,1,
+expert_29,gptoss_120b,basic,Oncogenic,1,
+expert_30,gptoss_120b,basic,Oncogenic,1,
+expert_31,gptoss_120b,basic,Oncogenic,1,
+expert_32,gptoss_120b,basic,VUS,1,
+expert_33,gptoss_120b,basic,VUS,1,
+expert_34,gptoss_120b,basic,Oncogenic,1,
+expert_35,gptoss_120b,basic,Oncogenic,1,
+expert_36,gptoss_120b,basic,Oncogenic,1,
+expert_37,gptoss_120b,basic,VUS,1,
+expert_38,gptoss_120b,basic,VUS,1,
+expert_39,gptoss_120b,basic,VUS,1,
+expert_40,gptoss_120b,basic,VUS,1,
+expert_41,gptoss_120b,basic,VUS,1,
+expert_42,gptoss_120b,basic,VUS,1,
+expert_43,gptoss_120b,basic,Oncogenic,1,
+expert_44,gptoss_120b,basic,Oncogenic,1,
+expert_45,gptoss_120b,basic,VUS,1,
+expert_46,gptoss_120b,basic,VUS,1,
+expert_47,gptoss_120b,basic,Oncogenic,1,
+expert_48,gptoss_120b,basic,Likely Oncogenic,1,
+expert_49,gptoss_120b,basic,VUS,1,
+expert_50,gptoss_120b,basic,VUS,1,
+expert_51,gptoss_120b,basic,Likely Oncogenic,1,
+expert_52,gptoss_120b,basic,VUS,1,
+expert_53,gptoss_120b,basic,VUS,1,
+expert_54,gptoss_120b,basic,VUS,1,
+expert_55,gptoss_120b,basic,VUS,1,
+expert_56,gptoss_120b,basic,VUS,1,
+expert_57,gptoss_120b,basic,Oncogenic,1,
+expert_58,gptoss_120b,basic,Oncogenic,1,
+expert_59,gptoss_120b,basic,Oncogenic,1,
+expert_60,gptoss_120b,basic,Likely Oncogenic,1,
+expert_61,gptoss_120b,basic,Likely Oncogenic,1,
+expert_62,gptoss_120b,basic,VUS,1,
+expert_63,gptoss_120b,basic,Oncogenic,1,
+expert_64,gptoss_120b,basic,Oncogenic,1,
+expert_65,gptoss_120b,basic,VUS,1,
+expert_66,gptoss_120b,basic,VUS,1,
+expert_67,gptoss_120b,basic,Oncogenic,1,
+expert_68,gptoss_120b,basic,Oncogenic,1,
+expert_69,gptoss_120b,basic,Oncogenic,1,
+expert_70,gptoss_120b,basic,Likely Oncogenic,1,
+expert_71,gptoss_120b,basic,VUS,1,
+expert_72,gptoss_120b,basic,VUS,1,
+expert_73,gptoss_120b,basic,Oncogenic,1,
+expert_74,gptoss_120b,basic,Likely Oncogenic,1,
+expert_75,gptoss_120b,basic,Oncogenic,1,
+expert_76,gptoss_120b,basic,Oncogenic,1,
+expert_77,gptoss_120b,basic,Oncogenic,1,
+expert_78,gptoss_120b,basic,Oncogenic,1,
+expert_79,gptoss_120b,basic,Oncogenic,1,
+expert_80,gptoss_120b,basic,VUS,1,
+expert_81,gptoss_120b,basic,VUS,1,
+expert_82,gptoss_120b,basic,VUS,1,
+expert_83,gptoss_120b,basic,Likely Benign,1,
+expert_84,gptoss_120b,basic,VUS,1,
+expert_85,gptoss_120b,basic,Oncogenic,1,
+expert_86,gptoss_120b,basic,Oncogenic,1,
+expert_87,gptoss_120b,basic,Oncogenic,1,
+expert_88,gptoss_120b,basic,Oncogenic,1,
+expert_89,gptoss_120b,basic,VUS,1,
+expert_90,gptoss_120b,basic,VUS,1,
+expert_91,gptoss_120b,basic,Benign,1,
+expert_92,gptoss_120b,basic,Oncogenic,1,
+expert_93,gptoss_120b,basic,VUS,1,
+expert_94,gptoss_120b,basic,VUS,1,
+expert_1,gptoss_120b,sop,Oncogenic,1,12
+expert_2,gptoss_120b,sop,Oncogenic,1,10
+expert_3,gptoss_120b,sop,Oncogenic,1,12
+expert_4,gptoss_120b,sop,Oncogenic,1,10
+expert_5,gptoss_120b,sop,Oncogenic,1,10
+expert_6,gptoss_120b,sop,Likely Oncogenic,1,9
+expert_7,gptoss_120b,sop,VUS,1,1
+expert_8,gptoss_120b,sop,VUS,1,1
+expert_9,gptoss_120b,sop,VUS,1,1
+expert_10,gptoss_120b,sop,VUS,1,2
+expert_11,gptoss_120b,sop,Oncogenic,1,12
+expert_12,gptoss_120b,sop,VUS,1,1
+expert_13,gptoss_120b,sop,VUS,1,1
+expert_14,gptoss_120b,sop,VUS,1,4
+expert_15,gptoss_120b,sop,VUS,1,2
+expert_16,gptoss_120b,sop,VUS,1,2
+expert_17,gptoss_120b,sop,VUS,1,4
+expert_18,gptoss_120b,sop,Oncogenic,1,10
+expert_19,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_20,gptoss_120b,sop,VUS,1,3
+expert_21,gptoss_120b,sop,Likely Oncogenic,1,7
+expert_22,gptoss_120b,sop,VUS,1,3
+expert_23,gptoss_120b,sop,VUS,1,4
+expert_24,gptoss_120b,sop,Oncogenic,1,11
+expert_25,gptoss_120b,sop,Oncogenic,1,12
+expert_26,gptoss_120b,sop,Oncogenic,1,12
+expert_27,gptoss_120b,sop,Oncogenic,1,11
+expert_28,gptoss_120b,sop,Oncogenic,1,11
+expert_29,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_30,gptoss_120b,sop,Oncogenic,1,10
+expert_31,gptoss_120b,sop,Oncogenic,1,10
+expert_32,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_33,gptoss_120b,sop,VUS,1,4
+expert_34,gptoss_120b,sop,Oncogenic,1,12
+expert_35,gptoss_120b,sop,Oncogenic,1,12
+expert_36,gptoss_120b,sop,Oncogenic,1,12
+expert_37,gptoss_120b,sop,VUS,1,1
+expert_38,gptoss_120b,sop,VUS,1,1
+expert_39,gptoss_120b,sop,VUS,1,1
+expert_40,gptoss_120b,sop,VUS,1,1
+expert_41,gptoss_120b,sop,VUS,1,0
+expert_42,gptoss_120b,sop,VUS,1,2
+expert_43,gptoss_120b,sop,Oncogenic,1,11
+expert_44,gptoss_120b,sop,Oncogenic,1,12
+expert_45,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_46,gptoss_120b,sop,VUS,1,1
+expert_47,gptoss_120b,sop,Oncogenic,1,12
+expert_48,gptoss_120b,sop,Oncogenic,1,12
+expert_49,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_50,gptoss_120b,sop,VUS,1,1
+expert_51,gptoss_120b,sop,Likely Oncogenic,1,7
+expert_52,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_53,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_54,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_55,gptoss_120b,sop,VUS,1,1
+expert_56,gptoss_120b,sop,VUS,1,1
+expert_57,gptoss_120b,sop,Oncogenic,1,10
+expert_58,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_59,gptoss_120b,sop,Oncogenic,1,12
+expert_60,gptoss_120b,sop,VUS,1,2
+expert_61,gptoss_120b,sop,VUS,1,1
+expert_62,gptoss_120b,sop,VUS,1,2
+expert_63,gptoss_120b,sop,VUS,1,4
+expert_64,gptoss_120b,sop,VUS,1,4
+expert_65,gptoss_120b,sop,Likely Benign,1,-1
+expert_66,gptoss_120b,sop,VUS,1,1
+expert_67,gptoss_120b,sop,VUS,1,5
+expert_68,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_69,gptoss_120b,sop,Likely Oncogenic,1,7
+expert_70,gptoss_120b,sop,VUS,1,3
+expert_71,gptoss_120b,sop,VUS,1,2
+expert_72,gptoss_120b,sop,Likely Oncogenic,1,7
+expert_73,gptoss_120b,sop,VUS,1,1
+expert_74,gptoss_120b,sop,VUS,1,5
+expert_75,gptoss_120b,sop,VUS,1,5
+expert_76,gptoss_120b,sop,VUS,1,5
+expert_77,gptoss_120b,sop,VUS,1,5
+expert_78,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_79,gptoss_120b,sop,VUS,1,1
+expert_80,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_81,gptoss_120b,sop,VUS,1,1
+expert_82,gptoss_120b,sop,VUS,1,1
+expert_83,gptoss_120b,sop,VUS,1,1
+expert_84,gptoss_120b,sop,VUS,1,1
+expert_85,gptoss_120b,sop,Oncogenic,1,10
+expert_86,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_87,gptoss_120b,sop,Oncogenic,1,10
+expert_88,gptoss_120b,sop,Oncogenic,1,10
+expert_89,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_90,gptoss_120b,sop,VUS,1,1
+expert_91,gptoss_120b,sop,VUS,1,2
+expert_92,gptoss_120b,sop,Oncogenic,1,10
+expert_93,gptoss_120b,sop,Likely Oncogenic,1,6
+expert_94,gptoss_120b,sop,Likely Oncogenic,1,8
+expert_1,gptoss_20b,basic,Oncogenic,1,
+expert_2,gptoss_20b,basic,Oncogenic,1,
+expert_3,gptoss_20b,basic,Oncogenic,1,
+expert_4,gptoss_20b,basic,Oncogenic,1,
+expert_5,gptoss_20b,basic,Oncogenic,1,
+expert_6,gptoss_20b,basic,Oncogenic,1,
+expert_7,gptoss_20b,basic,VUS,1,
+expert_8,gptoss_20b,basic,VUS,1,
+expert_9,gptoss_20b,basic,VUS,1,
+expert_10,gptoss_20b,basic,VUS,1,
+expert_11,gptoss_20b,basic,Oncogenic,1,
+expert_12,gptoss_20b,basic,VUS,1,
+expert_13,gptoss_20b,basic,VUS,1,
+expert_14,gptoss_20b,basic,VUS,1,
+expert_15,gptoss_20b,basic,VUS,1,
+expert_16,gptoss_20b,basic,VUS,1,
+expert_17,gptoss_20b,basic,VUS,1,
+expert_18,gptoss_20b,basic,VUS,1,
+expert_19,gptoss_20b,basic,VUS,1,
+expert_20,gptoss_20b,basic,VUS,1,
+expert_21,gptoss_20b,basic,VUS,1,
+expert_22,gptoss_20b,basic,Oncogenic,1,
+expert_23,gptoss_20b,basic,VUS,1,
+expert_24,gptoss_20b,basic,Oncogenic,1,
+expert_25,gptoss_20b,basic,Oncogenic,1,
+expert_26,gptoss_20b,basic,Oncogenic,1,
+expert_27,gptoss_20b,basic,Oncogenic,1,
+expert_28,gptoss_20b,basic,Oncogenic,1,
+expert_29,gptoss_20b,basic,Oncogenic,1,
+expert_30,gptoss_20b,basic,Oncogenic,1,
+expert_31,gptoss_20b,basic,Oncogenic,1,
+expert_32,gptoss_20b,basic,VUS,1,
+expert_33,gptoss_20b,basic,VUS,1,
+expert_34,gptoss_20b,basic,Oncogenic,1,
+expert_35,gptoss_20b,basic,Oncogenic,1,
+expert_36,gptoss_20b,basic,Oncogenic,1,
+expert_37,gptoss_20b,basic,Oncogenic,1,
+expert_38,gptoss_20b,basic,VUS,1,
+expert_39,gptoss_20b,basic,VUS,1,
+expert_40,gptoss_20b,basic,VUS,1,
+expert_41,gptoss_20b,basic,Likely Benign,1,
+expert_42,gptoss_20b,basic,Oncogenic,1,
+expert_43,gptoss_20b,basic,Oncogenic,1,
+expert_44,gptoss_20b,basic,Oncogenic,1,
+expert_45,gptoss_20b,basic,VUS,1,
+expert_46,gptoss_20b,basic,VUS,1,
+expert_47,gptoss_20b,basic,Oncogenic,1,
+expert_48,gptoss_20b,basic,Oncogenic,1,
+expert_49,gptoss_20b,basic,Likely Oncogenic,1,
+expert_50,gptoss_20b,basic,VUS,1,
+expert_51,gptoss_20b,basic,Oncogenic,1,
+expert_52,gptoss_20b,basic,VUS,1,
+expert_53,gptoss_20b,basic,VUS,1,
+expert_54,gptoss_20b,basic,VUS,1,
+expert_55,gptoss_20b,basic,VUS,1,
+expert_56,gptoss_20b,basic,Likely Benign,1,
+expert_57,gptoss_20b,basic,Oncogenic,1,
+expert_58,gptoss_20b,basic,Oncogenic,1,
+expert_59,gptoss_20b,basic,Oncogenic,1,
+expert_60,gptoss_20b,basic,Oncogenic,1,
+expert_61,gptoss_20b,basic,Oncogenic,1,
+expert_62,gptoss_20b,basic,Likely Oncogenic,1,
+expert_63,gptoss_20b,basic,Oncogenic,1,
+expert_64,gptoss_20b,basic,Oncogenic,1,
+expert_65,gptoss_20b,basic,VUS,1,
+expert_66,gptoss_20b,basic,VUS,1,
+expert_67,gptoss_20b,basic,Oncogenic,1,
+expert_68,gptoss_20b,basic,Oncogenic,1,
+expert_69,gptoss_20b,basic,Oncogenic,1,
+expert_70,gptoss_20b,basic,Oncogenic,1,
+expert_71,gptoss_20b,basic,VUS,1,
+expert_72,gptoss_20b,basic,Oncogenic,1,
+expert_73,gptoss_20b,basic,VUS,1,
+expert_74,gptoss_20b,basic,VUS,1,
+expert_75,gptoss_20b,basic,Oncogenic,1,
+expert_76,gptoss_20b,basic,Oncogenic,1,
+expert_77,gptoss_20b,basic,Oncogenic,1,
+expert_78,gptoss_20b,basic,VUS,1,
+expert_79,gptoss_20b,basic,VUS,1,
+expert_80,gptoss_20b,basic,Oncogenic,1,
+expert_81,gptoss_20b,basic,VUS,1,
+expert_82,gptoss_20b,basic,VUS,1,
+expert_83,gptoss_20b,basic,Benign,1,
+expert_84,gptoss_20b,basic,Likely Benign,1,
+expert_85,gptoss_20b,basic,VUS,1,
+expert_86,gptoss_20b,basic,Oncogenic,1,
+expert_87,gptoss_20b,basic,Likely Oncogenic,1,
+expert_88,gptoss_20b,basic,Likely Oncogenic,1,
+expert_89,gptoss_20b,basic,Likely Oncogenic,1,
+expert_90,gptoss_20b,basic,VUS,1,
+expert_91,gptoss_20b,basic,Likely Oncogenic,1,
+expert_92,gptoss_20b,basic,VUS,1,
+expert_93,gptoss_20b,basic,Oncogenic,1,
+expert_94,gptoss_20b,basic,Oncogenic,1,
+expert_1,gptoss_20b,sop,Oncogenic,1,12
+expert_2,gptoss_20b,sop,Oncogenic,1,12
+expert_3,gptoss_20b,sop,Oncogenic,1,12
+expert_4,gptoss_20b,sop,Oncogenic,1,10
+expert_5,gptoss_20b,sop,Oncogenic,1,12
+expert_6,gptoss_20b,sop,VUS,1,5
+expert_7,gptoss_20b,sop,VUS,1,0
+expert_8,gptoss_20b,sop,VUS,1,1
+expert_9,gptoss_20b,sop,VUS,1,1
+expert_10,gptoss_20b,sop,Likely Oncogenic,1,6
+expert_11,gptoss_20b,sop,Oncogenic,1,12
+expert_12,gptoss_20b,sop,VUS,1,1
+expert_13,gptoss_20b,sop,VUS,1,2
+expert_14,gptoss_20b,sop,VUS,1,2
+expert_15,gptoss_20b,sop,VUS,1,1
+expert_16,gptoss_20b,sop,VUS,1,1
+expert_17,gptoss_20b,sop,VUS,1,4
+expert_18,gptoss_20b,sop,Likely Oncogenic,1,8
+expert_19,gptoss_20b,sop,VUS,1,3
+expert_20,gptoss_20b,sop,VUS,1,2
+expert_21,gptoss_20b,sop,VUS,1,1
+expert_22,gptoss_20b,sop,Oncogenic,1,10
+expert_23,gptoss_20b,sop,VUS,1,4
+expert_24,gptoss_20b,sop,Oncogenic,1,12
+expert_25,gptoss_20b,sop,Oncogenic,1,12
+expert_26,gptoss_20b,sop,Oncogenic,1,12
+expert_27,gptoss_20b,sop,Oncogenic,1,12
+expert_28,gptoss_20b,sop,Oncogenic,1,12
+expert_29,gptoss_20b,sop,Likely Oncogenic,1,8
+expert_30,gptoss_20b,sop,Oncogenic,1,12
+expert_31,gptoss_20b,sop,Likely Oncogenic,1,9
+expert_32,gptoss_20b,sop,VUS,1,4
+expert_33,gptoss_20b,sop,VUS,1,3
+expert_34,gptoss_20b,sop,Oncogenic,1,10
+expert_35,gptoss_20b,sop,Oncogenic,1,12
+expert_36,gptoss_20b,sop,Oncogenic,1,12
+expert_37,gptoss_20b,sop,VUS,1,1
+expert_38,gptoss_20b,sop,VUS,1,1
+expert_39,gptoss_20b,sop,VUS,1,1
+expert_40,gptoss_20b,sop,VUS,1,0
+expert_41,gptoss_20b,sop,VUS,1,2
+expert_42,gptoss_20b,sop,VUS,1,1
+expert_43,gptoss_20b,sop,Oncogenic,1,10
+expert_44,gptoss_20b,sop,Oncogenic,1,12
+expert_45,gptoss_20b,sop,VUS,1,3
+expert_46,gptoss_20b,sop,VUS,1,0
+expert_47,gptoss_20b,sop,Oncogenic,1,12
+expert_48,gptoss_20b,sop,Oncogenic,1,10
+expert_49,gptoss_20b,sop,VUS,1,1
+expert_50,gptoss_20b,sop,VUS,1,5
+expert_51,gptoss_20b,sop,Likely Oncogenic,1,7
+expert_52,gptoss_20b,sop,VUS,1,1
+expert_53,gptoss_20b,sop,Likely Oncogenic,1,7
+expert_54,gptoss_20b,sop,Likely Oncogenic,1,6
+expert_55,gptoss_20b,sop,VUS,1,1
+expert_56,gptoss_20b,sop,VUS,1,1
+expert_57,gptoss_20b,sop,Likely Oncogenic,1,8
+expert_58,gptoss_20b,sop,VUS,1,1
+expert_59,gptoss_20b,sop,Likely Oncogenic,1,6
+expert_60,gptoss_20b,sop,Likely Oncogenic,1,7
+expert_61,gptoss_20b,sop,VUS,1,2
+expert_62,gptoss_20b,sop,VUS,1,1
+expert_63,gptoss_20b,sop,VUS,1,2
+expert_64,gptoss_20b,sop,VUS,1,1
+expert_65,gptoss_20b,sop,Likely Benign,1,-3
+expert_66,gptoss_20b,sop,VUS,1,0
+expert_67,gptoss_20b,sop,Likely Oncogenic,1,6
+expert_68,gptoss_20b,sop,Likely Oncogenic,1,9
+expert_69,gptoss_20b,sop,Likely Oncogenic,1,7
+expert_70,gptoss_20b,sop,VUS,1,3
+expert_71,gptoss_20b,sop,VUS,1,2
+expert_72,gptoss_20b,sop,VUS,1,1
+expert_73,gptoss_20b,sop,VUS,1,2
+expert_74,gptoss_20b,sop,VUS,1,4
+expert_75,gptoss_20b,sop,VUS,1,4
+expert_76,gptoss_20b,sop,Likely Oncogenic,1,7
+expert_77,gptoss_20b,sop,VUS,1,4
+expert_78,gptoss_20b,sop,Likely Oncogenic,1,6
+expert_79,gptoss_20b,sop,VUS,1,1
+expert_80,gptoss_20b,sop,VUS,1,1
+expert_81,gptoss_20b,sop,VUS,1,1
+expert_82,gptoss_20b,sop,VUS,1,1
+expert_83,gptoss_20b,sop,VUS,1,3
+expert_84,gptoss_20b,sop,VUS,1,1
+expert_85,gptoss_20b,sop,Likely Oncogenic,1,8
+expert_86,gptoss_20b,sop,Likely Oncogenic,1,6
+expert_87,gptoss_20b,sop,Likely Oncogenic,1,8
+expert_88,gptoss_20b,sop,VUS,1,4
+expert_89,gptoss_20b,sop,VUS,1,4
+expert_90,gptoss_20b,sop,Benign,1,-12
+expert_91,gptoss_20b,sop,VUS,1,1
+expert_92,gptoss_20b,sop,VUS,1,3
+expert_93,gptoss_20b,sop,Likely Oncogenic,1,8
+expert_94,gptoss_20b,sop,VUS,1,2
+expert_1,kimi,basic,Oncogenic,1,
+expert_2,kimi,basic,Likely Oncogenic,1,
+expert_3,kimi,basic,Oncogenic,1,
+expert_4,kimi,basic,Likely Oncogenic,1,
+expert_5,kimi,basic,Likely Benign,1,
+expert_6,kimi,basic,Likely Oncogenic,1,
+expert_7,kimi,basic,Likely Benign,1,
+expert_8,kimi,basic,VUS,1,
+expert_9,kimi,basic,Likely Benign,1,
+expert_10,kimi,basic,VUS,1,
+expert_11,kimi,basic,Oncogenic,1,
+expert_12,kimi,basic,VUS,1,
+expert_13,kimi,basic,Likely Oncogenic,1,
+expert_14,kimi,basic,VUS,1,
+expert_15,kimi,basic,VUS,1,
+expert_16,kimi,basic,VUS,1,
+expert_17,kimi,basic,VUS,1,
+expert_18,kimi,basic,Likely Oncogenic,1,
+expert_19,kimi,basic,Likely Oncogenic,1,
+expert_20,kimi,basic,VUS,1,
+expert_21,kimi,basic,VUS,1,
+expert_22,kimi,basic,Likely Oncogenic,1,
+expert_23,kimi,basic,VUS,1,
+expert_24,kimi,basic,Oncogenic,1,
+expert_25,kimi,basic,Oncogenic,1,
+expert_26,kimi,basic,Oncogenic,1,
+expert_27,kimi,basic,VUS,1,
+expert_28,kimi,basic,Oncogenic,1,
+expert_29,kimi,basic,Likely Oncogenic,1,
+expert_30,kimi,basic,Oncogenic,1,
+expert_31,kimi,basic,Likely Benign,1,
+expert_32,kimi,basic,Likely Oncogenic,1,
+expert_33,kimi,basic,Likely Oncogenic,1,
+expert_34,kimi,basic,Oncogenic,1,
+expert_35,kimi,basic,Oncogenic,1,
+expert_36,kimi,basic,Oncogenic,1,
+expert_37,kimi,basic,VUS,1,
+expert_38,kimi,basic,Likely Benign,1,
+expert_39,kimi,basic,Oncogenic,1,
+expert_40,kimi,basic,Likely Benign,1,
+expert_41,kimi,basic,Likely Benign,1,
+expert_42,kimi,basic,Likely Benign,1,
+expert_43,kimi,basic,Oncogenic,1,
+expert_44,kimi,basic,Oncogenic,1,
+expert_45,kimi,basic,Oncogenic,1,
+expert_46,kimi,basic,Likely Oncogenic,1,
+expert_47,kimi,basic,Oncogenic,1,
+expert_48,kimi,basic,Oncogenic,1,
+expert_49,kimi,basic,Likely Oncogenic,1,
+expert_50,kimi,basic,Likely Oncogenic,1,
+expert_51,kimi,basic,Oncogenic,1,
+expert_52,kimi,basic,Likely Oncogenic,1,
+expert_53,kimi,basic,Likely Oncogenic,1,
+expert_54,kimi,basic,Likely Benign,1,
+expert_55,kimi,basic,Likely Benign,1,
+expert_56,kimi,basic,VUS,1,
+expert_57,kimi,basic,Likely Oncogenic,1,
+expert_58,kimi,basic,Likely Oncogenic,1,
+expert_59,kimi,basic,Oncogenic,1,
+expert_60,kimi,basic,Likely Oncogenic,1,
+expert_61,kimi,basic,Likely Oncogenic,1,
+expert_62,kimi,basic,VUS,1,
+expert_63,kimi,basic,VUS,1,
+expert_64,kimi,basic,Oncogenic,1,
+expert_65,kimi,basic,Likely Oncogenic,1,
+expert_66,kimi,basic,VUS,1,
+expert_67,kimi,basic,Likely Oncogenic,1,
+expert_68,kimi,basic,Likely Oncogenic,1,
+expert_69,kimi,basic,Likely Oncogenic,1,
+expert_70,kimi,basic,Likely Oncogenic,1,
+expert_71,kimi,basic,VUS,1,
+expert_72,kimi,basic,Oncogenic,1,
+expert_73,kimi,basic,VUS,1,
+expert_74,kimi,basic,Likely Oncogenic,1,
+expert_75,kimi,basic,Oncogenic,1,
+expert_76,kimi,basic,VUS,1,
+expert_77,kimi,basic,Likely Oncogenic,1,
+expert_78,kimi,basic,Oncogenic,1,
+expert_79,kimi,basic,Oncogenic,1,
+expert_80,kimi,basic,Oncogenic,1,
+expert_81,kimi,basic,Oncogenic,1,
+expert_82,kimi,basic,VUS,1,
+expert_83,kimi,basic,Likely Benign,1,
+expert_84,kimi,basic,Likely Benign,1,
+expert_85,kimi,basic,Likely Oncogenic,1,
+expert_86,kimi,basic,Likely Oncogenic,1,
+expert_87,kimi,basic,Likely Oncogenic,1,
+expert_88,kimi,basic,Oncogenic,1,
+expert_89,kimi,basic,Likely Oncogenic,1,
+expert_90,kimi,basic,Likely Benign,1,
+expert_91,kimi,basic,VUS,1,
+expert_92,kimi,basic,Likely Oncogenic,1,
+expert_93,kimi,basic,Likely Oncogenic,1,
+expert_94,kimi,basic,Likely Oncogenic,1,
+expert_1,kimi,sop,Oncogenic,1,12
+expert_2,kimi,sop,Oncogenic,1,10
+expert_3,kimi,sop,Likely Oncogenic,1,8
+expert_4,kimi,sop,Oncogenic,1,10
+expert_5,kimi,sop,Likely Oncogenic,1,7
+expert_6,kimi,sop,Likely Oncogenic,1,8
+expert_7,kimi,sop,Likely Benign,1,-3
+expert_8,kimi,sop,VUS,1,1
+expert_9,kimi,sop,VUS,1,1
+expert_10,kimi,sop,Likely Oncogenic,1,6
+expert_11,kimi,sop,Oncogenic,1,10
+expert_12,kimi,sop,VUS,1,0
+expert_13,kimi,sop,Likely Oncogenic,1,8
+expert_14,kimi,sop,Likely Oncogenic,1,6
+expert_15,kimi,sop,VUS,1,+1.
+expert_16,kimi,sop,VUS,1,2
+expert_17,kimi,sop,Likely Oncogenic,1,7
+expert_18,kimi,sop,Likely Oncogenic,1,9
+expert_19,kimi,sop,Oncogenic,1,10
+expert_20,kimi,sop,VUS,1,4
+expert_21,kimi,sop,VUS,1,1
+expert_22,kimi,sop,Oncogenic,1,12
+expert_23,kimi,sop,VUS,1,2
+expert_24,kimi,sop,Oncogenic,1,12
+expert_25,kimi,sop,Likely Oncogenic,1,8
+expert_26,kimi,sop,Oncogenic,1,12
+expert_27,kimi,sop,Oncogenic,1,10
+expert_28,kimi,sop,Oncogenic,1,13
+expert_29,kimi,sop,Oncogenic,1,10
+expert_30,kimi,sop,Likely Oncogenic,1,8
+expert_31,kimi,sop,Likely Oncogenic,1,8
+expert_32,kimi,sop,Oncogenic,1,11
+expert_33,kimi,sop,Oncogenic,1,10
+expert_34,kimi,sop,Oncogenic,1,10
+expert_35,kimi,sop,Likely Oncogenic,1,6
+expert_36,kimi,sop,Oncogenic,1,12
+expert_37,kimi,sop,Likely Benign,1,-5
+expert_38,kimi,sop,Likely Oncogenic,1,6
+expert_39,kimi,sop,Oncogenic,1,11
+expert_40,kimi,sop,VUS,1,2
+expert_41,kimi,sop,VUS,1,1
+expert_42,kimi,sop,VUS,1,0
+expert_43,kimi,sop,Oncogenic,1,12
+expert_44,kimi,sop,Oncogenic,1,11
+expert_45,kimi,sop,VUS,1,5
+expert_46,kimi,sop,Likely Oncogenic,1,9
+expert_47,kimi,sop,Oncogenic,1,10
+expert_48,kimi,sop,Likely Oncogenic,1,7
+expert_49,kimi,sop,Likely Oncogenic,1,8
+expert_50,kimi,sop,Likely Oncogenic,1,9
+expert_51,kimi,sop,Oncogenic,1,10
+expert_52,kimi,sop,Oncogenic,1,12
+expert_53,kimi,sop,Oncogenic,1,12
+expert_54,kimi,sop,VUS,1,1
+expert_55,kimi,sop,VUS,1,1
+expert_56,kimi,sop,Likely Benign,1,-3
+expert_57,kimi,sop,Oncogenic,1,12
+expert_58,kimi,sop,Likely Oncogenic,1,9
+expert_59,kimi,sop,Oncogenic,1,10
+expert_60,kimi,sop,Oncogenic,1,12
+expert_61,kimi,sop,Oncogenic,1,10
+expert_62,kimi,sop,VUS,1,5
+expert_63,kimi,sop,Likely Oncogenic,1,8
+expert_64,kimi,sop,Likely Oncogenic,1,8
+expert_65,kimi,sop,Likely Benign,1,-2
+expert_66,kimi,sop,VUS,1,0
+expert_67,kimi,sop,Oncogenic,1,10
+expert_68,kimi,sop,Oncogenic,1,10
+expert_69,kimi,sop,Oncogenic,1,11
+expert_70,kimi,sop,VUS,1,3
+expert_71,kimi,sop,VUS,1,2
+expert_72,kimi,sop,VUS,1,4
+expert_73,kimi,sop,Oncogenic,1,11
+expert_74,kimi,sop,Likely Oncogenic,1,7
+expert_75,kimi,sop,Oncogenic,1,11
+expert_76,kimi,sop,Oncogenic,1,11
+expert_77,kimi,sop,Likely Oncogenic,1,7
+expert_78,kimi,sop,Likely Oncogenic,1,6
+expert_79,kimi,sop,Likely Oncogenic,1,6
+expert_80,kimi,sop,Oncogenic,1,10
+expert_81,kimi,sop,Likely Oncogenic,1,6
+expert_82,kimi,sop,VUS,1,1
+expert_83,kimi,sop,Likely Benign,1,-3
+expert_84,kimi,sop,VUS,1,0
+expert_85,kimi,sop,Oncogenic,1,11
+expert_86,kimi,sop,Oncogenic,1,10
+expert_87,kimi,sop,Oncogenic,1,11
+expert_88,kimi,sop,Oncogenic,1,10
+expert_89,kimi,sop,Oncogenic,1,11
+expert_90,kimi,sop,Likely Oncogenic,1,6
+expert_91,kimi,sop,Likely Oncogenic,1,8
+expert_92,kimi,sop,Likely Oncogenic,1,6
+expert_93,kimi,sop,Likely Oncogenic,1,8
+expert_94,kimi,sop,Likely Oncogenic,1,8
+expert_1,qwen3_14b,basic,Likely Oncogenic,1,
+expert_2,qwen3_14b,basic,VUS,1,
+expert_3,qwen3_14b,basic,VUS,1,
+expert_4,qwen3_14b,basic,VUS,1,
+expert_5,qwen3_14b,basic,VUS,1,
+expert_6,qwen3_14b,basic,VUS,1,
+expert_7,qwen3_14b,basic,VUS,1,
+expert_8,qwen3_14b,basic,VUS,1,
+expert_9,qwen3_14b,basic,VUS,1,
+expert_10,qwen3_14b,basic,VUS,1,
+expert_11,qwen3_14b,basic,Oncogenic,1,
+expert_12,qwen3_14b,basic,VUS,1,
+expert_13,qwen3_14b,basic,Likely Oncogenic,1,
+expert_14,qwen3_14b,basic,VUS,1,
+expert_15,qwen3_14b,basic,Oncogenic,1,
+expert_16,qwen3_14b,basic,Oncogenic,1,
+expert_17,qwen3_14b,basic,VUS,1,
+expert_18,qwen3_14b,basic,VUS,1,
+expert_19,qwen3_14b,basic,VUS,1,
+expert_20,qwen3_14b,basic,VUS,1,
+expert_21,qwen3_14b,basic,VUS,1,
+expert_22,qwen3_14b,basic,VUS,1,
+expert_23,qwen3_14b,basic,Oncogenic,1,
+expert_24,qwen3_14b,basic,Oncogenic,1,
+expert_25,qwen3_14b,basic,VUS,1,
+expert_26,qwen3_14b,basic,Oncogenic,1,
+expert_27,qwen3_14b,basic,Oncogenic,1,
+expert_28,qwen3_14b,basic,Oncogenic,1,
+expert_29,qwen3_14b,basic,VUS,1,
+expert_30,qwen3_14b,basic,VUS,1,
+expert_31,qwen3_14b,basic,Oncogenic,1,
+expert_32,qwen3_14b,basic,VUS,1,
+expert_33,qwen3_14b,basic,VUS,1,
+expert_34,qwen3_14b,basic,Oncogenic,1,
+expert_35,qwen3_14b,basic,Oncogenic,1,
+expert_36,qwen3_14b,basic,Oncogenic,1,
+expert_37,qwen3_14b,basic,VUS,1,
+expert_38,qwen3_14b,basic,VUS,1,
+expert_39,qwen3_14b,basic,VUS,1,
+expert_40,qwen3_14b,basic,VUS,1,
+expert_41,qwen3_14b,basic,VUS,1,
+expert_42,qwen3_14b,basic,VUS,1,
+expert_43,qwen3_14b,basic,Oncogenic,1,
+expert_44,qwen3_14b,basic,VUS,1,
+expert_45,qwen3_14b,basic,VUS,1,
+expert_46,qwen3_14b,basic,VUS,1,
+expert_47,qwen3_14b,basic,Oncogenic,1,
+expert_48,qwen3_14b,basic,Oncogenic,1,
+expert_49,qwen3_14b,basic,Oncogenic,1,
+expert_50,qwen3_14b,basic,Oncogenic,1,
+expert_51,qwen3_14b,basic,Oncogenic,1,
+expert_52,qwen3_14b,basic,Oncogenic,1,
+expert_53,qwen3_14b,basic,VUS,1,
+expert_54,qwen3_14b,basic,VUS,1,
+expert_55,qwen3_14b,basic,VUS,1,
+expert_56,qwen3_14b,basic,Oncogenic,1,
+expert_57,qwen3_14b,basic,Oncogenic,1,
+expert_58,qwen3_14b,basic,VUS,1,
+expert_59,qwen3_14b,basic,Oncogenic,1,
+expert_60,qwen3_14b,basic,VUS,1,
+expert_61,qwen3_14b,basic,VUS,1,
+expert_62,qwen3_14b,basic,Oncogenic,1,
+expert_63,qwen3_14b,basic,VUS,1,
+expert_64,qwen3_14b,basic,VUS,1,
+expert_65,qwen3_14b,basic,VUS,1,
+expert_66,qwen3_14b,basic,Likely Oncogenic,1,
+expert_67,qwen3_14b,basic,Oncogenic,1,
+expert_68,qwen3_14b,basic,Oncogenic,1,
+expert_69,qwen3_14b,basic,Oncogenic,1,
+expert_70,qwen3_14b,basic,VUS,1,
+expert_71,qwen3_14b,basic,Oncogenic,1,
+expert_72,qwen3_14b,basic,VUS,1,
+expert_73,qwen3_14b,basic,VUS,1,
+expert_74,qwen3_14b,basic,VUS,1,
+expert_75,qwen3_14b,basic,Oncogenic,1,
+expert_76,qwen3_14b,basic,VUS,1,
+expert_77,qwen3_14b,basic,Oncogenic,1,
+expert_78,qwen3_14b,basic,VUS,1,
+expert_79,qwen3_14b,basic,VUS,1,
+expert_80,qwen3_14b,basic,VUS,1,
+expert_81,qwen3_14b,basic,VUS,1,
+expert_82,qwen3_14b,basic,VUS,1,
+expert_83,qwen3_14b,basic,Oncogenic,1,
+expert_84,qwen3_14b,basic,VUS,1,
+expert_85,qwen3_14b,basic,Oncogenic,1,
+expert_86,qwen3_14b,basic,Oncogenic,1,
+expert_87,qwen3_14b,basic,Oncogenic,1,
+expert_88,qwen3_14b,basic,Oncogenic,1,
+expert_89,qwen3_14b,basic,VUS,1,
+expert_90,qwen3_14b,basic,VUS,1,
+expert_91,qwen3_14b,basic,VUS,1,
+expert_92,qwen3_14b,basic,Oncogenic,1,
+expert_93,qwen3_14b,basic,Oncogenic,1,
+expert_94,qwen3_14b,basic,VUS,1,
+expert_1,qwen3_14b,sop,VUS,1,5
+expert_2,qwen3_14b,sop,VUS,1,3
+expert_3,qwen3_14b,sop,VUS,1,4
+expert_4,qwen3_14b,sop,VUS,1,0
+expert_5,qwen3_14b,sop,Oncogenic,1,10
+expert_6,qwen3_14b,sop,VUS,1,5
+expert_7,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_8,qwen3_14b,sop,VUS,1,1
+expert_9,qwen3_14b,sop,VUS,1,1
+expert_10,qwen3_14b,sop,VUS,1,2
+expert_11,qwen3_14b,sop,Likely Oncogenic,1,7
+expert_12,qwen3_14b,sop,VUS,1,1
+expert_13,qwen3_14b,sop,VUS,1,0
+expert_14,qwen3_14b,sop,VUS,1,5
+expert_15,qwen3_14b,sop,VUS,1,3
+expert_16,qwen3_14b,sop,VUS,1,4
+expert_17,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_18,qwen3_14b,sop,VUS,1,4
+expert_19,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_20,qwen3_14b,sop,VUS,1,4
+expert_21,qwen3_14b,sop,VUS,1,1
+expert_22,qwen3_14b,sop,VUS,1,0
+expert_23,qwen3_14b,sop,Oncogenic,1,10
+expert_24,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_25,qwen3_14b,sop,Oncogenic,1,12
+expert_26,qwen3_14b,sop,Oncogenic,1,12
+expert_27,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_28,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_29,qwen3_14b,sop,VUS,1,4
+expert_30,qwen3_14b,sop,VUS,1,3
+expert_31,qwen3_14b,sop,Likely Oncogenic,1,7
+expert_32,qwen3_14b,sop,Oncogenic,1,10
+expert_33,qwen3_14b,sop,Oncogenic,1,11
+expert_34,qwen3_14b,sop,Oncogenic,1,10
+expert_35,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_36,qwen3_14b,sop,Oncogenic,1,10
+expert_37,qwen3_14b,sop,VUS,1,4
+expert_38,qwen3_14b,sop,VUS,1,1
+expert_39,qwen3_14b,sop,VUS,1,1
+expert_40,qwen3_14b,sop,VUS,1,2
+expert_41,qwen3_14b,sop,VUS,1,0
+expert_42,qwen3_14b,sop,Oncogenic,1,10
+expert_43,qwen3_14b,sop,Likely Oncogenic,1,8
+expert_44,qwen3_14b,sop,Likely Oncogenic,1,8
+expert_45,qwen3_14b,sop,VUS,1,0
+expert_46,qwen3_14b,sop,VUS,1,2
+expert_47,qwen3_14b,sop,Oncogenic,1,10
+expert_48,qwen3_14b,sop,Oncogenic,1,10
+expert_49,qwen3_14b,sop,Oncogenic,1,10
+expert_50,qwen3_14b,sop,Oncogenic,1,10
+expert_51,qwen3_14b,sop,Likely Oncogenic,1,8
+expert_52,qwen3_14b,sop,Oncogenic,1,14
+expert_53,qwen3_14b,sop,VUS,1,1
+expert_54,qwen3_14b,sop,Likely Oncogenic,1,7
+expert_55,qwen3_14b,sop,VUS,1,4
+expert_56,qwen3_14b,sop,VUS,1,4
+expert_57,qwen3_14b,sop,VUS,1,4
+expert_58,qwen3_14b,sop,VUS,1,4
+expert_59,qwen3_14b,sop,Oncogenic,1,10
+expert_60,qwen3_14b,sop,VUS,1,3
+expert_61,qwen3_14b,sop,VUS,1,2
+expert_62,qwen3_14b,sop,VUS,1,4
+expert_63,qwen3_14b,sop,VUS,1,3
+expert_64,qwen3_14b,sop,VUS,1,4
+expert_65,qwen3_14b,sop,VUS,1,0
+expert_66,qwen3_14b,sop,Oncogenic,1,10
+expert_67,qwen3_14b,sop,Oncogenic,1,10
+expert_68,qwen3_14b,sop,Oncogenic,1,10
+expert_69,qwen3_14b,sop,Oncogenic,1,11
+expert_70,qwen3_14b,sop,Oncogenic,1,11
+expert_71,qwen3_14b,sop,Oncogenic,1,10
+expert_72,qwen3_14b,sop,Likely Oncogenic,1,7
+expert_73,qwen3_14b,sop,Likely Oncogenic,1,8
+expert_74,qwen3_14b,sop,VUS,1,4
+expert_75,qwen3_14b,sop,VUS,1,2
+expert_76,qwen3_14b,sop,VUS,1,4
+expert_77,qwen3_14b,sop,VUS,1,4
+expert_78,qwen3_14b,sop,VUS,1,0
+expert_79,qwen3_14b,sop,VUS,1,0
+expert_80,qwen3_14b,sop,VUS,1,1
+expert_81,qwen3_14b,sop,VUS,1,1
+expert_82,qwen3_14b,sop,VUS,1,1
+expert_83,qwen3_14b,sop,Oncogenic,1,14
+expert_84,qwen3_14b,sop,Oncogenic,1,10
+expert_85,qwen3_14b,sop,VUS,1,4
+expert_86,qwen3_14b,sop,Oncogenic,1,10
+expert_87,qwen3_14b,sop,VUS,1,4
+expert_88,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_89,qwen3_14b,sop,Likely Oncogenic,1,8
+expert_90,qwen3_14b,sop,VUS,1,2
+expert_91,qwen3_14b,sop,VUS,1,4
+expert_92,qwen3_14b,sop,Likely Oncogenic,1,6
+expert_93,qwen3_14b,sop,VUS,1,1
+expert_94,qwen3_14b,sop,Oncogenic,1,13
+expert_1,qwen3_235b,basic,Oncogenic,1,
+expert_2,qwen3_235b,basic,Oncogenic,1,
+expert_3,qwen3_235b,basic,Oncogenic,1,
+expert_4,qwen3_235b,basic,Oncogenic,1,
+expert_5,qwen3_235b,basic,Benign,1,
+expert_6,qwen3_235b,basic,Oncogenic,1,
+expert_7,qwen3_235b,basic,Benign,1,
+expert_8,qwen3_235b,basic,VUS,1,
+expert_9,qwen3_235b,basic,Oncogenic,1,
+expert_10,qwen3_235b,basic,Oncogenic,1,
+expert_11,qwen3_235b,basic,Oncogenic,1,
+expert_12,qwen3_235b,basic,VUS,1,
+expert_13,qwen3_235b,basic,Oncogenic,1,
+expert_14,qwen3_235b,basic,Oncogenic,1,
+expert_15,qwen3_235b,basic,Oncogenic,1,
+expert_16,qwen3_235b,basic,VUS,1,
+expert_17,qwen3_235b,basic,Oncogenic,1,
+expert_18,qwen3_235b,basic,Oncogenic,1,
+expert_19,qwen3_235b,basic,Oncogenic,1,
+expert_20,qwen3_235b,basic,Oncogenic,1,
+expert_21,qwen3_235b,basic,Oncogenic,1,
+expert_22,qwen3_235b,basic,Oncogenic,1,
+expert_23,qwen3_235b,basic,Oncogenic,1,
+expert_24,qwen3_235b,basic,Oncogenic,1,
+expert_25,qwen3_235b,basic,Oncogenic,1,
+expert_26,qwen3_235b,basic,Oncogenic,1,
+expert_27,qwen3_235b,basic,Oncogenic,1,
+expert_28,qwen3_235b,basic,Oncogenic,1,
+expert_29,qwen3_235b,basic,Oncogenic,1,
+expert_30,qwen3_235b,basic,Oncogenic,1,
+expert_31,qwen3_235b,basic,Oncogenic,1,
+expert_32,qwen3_235b,basic,Oncogenic,1,
+expert_33,qwen3_235b,basic,Oncogenic,1,
+expert_34,qwen3_235b,basic,Oncogenic,1,
+expert_35,qwen3_235b,basic,Oncogenic,1,
+expert_36,qwen3_235b,basic,Oncogenic,1,
+expert_37,qwen3_235b,basic,Oncogenic,1,
+expert_38,qwen3_235b,basic,Benign,1,
+expert_39,qwen3_235b,basic,Oncogenic,1,
+expert_40,qwen3_235b,basic,Benign,1,
+expert_41,qwen3_235b,basic,Benign,1,
+expert_42,qwen3_235b,basic,VUS,1,
+expert_43,qwen3_235b,basic,Oncogenic,1,
+expert_44,qwen3_235b,basic,Oncogenic,1,
+expert_45,qwen3_235b,basic,Oncogenic,1,
+expert_46,qwen3_235b,basic,Likely Oncogenic,1,
+expert_47,qwen3_235b,basic,Oncogenic,1,
+expert_48,qwen3_235b,basic,Oncogenic,1,
+expert_49,qwen3_235b,basic,Oncogenic,1,
+expert_50,qwen3_235b,basic,Oncogenic,1,
+expert_51,qwen3_235b,basic,Oncogenic,1,
+expert_52,qwen3_235b,basic,Oncogenic,1,
+expert_53,qwen3_235b,basic,Oncogenic,1,
+expert_54,qwen3_235b,basic,Oncogenic,1,
+expert_55,qwen3_235b,basic,Benign,1,
+expert_56,qwen3_235b,basic,Oncogenic,1,
+expert_57,qwen3_235b,basic,Oncogenic,1,
+expert_58,qwen3_235b,basic,Oncogenic,1,
+expert_59,qwen3_235b,basic,Oncogenic,1,
+expert_60,qwen3_235b,basic,Oncogenic,1,
+expert_61,qwen3_235b,basic,Oncogenic,1,
+expert_62,qwen3_235b,basic,Oncogenic,1,
+expert_63,qwen3_235b,basic,Oncogenic,1,
+expert_64,qwen3_235b,basic,Oncogenic,1,
+expert_65,qwen3_235b,basic,Benign,1,
+expert_66,qwen3_235b,basic,VUS,1,
+expert_67,qwen3_235b,basic,Oncogenic,1,
+expert_68,qwen3_235b,basic,Oncogenic,1,
+expert_69,qwen3_235b,basic,Oncogenic,1,
+expert_70,qwen3_235b,basic,Oncogenic,1,
+expert_71,qwen3_235b,basic,VUS,1,
+expert_72,qwen3_235b,basic,Oncogenic,1,
+expert_73,qwen3_235b,basic,Oncogenic,1,
+expert_74,qwen3_235b,basic,Oncogenic,1,
+expert_75,qwen3_235b,basic,Oncogenic,1,
+expert_76,qwen3_235b,basic,Oncogenic,1,
+expert_77,qwen3_235b,basic,Oncogenic,1,
+expert_78,qwen3_235b,basic,Oncogenic,1,
+expert_79,qwen3_235b,basic,Oncogenic,1,
+expert_80,qwen3_235b,basic,Oncogenic,1,
+expert_81,qwen3_235b,basic,VUS,1,
+expert_82,qwen3_235b,basic,VUS,1,
+expert_83,qwen3_235b,basic,Benign,1,
+expert_84,qwen3_235b,basic,Benign,1,
+expert_85,qwen3_235b,basic,Oncogenic,1,
+expert_86,qwen3_235b,basic,Oncogenic,1,
+expert_87,qwen3_235b,basic,Oncogenic,1,
+expert_88,qwen3_235b,basic,Oncogenic,1,
+expert_89,qwen3_235b,basic,Oncogenic,1,
+expert_90,qwen3_235b,basic,Oncogenic,1,
+expert_91,qwen3_235b,basic,Oncogenic,1,
+expert_92,qwen3_235b,basic,Oncogenic,1,
+expert_93,qwen3_235b,basic,Oncogenic,1,
+expert_94,qwen3_235b,basic,Oncogenic,1,
+expert_1,qwen3_235b,sop,Oncogenic,1,14
+expert_2,qwen3_235b,sop,Likely Oncogenic,1,8
+expert_3,qwen3_235b,sop,Oncogenic,1,14
+expert_4,qwen3_235b,sop,Oncogenic,1,12
+expert_5,qwen3_235b,sop,Likely Benign,1,-1
+expert_6,qwen3_235b,sop,VUS,1,5
+expert_7,qwen3_235b,sop,VUS,1,1
+expert_8,qwen3_235b,sop,Likely Oncogenic,1,8
+expert_9,qwen3_235b,sop,VUS,1,5
+expert_10,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_11,qwen3_235b,sop,Oncogenic,1,14
+expert_12,qwen3_235b,sop,VUS,1,2
+expert_13,qwen3_235b,sop,Oncogenic,1,11
+expert_14,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_15,qwen3_235b,sop,Oncogenic,1,11
+expert_16,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_17,qwen3_235b,sop,Oncogenic,1,12
+expert_18,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_19,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_20,qwen3_235b,sop,Likely Oncogenic,1,7
+expert_21,qwen3_235b,sop,Likely Oncogenic,1,8
+expert_22,qwen3_235b,sop,Oncogenic,1,14
+expert_23,qwen3_235b,sop,Oncogenic,1,11
+expert_24,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_25,qwen3_235b,sop,Oncogenic,1,11
+expert_26,qwen3_235b,sop,Oncogenic,1,13
+expert_27,qwen3_235b,sop,Oncogenic,1,14
+expert_28,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_29,qwen3_235b,sop,Oncogenic,1,12
+expert_30,qwen3_235b,sop,Oncogenic,1,10
+expert_31,qwen3_235b,sop,Oncogenic,1,12
+expert_32,qwen3_235b,sop,Oncogenic,1,10
+expert_33,qwen3_235b,sop,Oncogenic,1,12
+expert_34,qwen3_235b,sop,Oncogenic,1,10
+expert_35,qwen3_235b,sop,Oncogenic,1,13
+expert_36,qwen3_235b,sop,Oncogenic,1,11
+expert_37,qwen3_235b,sop,Oncogenic,1,14
+expert_38,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_39,qwen3_235b,sop,VUS,1,1
+expert_40,qwen3_235b,sop,Oncogenic,1,12
+expert_41,qwen3_235b,sop,Oncogenic,1,11
+expert_42,qwen3_235b,sop,VUS,1,2
+expert_43,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_44,qwen3_235b,sop,Oncogenic,1,10
+expert_45,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_46,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_47,qwen3_235b,sop,Oncogenic,1,12
+expert_48,qwen3_235b,sop,Oncogenic,1,12
+expert_49,qwen3_235b,sop,VUS,1,5
+expert_50,qwen3_235b,sop,Oncogenic,1,12
+expert_51,qwen3_235b,sop,Oncogenic,1,13
+expert_52,qwen3_235b,sop,Oncogenic,1,11
+expert_53,qwen3_235b,sop,Oncogenic,1,12
+expert_54,qwen3_235b,sop,Likely Oncogenic,1,8
+expert_55,qwen3_235b,sop,VUS,1,4
+expert_56,qwen3_235b,sop,VUS,1,3
+expert_57,qwen3_235b,sop,Oncogenic,1,10
+expert_58,qwen3_235b,sop,Oncogenic,1,10
+expert_59,qwen3_235b,sop,VUS,1,5
+expert_60,qwen3_235b,sop,Oncogenic,1,11
+expert_61,qwen3_235b,sop,VUS,1,5
+expert_62,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_63,qwen3_235b,sop,Oncogenic,1,11
+expert_64,qwen3_235b,sop,Likely Oncogenic,1,8
+expert_65,qwen3_235b,sop,VUS,1,0
+expert_66,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_67,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_68,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_69,qwen3_235b,sop,Likely Oncogenic,1,7
+expert_70,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_71,qwen3_235b,sop,VUS,1,2
+expert_72,qwen3_235b,sop,Oncogenic,1,10
+expert_73,qwen3_235b,sop,VUS,1,5
+expert_74,qwen3_235b,sop,Likely Oncogenic,1,6
+expert_75,qwen3_235b,sop,Oncogenic,1,15
+expert_76,qwen3_235b,sop,Oncogenic,1,12
+expert_77,qwen3_235b,sop,VUS,1,5
+expert_78,qwen3_235b,sop,Likely Oncogenic,1,9
+expert_79,qwen3_235b,sop,Oncogenic,1,10
+expert_80,qwen3_235b,sop,Oncogenic,1,10
+expert_81,qwen3_235b,sop,Oncogenic,1,10
+expert_82,qwen3_235b,sop,Oncogenic,1,12
+expert_83,qwen3_235b,sop,VUS,1,1
+expert_84,qwen3_235b,sop,VUS,1,3
+expert_85,qwen3_235b,sop,Oncogenic,1,15
+expert_86,qwen3_235b,sop,VUS,1,5
+expert_87,qwen3_235b,sop,Oncogenic,1,13
+expert_88,qwen3_235b,sop,Oncogenic,1,13
+expert_89,qwen3_235b,sop,Oncogenic,1,13
+expert_90,qwen3_235b,sop,Oncogenic,1,11
+expert_91,qwen3_235b,sop,VUS,1,3
+expert_92,qwen3_235b,sop,Oncogenic,1,14
+expert_93,qwen3_235b,sop,Oncogenic,1,14
+expert_94,qwen3_235b,sop,Oncogenic,1,12
+expert_1,qwen3_32b,basic,Oncogenic,1,
+expert_2,qwen3_32b,basic,Oncogenic,1,
+expert_3,qwen3_32b,basic,VUS,1,
+expert_4,qwen3_32b,basic,VUS,1,
+expert_5,qwen3_32b,basic,VUS,1,
+expert_6,qwen3_32b,basic,VUS,1,
+expert_7,qwen3_32b,basic,Oncogenic,1,
+expert_8,qwen3_32b,basic,VUS,1,
+expert_9,qwen3_32b,basic,VUS,1,
+expert_10,qwen3_32b,basic,Likely Oncogenic,1,
+expert_11,qwen3_32b,basic,Oncogenic,1,
+expert_12,qwen3_32b,basic,VUS,1,
+expert_13,qwen3_32b,basic,VUS,1,
+expert_14,qwen3_32b,basic,Oncogenic,1,
+expert_15,qwen3_32b,basic,Oncogenic,1,
+expert_16,qwen3_32b,basic,Oncogenic,1,
+expert_17,qwen3_32b,basic,Likely Oncogenic,1,
+expert_18,qwen3_32b,basic,Likely Oncogenic,1,
+expert_19,qwen3_32b,basic,Oncogenic,1,
+expert_20,qwen3_32b,basic,VUS,1,
+expert_21,qwen3_32b,basic,Oncogenic,1,
+expert_22,qwen3_32b,basic,VUS,1,
+expert_23,qwen3_32b,basic,Oncogenic,1,
+expert_24,qwen3_32b,basic,Oncogenic,1,
+expert_25,qwen3_32b,basic,Oncogenic,1,
+expert_26,qwen3_32b,basic,Oncogenic,1,
+expert_27,qwen3_32b,basic,Oncogenic,1,
+expert_28,qwen3_32b,basic,Oncogenic,1,
+expert_29,qwen3_32b,basic,Likely Oncogenic,1,
+expert_30,qwen3_32b,basic,Oncogenic,1,
+expert_31,qwen3_32b,basic,VUS,1,
+expert_32,qwen3_32b,basic,Oncogenic,1,
+expert_33,qwen3_32b,basic,VUS,1,
+expert_34,qwen3_32b,basic,Oncogenic,1,
+expert_35,qwen3_32b,basic,Oncogenic,1,
+expert_36,qwen3_32b,basic,Oncogenic,1,
+expert_37,qwen3_32b,basic,VUS,1,
+expert_38,qwen3_32b,basic,Oncogenic,1,
+expert_39,qwen3_32b,basic,VUS,1,
+expert_40,qwen3_32b,basic,VUS,1,
+expert_41,qwen3_32b,basic,VUS,1,
+expert_42,qwen3_32b,basic,VUS,1,
+expert_43,qwen3_32b,basic,Oncogenic,1,
+expert_44,qwen3_32b,basic,Oncogenic,1,
+expert_45,qwen3_32b,basic,Oncogenic,1,
+expert_46,qwen3_32b,basic,VUS,1,
+expert_47,qwen3_32b,basic,Oncogenic,1,
+expert_48,qwen3_32b,basic,Oncogenic,1,
+expert_49,qwen3_32b,basic,Oncogenic,1,
+expert_50,qwen3_32b,basic,Oncogenic,1,
+expert_51,qwen3_32b,basic,Oncogenic,1,
+expert_52,qwen3_32b,basic,Oncogenic,1,
+expert_53,qwen3_32b,basic,Oncogenic,1,
+expert_54,qwen3_32b,basic,Oncogenic,1,
+expert_55,qwen3_32b,basic,VUS,1,
+expert_56,qwen3_32b,basic,Oncogenic,1,
+expert_57,qwen3_32b,basic,Oncogenic,1,
+expert_58,qwen3_32b,basic,Oncogenic,1,
+expert_59,qwen3_32b,basic,Oncogenic,1,
+expert_60,qwen3_32b,basic,Oncogenic,1,
+expert_61,qwen3_32b,basic,Oncogenic,1,
+expert_62,qwen3_32b,basic,Likely Oncogenic,1,
+expert_63,qwen3_32b,basic,VUS,1,
+expert_64,qwen3_32b,basic,Oncogenic,1,
+expert_65,qwen3_32b,basic,Benign,1,
+expert_66,qwen3_32b,basic,VUS,1,
+expert_67,qwen3_32b,basic,Oncogenic,1,
+expert_68,qwen3_32b,basic,Oncogenic,1,
+expert_69,qwen3_32b,basic,Oncogenic,1,
+expert_70,qwen3_32b,basic,Oncogenic,1,
+expert_71,qwen3_32b,basic,Oncogenic,1,
+expert_72,qwen3_32b,basic,Oncogenic,1,
+expert_73,qwen3_32b,basic,Oncogenic,1,
+expert_74,qwen3_32b,basic,Oncogenic,1,
+expert_75,qwen3_32b,basic,Oncogenic,1,
+expert_76,qwen3_32b,basic,Oncogenic,1,
+expert_77,qwen3_32b,basic,Oncogenic,1,
+expert_78,qwen3_32b,basic,Oncogenic,1,
+expert_79,qwen3_32b,basic,Oncogenic,1,
+expert_80,qwen3_32b,basic,Oncogenic,1,
+expert_81,qwen3_32b,basic,VUS,1,
+expert_82,qwen3_32b,basic,Likely Oncogenic,1,
+expert_83,qwen3_32b,basic,VUS,1,
+expert_84,qwen3_32b,basic,VUS,1,
+expert_85,qwen3_32b,basic,VUS,1,
+expert_86,qwen3_32b,basic,Oncogenic,1,
+expert_87,qwen3_32b,basic,VUS,1,
+expert_88,qwen3_32b,basic,Oncogenic,1,
+expert_89,qwen3_32b,basic,Oncogenic,1,
+expert_90,qwen3_32b,basic,VUS,1,
+expert_91,qwen3_32b,basic,Oncogenic,1,
+expert_92,qwen3_32b,basic,VUS,1,
+expert_93,qwen3_32b,basic,Oncogenic,1,
+expert_94,qwen3_32b,basic,Oncogenic,1,
+expert_1,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_2,qwen3_32b,sop,Oncogenic,1,12
+expert_3,qwen3_32b,sop,VUS,1,3
+expert_4,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_5,qwen3_32b,sop,VUS,1,2
+expert_6,qwen3_32b,sop,VUS,1,4
+expert_7,qwen3_32b,sop,VUS,1,3
+expert_8,qwen3_32b,sop,VUS,1,4
+expert_9,qwen3_32b,sop,VUS,1,1
+expert_10,qwen3_32b,sop,VUS,1,4
+expert_11,qwen3_32b,sop,Likely Oncogenic,1,7
+expert_12,qwen3_32b,sop,Likely Oncogenic,1,9
+expert_13,qwen3_32b,sop,Oncogenic,1,10
+expert_14,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_15,qwen3_32b,sop,Likely Oncogenic,1,7
+expert_16,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_17,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_18,qwen3_32b,sop,Oncogenic,1,10
+expert_19,qwen3_32b,sop,Oncogenic,1,12
+expert_20,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_21,qwen3_32b,sop,Oncogenic,1,10
+expert_22,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_23,qwen3_32b,sop,Oncogenic,1,10
+expert_24,qwen3_32b,sop,Oncogenic,1,10
+expert_25,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_26,qwen3_32b,sop,Oncogenic,1,10
+expert_27,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_28,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_29,qwen3_32b,sop,Oncogenic,1,10
+expert_30,qwen3_32b,sop,Oncogenic,1,10
+expert_31,qwen3_32b,sop,Likely Oncogenic,1,9
+expert_32,qwen3_32b,sop,Oncogenic,1,10
+expert_33,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_34,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_35,qwen3_32b,sop,Oncogenic,1,10
+expert_36,qwen3_32b,sop,Oncogenic,1,12
+expert_37,qwen3_32b,sop,VUS,1,2
+expert_38,qwen3_32b,sop,Oncogenic,1,10
+expert_39,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_40,qwen3_32b,sop,VUS,1,1
+expert_41,qwen3_32b,sop,VUS,1,1
+expert_42,qwen3_32b,sop,VUS,1,2
+expert_43,qwen3_32b,sop,Oncogenic,1,10
+expert_44,qwen3_32b,sop,Oncogenic,1,10
+expert_45,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_46,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_47,qwen3_32b,sop,Oncogenic,1,12
+expert_48,qwen3_32b,sop,Oncogenic,1,12
+expert_49,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_50,qwen3_32b,sop,Oncogenic,1,12
+expert_51,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_52,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_53,qwen3_32b,sop,Oncogenic,1,10
+expert_54,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_55,qwen3_32b,sop,VUS,1,1
+expert_56,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_57,qwen3_32b,sop,Oncogenic,1,10
+expert_58,qwen3_32b,sop,VUS,1,3
+expert_59,qwen3_32b,sop,Oncogenic,1,10
+expert_60,qwen3_32b,sop,Oncogenic,1,10
+expert_61,qwen3_32b,sop,Oncogenic,1,10
+expert_62,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_63,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_64,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_65,qwen3_32b,sop,VUS,1,0
+expert_66,qwen3_32b,sop,VUS,1,2
+expert_67,qwen3_32b,sop,Oncogenic,1,11
+expert_68,qwen3_32b,sop,Oncogenic,1,10
+expert_69,qwen3_32b,sop,Oncogenic,1,10
+expert_70,qwen3_32b,sop,Oncogenic,1,11
+expert_71,qwen3_32b,sop,VUS,1,3
+expert_72,qwen3_32b,sop,Oncogenic,1,10
+expert_73,qwen3_32b,sop,VUS,1,5
+expert_74,qwen3_32b,sop,VUS,1,2
+expert_75,qwen3_32b,sop,Likely Oncogenic,1,7
+expert_76,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_77,qwen3_32b,sop,Likely Oncogenic,1,7
+expert_78,qwen3_32b,sop,Oncogenic,1,10
+expert_79,qwen3_32b,sop,Oncogenic,1,10
+expert_80,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_81,qwen3_32b,sop,VUS,1,1
+expert_82,qwen3_32b,sop,VUS,1,0
+expert_83,qwen3_32b,sop,Likely Oncogenic,1,6
+expert_84,qwen3_32b,sop,Oncogenic,1,14
+expert_85,qwen3_32b,sop,Oncogenic,1,10
+expert_86,qwen3_32b,sop,Oncogenic,1,10
+expert_87,qwen3_32b,sop,Oncogenic,1,12
+expert_88,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_89,qwen3_32b,sop,Oncogenic,1,10
+expert_90,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_91,qwen3_32b,sop,VUS,1,4
+expert_92,qwen3_32b,sop,Likely Oncogenic,1,8
+expert_93,qwen3_32b,sop,Oncogenic,1,10
+expert_94,qwen3_32b,sop,Oncogenic,1,12
+expert_1,qwen3_8b,basic,Oncogenic,1,
+expert_2,qwen3_8b,basic,VUS,1,
+expert_3,qwen3_8b,basic,VUS,1,
+expert_4,qwen3_8b,basic,VUS,1,
+expert_5,qwen3_8b,basic,VUS,1,
+expert_6,qwen3_8b,basic,VUS,1,
+expert_7,qwen3_8b,basic,VUS,1,
+expert_8,qwen3_8b,basic,VUS,1,
+expert_9,qwen3_8b,basic,VUS,1,
+expert_10,qwen3_8b,basic,VUS,1,
+expert_11,qwen3_8b,basic,Oncogenic,1,
+expert_12,qwen3_8b,basic,VUS,1,
+expert_13,qwen3_8b,basic,VUS,1,
+expert_14,qwen3_8b,basic,VUS,1,
+expert_15,qwen3_8b,basic,Oncogenic,1,
+expert_16,qwen3_8b,basic,VUS,1,
+expert_17,qwen3_8b,basic,Oncogenic,1,
+expert_18,qwen3_8b,basic,VUS,1,
+expert_19,qwen3_8b,basic,Oncogenic,1,
+expert_20,qwen3_8b,basic,Oncogenic,1,
+expert_21,qwen3_8b,basic,Oncogenic,1,
+expert_22,qwen3_8b,basic,Oncogenic,1,
+expert_23,qwen3_8b,basic,VUS,1,
+expert_24,qwen3_8b,basic,Oncogenic,1,
+expert_25,qwen3_8b,basic,VUS,1,
+expert_26,qwen3_8b,basic,Oncogenic,1,
+expert_27,qwen3_8b,basic,VUS,1,
+expert_28,qwen3_8b,basic,Oncogenic,1,
+expert_29,qwen3_8b,basic,Oncogenic,1,
+expert_30,qwen3_8b,basic,Oncogenic,1,
+expert_31,qwen3_8b,basic,Oncogenic,1,
+expert_32,qwen3_8b,basic,VUS,1,
+expert_33,qwen3_8b,basic,Oncogenic,1,
+expert_34,qwen3_8b,basic,Oncogenic,1,
+expert_35,qwen3_8b,basic,Oncogenic,1,
+expert_36,qwen3_8b,basic,Oncogenic,1,
+expert_37,qwen3_8b,basic,VUS,1,
+expert_38,qwen3_8b,basic,VUS,1,
+expert_39,qwen3_8b,basic,VUS,1,
+expert_40,qwen3_8b,basic,VUS,1,
+expert_41,qwen3_8b,basic,VUS,1,
+expert_42,qwen3_8b,basic,VUS,1,
+expert_43,qwen3_8b,basic,Oncogenic,1,
+expert_44,qwen3_8b,basic,Oncogenic,1,
+expert_45,qwen3_8b,basic,VUS,1,
+expert_46,qwen3_8b,basic,VUS,1,
+expert_47,qwen3_8b,basic,Oncogenic,1,
+expert_48,qwen3_8b,basic,Oncogenic,1,
+expert_49,qwen3_8b,basic,VUS,1,
+expert_50,qwen3_8b,basic,Oncogenic,1,
+expert_51,qwen3_8b,basic,VUS,1,
+expert_52,qwen3_8b,basic,Oncogenic,1,
+expert_53,qwen3_8b,basic,Oncogenic,1,
+expert_54,qwen3_8b,basic,Oncogenic,1,
+expert_55,qwen3_8b,basic,VUS,1,
+expert_56,qwen3_8b,basic,Oncogenic,1,
+expert_57,qwen3_8b,basic,VUS,1,
+expert_58,qwen3_8b,basic,VUS,1,
+expert_59,qwen3_8b,basic,Oncogenic,1,
+expert_60,qwen3_8b,basic,VUS,1,
+expert_61,qwen3_8b,basic,Oncogenic,1,
+expert_62,qwen3_8b,basic,Oncogenic,1,
+expert_63,qwen3_8b,basic,Oncogenic,1,
+expert_64,qwen3_8b,basic,VUS,1,
+expert_65,qwen3_8b,basic,VUS,1,
+expert_66,qwen3_8b,basic,Oncogenic,1,
+expert_67,qwen3_8b,basic,Oncogenic,1,
+expert_68,qwen3_8b,basic,Oncogenic,1,
+expert_69,qwen3_8b,basic,Oncogenic,1,
+expert_70,qwen3_8b,basic,VUS,1,
+expert_71,qwen3_8b,basic,Oncogenic,1,
+expert_72,qwen3_8b,basic,Oncogenic,1,
+expert_73,qwen3_8b,basic,Oncogenic,1,
+expert_74,qwen3_8b,basic,VUS,1,
+expert_75,qwen3_8b,basic,Oncogenic,1,
+expert_76,qwen3_8b,basic,VUS,1,
+expert_77,qwen3_8b,basic,Oncogenic,1,
+expert_78,qwen3_8b,basic,VUS,1,
+expert_79,qwen3_8b,basic,VUS,1,
+expert_80,qwen3_8b,basic,Oncogenic,1,
+expert_81,qwen3_8b,basic,VUS,1,
+expert_82,qwen3_8b,basic,Oncogenic,1,
+expert_83,qwen3_8b,basic,VUS,1,
+expert_84,qwen3_8b,basic,Oncogenic,1,
+expert_85,qwen3_8b,basic,Oncogenic,1,
+expert_86,qwen3_8b,basic,Oncogenic,1,
+expert_87,qwen3_8b,basic,Oncogenic,1,
+expert_88,qwen3_8b,basic,Oncogenic,1,
+expert_89,qwen3_8b,basic,Oncogenic,1,
+expert_90,qwen3_8b,basic,Oncogenic,1,
+expert_91,qwen3_8b,basic,Oncogenic,1,
+expert_92,qwen3_8b,basic,VUS,1,
+expert_93,qwen3_8b,basic,Oncogenic,1,
+expert_94,qwen3_8b,basic,Oncogenic,1,
+expert_1,qwen3_8b,sop,Oncogenic,1,11
+expert_2,qwen3_8b,sop,VUS,1,1
+expert_3,qwen3_8b,sop,VUS,1,5
+expert_4,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_5,qwen3_8b,sop,VUS,1,3
+expert_6,qwen3_8b,sop,VUS,1,5
+expert_7,qwen3_8b,sop,VUS,1,3
+expert_8,qwen3_8b,sop,VUS,1,1
+expert_9,qwen3_8b,sop,VUS,1,1
+expert_10,qwen3_8b,sop,VUS,1,3
+expert_11,qwen3_8b,sop,VUS,1,2
+expert_12,qwen3_8b,sop,VUS,1,5
+expert_13,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_14,qwen3_8b,sop,VUS,1,5
+expert_15,qwen3_8b,sop,VUS,1,2
+expert_16,qwen3_8b,sop,VUS,1,3
+expert_17,qwen3_8b,sop,VUS,1,0
+expert_18,qwen3_8b,sop,VUS,1,4
+expert_19,qwen3_8b,sop,VUS,1,1
+expert_20,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_21,qwen3_8b,sop,Likely Oncogenic,1,8
+expert_22,qwen3_8b,sop,Likely Oncogenic,1,7
+expert_23,qwen3_8b,sop,VUS,1,4
+expert_24,qwen3_8b,sop,Oncogenic,1,12
+expert_25,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_26,qwen3_8b,sop,Oncogenic,1,10
+expert_27,qwen3_8b,sop,Oncogenic,1,12
+expert_28,qwen3_8b,sop,VUS,1,3
+expert_29,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_30,qwen3_8b,sop,VUS,1,4
+expert_31,qwen3_8b,sop,Likely Oncogenic,1,8
+expert_32,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_33,qwen3_8b,sop,VUS,1,3
+expert_34,qwen3_8b,sop,Likely Oncogenic,1,8
+expert_35,qwen3_8b,sop,Oncogenic,1,12
+expert_36,qwen3_8b,sop,Oncogenic,1,11
+expert_37,qwen3_8b,sop,VUS,1,1
+expert_38,qwen3_8b,sop,VUS,1,5
+expert_39,qwen3_8b,sop,VUS,1,1
+expert_40,qwen3_8b,sop,VUS,1,1
+expert_41,qwen3_8b,sop,VUS,1,0
+expert_42,qwen3_8b,sop,VUS,1,5
+expert_43,qwen3_8b,sop,VUS,1,3
+expert_44,qwen3_8b,sop,Likely Oncogenic,1,9
+expert_45,qwen3_8b,sop,VUS,1,3
+expert_46,qwen3_8b,sop,VUS,1,1
+expert_47,qwen3_8b,sop,Likely Oncogenic,1,9
+expert_48,qwen3_8b,sop,Oncogenic,1,10
+expert_49,qwen3_8b,sop,Oncogenic,1,10
+expert_50,qwen3_8b,sop,VUS,1,3
+expert_51,qwen3_8b,sop,Oncogenic,1,11
+expert_52,qwen3_8b,sop,Oncogenic,1,11
+expert_53,qwen3_8b,sop,Likely Oncogenic,1,9
+expert_54,qwen3_8b,sop,Oncogenic,1,11
+expert_55,qwen3_8b,sop,VUS,1,1
+expert_56,qwen3_8b,sop,VUS,1,3
+expert_57,qwen3_8b,sop,VUS,1,0
+expert_58,qwen3_8b,sop,VUS,1,0
+expert_59,qwen3_8b,sop,VUS,1,5
+expert_60,qwen3_8b,sop,VUS,1,3
+expert_61,qwen3_8b,sop,VUS,1,5
+expert_62,qwen3_8b,sop,VUS,1,0
+expert_63,qwen3_8b,sop,VUS,1,3
+expert_64,qwen3_8b,sop,VUS,1,4
+expert_65,qwen3_8b,sop,Likely Benign,1,-1
+expert_66,qwen3_8b,sop,VUS,1,5
+expert_67,qwen3_8b,sop,Likely Oncogenic,1,7
+expert_68,qwen3_8b,sop,VUS,1,5
+expert_69,qwen3_8b,sop,VUS,1,4
+expert_70,qwen3_8b,sop,VUS,1,5
+expert_71,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_72,qwen3_8b,sop,VUS,1,4
+expert_73,qwen3_8b,sop,VUS,1,3
+expert_74,qwen3_8b,sop,VUS,1,2
+expert_75,qwen3_8b,sop,VUS,1,5
+expert_76,qwen3_8b,sop,Likely Oncogenic,1,7
+expert_77,qwen3_8b,sop,VUS,1,4
+expert_78,qwen3_8b,sop,VUS,1,1
+expert_79,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_80,qwen3_8b,sop,VUS,1,1
+expert_81,qwen3_8b,sop,VUS,1,0
+expert_82,qwen3_8b,sop,VUS,1,0
+expert_83,qwen3_8b,sop,VUS,1,5
+expert_84,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_85,qwen3_8b,sop,Likely Oncogenic,1,7
+expert_86,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_87,qwen3_8b,sop,VUS,1,3
+expert_88,qwen3_8b,sop,Oncogenic,1,10
+expert_89,qwen3_8b,sop,VUS,1,4
+expert_90,qwen3_8b,sop,VUS,1,3
+expert_91,qwen3_8b,sop,Oncogenic,1,10
+expert_92,qwen3_8b,sop,Likely Oncogenic,1,6
+expert_93,qwen3_8b,sop,Oncogenic,1,11
+expert_94,qwen3_8b,sop,Likely Oncogenic,1,6

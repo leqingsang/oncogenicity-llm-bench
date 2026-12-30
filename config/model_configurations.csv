@@ -1,0 +1,9 @@
+model,platform,temperature_table_S2
+GPT-5.1,OpenAI API,1.0
+Gemini-3-pro-preview,Google Gemini API,1.0
+Kimi K2.5,Moonshot AI API,1.0
+DeepSeek V3.2,Ollama,1.0
+GPT-OSS 20B/120B,Ollama,1.0
+Qwen3-8B/14B/32B/235B,Ollama,0.6
+BioMedLM 2.7B,Hugging Face Transformers,1.0
+GeneGPT,OpenAI API + NCBI Web API,1.0

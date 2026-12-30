@@ -1,0 +1,5 @@
+**TASK:** Classify the oncogenicity of the somatic variant provided below.
+**VARIANT:**
+- Gene: {gene_symbol}
+- Variant: {mut_hgvs}, provided in three complementary representations: genomic-level HGVS (g.HGVS), coding DNA-level HGVS (c.HGVS), and protein-level HGVS (p.HGVS), all referring to the same variant.
+**OUTPUT INSTRUCTION (STRICT):** Only output the classification category: oncogenic, likely oncogenic, variant of uncertain significance [VUS], likely benign, and benign. No additional text.

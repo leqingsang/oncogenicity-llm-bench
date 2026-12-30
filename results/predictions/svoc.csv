@@ -1,0 +1,841 @@
+entry_id,predicted_label,score
+expert_1,Likely Oncogenic,9
+expert_2,Likely Oncogenic,8
+expert_3,Oncogenic,10
+expert_4,Likely Oncogenic,9
+expert_5,Oncogenic,10
+expert_6,Oncogenic,10
+expert_7,VUS,3
+expert_8,VUS,0
+expert_9,VUS,0
+expert_10,VUS,4
+expert_11,Likely Oncogenic,8
+expert_12,Oncogenic,10
+expert_13,Likely Oncogenic,8
+expert_14,VUS,5
+expert_15,VUS,2
+expert_16,VUS,2
+expert_17,VUS,4
+expert_18,Likely Oncogenic,9
+expert_19,Oncogenic,10
+expert_20,VUS,5
+expert_21,Likely Oncogenic,8
+expert_22,Likely Oncogenic,8
+expert_23,VUS,5
+expert_24,Likely Oncogenic,8
+expert_25,Likely Oncogenic,9
+expert_26,Likely Oncogenic,9
+expert_27,Likely Oncogenic,9
+expert_28,VUS,3
+expert_29,Oncogenic,10
+expert_30,Likely Oncogenic,9
+expert_31,Likely Oncogenic,8
+expert_32,VUS,5
+expert_33,VUS,4
+expert_34,Oncogenic,10
+expert_35,Oncogenic,10
+expert_36,Oncogenic,10
+expert_37,Benign,-10
+expert_38,VUS,4
+expert_39,VUS,4
+expert_40,VUS,4
+expert_41,Likely Benign,-6
+expert_42,Likely Benign,-5
+expert_43,Oncogenic,10
+expert_44,Oncogenic,10
+expert_45,VUS,5
+expert_46,VUS,1
+expert_47,Likely Oncogenic,9
+expert_48,VUS,1
+expert_49,VUS,3
+expert_50,VUS,0
+expert_51,Oncogenic,10
+expert_52,Likely Oncogenic,8
+expert_53,VUS,3
+expert_54,Likely Benign,-5
+expert_55,VUS,1
+expert_56,Likely Oncogenic,7
+expert_57,Oncogenic,10
+expert_58,Likely Oncogenic,9
+expert_59,Oncogenic,11
+expert_60,Likely Oncogenic,9
+expert_61,Likely Oncogenic,6
+expert_62,Likely Oncogenic,9
+expert_63,VUS,2
+expert_64,Likely Benign,-3
+expert_65,VUS,1
+expert_66,Benign,-8
+expert_67,Oncogenic,12
+expert_68,Oncogenic,12
+expert_69,Oncogenic,10
+expert_70,VUS,2
+expert_71,Benign,-8
+expert_72,VUS,4
+expert_73,Likely Oncogenic,9
+expert_74,VUS,4
+expert_75,Likely Oncogenic,8
+expert_76,VUS,5
+expert_77,VUS,3
+expert_78,Likely Oncogenic,9
+expert_79,Likely Oncogenic,9
+expert_80,VUS,5
+expert_81,VUS,5
+expert_82,Likely Benign,-4
+expert_83,Likely Oncogenic,9
+expert_84,Oncogenic,11
+expert_85,Oncogenic,10
+expert_86,Oncogenic,13
+expert_87,Likely Oncogenic,9
+expert_88,Oncogenic,10
+expert_89,Likely Oncogenic,9
+expert_90,Benign,-12
+expert_91,Likely Benign,-4
+expert_92,Likely Benign,-1
+expert_93,Likely Benign,-4
+expert_94,VUS,0
+clinvar_496,Oncogenic,10
+clinvar_725,VUS,5
+clinvar_29,VUS,5
+clinvar_33,VUS,4
+clinvar_771,Oncogenic,11
+clinvar_177,Oncogenic,10
+clinvar_178,VUS,1
+clinvar_179,Oncogenic,13
+clinvar_180,Oncogenic,12
+clinvar_181,Oncogenic,13
+clinvar_182,Oncogenic,13
+clinvar_183,VUS,1
+clinvar_624,Likely Benign,-5
+clinvar_184,Oncogenic,10
+clinvar_185,Likely Oncogenic,9
+clinvar_186,Oncogenic,13
+clinvar_187,Oncogenic,13
+clinvar_188,Likely Oncogenic,9
+clinvar_189,Oncogenic,13
+clinvar_190,Oncogenic,10
+clinvar_191,Oncogenic,13
+clinvar_192,Oncogenic,10
+clinvar_193,Oncogenic,13
+clinvar_194,Oncogenic,10
+clinvar_195,Oncogenic,11
+clinvar_196,Oncogenic,11
+clinvar_197,Oncogenic,10
+clinvar_198,Oncogenic,13
+clinvar_199,Oncogenic,10
+clinvar_200,Oncogenic,12
+clinvar_201,Oncogenic,11
+clinvar_202,Oncogenic,13
+clinvar_203,Oncogenic,12
+clinvar_204,Oncogenic,11
+clinvar_773,Likely Oncogenic,8
+clinvar_7,Likely Oncogenic,9
+clinvar_8,Oncogenic,10
+clinvar_9,Likely Oncogenic,9
+clinvar_10,Oncogenic,11
+clinvar_11,Oncogenic,11
+clinvar_12,Oncogenic,10
+clinvar_13,Oncogenic,10
+clinvar_14,Oncogenic,10
+clinvar_15,Oncogenic,10
+clinvar_16,Likely Oncogenic,9
+clinvar_17,Oncogenic,11
+clinvar_18,Oncogenic,11
+clinvar_19,Oncogenic,12
+clinvar_230,Likely Oncogenic,9
+clinvar_231,Oncogenic,10
+clinvar_429,Likely Oncogenic,9
+clinvar_430,Likely Oncogenic,9
+clinvar_431,Oncogenic,10
+clinvar_737,Oncogenic,10
+clinvar_738,Oncogenic,10
+clinvar_385,Oncogenic,10
+clinvar_386,Oncogenic,10
+clinvar_387,Oncogenic,10
+clinvar_388,Oncogenic,10
+clinvar_390,Oncogenic,11
+clinvar_775,Likely Oncogenic,9
+clinvar_777,Oncogenic,11
+clinvar_778,Oncogenic,11
+clinvar_779,Oncogenic,12
+clinvar_780,Oncogenic,10
+clinvar_781,Oncogenic,10
+clinvar_783,Oncogenic,10
+clinvar_785,Oncogenic,10
+clinvar_786,Likely Oncogenic,9
+clinvar_511,VUS,2
+clinvar_787,Oncogenic,10
+clinvar_788,Likely Oncogenic,9
+clinvar_789,Likely Oncogenic,9
+clinvar_790,VUS,2
+clinvar_791,Oncogenic,10
+clinvar_792,Oncogenic,10
+clinvar_793,Likely Oncogenic,9
+clinvar_715,VUS,5
+clinvar_794,Likely Oncogenic,9
+clinvar_795,Likely Oncogenic,9
+clinvar_497,Likely Oncogenic,9
+clinvar_498,Oncogenic,10
+clinvar_501,Oncogenic,13
+clinvar_502,Oncogenic,11
+clinvar_503,Oncogenic,10
+clinvar_75,Oncogenic,10
+clinvar_462,Likely Benign,-6
+clinvar_96,Likely Benign,-5
+clinvar_77,Likely Oncogenic,9
+clinvar_78,Oncogenic,10
+clinvar_21,VUS,4
+clinvar_79,Oncogenic,11
+clinvar_81,Oncogenic,11
+clinvar_83,VUS,5
+clinvar_53,Oncogenic,11
+clinvar_459,VUS,3
+clinvar_395,VUS,5
+clinvar_460,VUS,2
+clinvar_394,VUS,5
+clinvar_764,Likely Oncogenic,9
+clinvar_765,Oncogenic,10
+clinvar_766,VUS,1
+clinvar_382,Oncogenic,11
+clinvar_324,Oncogenic,12
+clinvar_261,Oncogenic,10
+clinvar_263,Likely Oncogenic,7
+clinvar_265,Likely Oncogenic,9
+clinvar_269,Oncogenic,10
+clinvar_662,VUS,1
+clinvar_663,Likely Oncogenic,9
+clinvar_665,Likely Oncogenic,9
+clinvar_463,Oncogenic,10
+clinvar_464,VUS,0
+clinvar_466,Oncogenic,10
+clinvar_467,Oncogenic,11
+clinvar_468,Likely Oncogenic,9
+clinvar_796,VUS,2
+clinvar_525,Likely Oncogenic,9
+clinvar_526,Likely Oncogenic,9
+clinvar_527,Oncogenic,11
+clinvar_383,VUS,0
+clinvar_528,Oncogenic,11
+clinvar_529,VUS,3
+clinvar_651,Oncogenic,11
+clinvar_652,Likely Oncogenic,9
+clinvar_289,Likely Oncogenic,9
+clinvar_291,Oncogenic,11
+clinvar_294,Oncogenic,15
+clinvar_295,Oncogenic,11
+clinvar_297,Oncogenic,11
+clinvar_300,VUS,3
+clinvar_756,Oncogenic,10
+clinvar_727,VUS,1
+clinvar_728,VUS,2
+clinvar_729,VUS,2
+clinvar_730,Likely Oncogenic,9
+clinvar_513,Oncogenic,15
+clinvar_514,Likely Oncogenic,9
+clinvar_515,VUS,5
+clinvar_551,Likely Oncogenic,6
+clinvar_516,Likely Oncogenic,8
+clinvar_518,Oncogenic,10
+clinvar_734,VUS,2
+clinvar_64,Oncogenic,10
+clinvar_312,VUS,1
+clinvar_65,Oncogenic,10
+clinvar_66,Likely Oncogenic,8
+clinvar_461,VUS,4
+clinvar_720,VUS,4
+clinvar_67,Oncogenic,10
+clinvar_246,VUS,1
+clinvar_524,Likely Oncogenic,9
+clinvar_211,Oncogenic,11
+clinvar_212,VUS,4
+clinvar_213,Oncogenic,11
+clinvar_214,Oncogenic,11
+clinvar_495,Likely Oncogenic,9
+clinvar_695,VUS,2
+clinvar_31,Likely Oncogenic,8
+clinvar_32,Likely Oncogenic,8
+clinvar_160,Oncogenic,10
+clinvar_161,Oncogenic,10
+clinvar_162,Likely Oncogenic,9
+clinvar_129,Likely Oncogenic,7
+clinvar_130,Likely Oncogenic,8
+clinvar_163,Likely Oncogenic,9
+clinvar_164,Likely Oncogenic,9
+clinvar_141,VUS,3
+clinvar_165,VUS,1
+clinvar_207,VUS,3
+clinvar_208,VUS,2
+clinvar_658,Likely Oncogenic,8
+clinvar_380,Likely Oncogenic,9
+clinvar_234,Likely Oncogenic,8
+clinvar_236,Likely Oncogenic,8
+clinvar_237,Oncogenic,10
+clinvar_238,Likely Oncogenic,9
+clinvar_132,Likely Oncogenic,7
+clinvar_239,Oncogenic,10
+clinvar_241,Likely Oncogenic,9
+clinvar_242,Likely Oncogenic,8
+clinvar_248,Likely Oncogenic,8
+clinvar_249,Oncogenic,11
+clinvar_250,Likely Oncogenic,8
+clinvar_251,VUS,5+4
+clinvar_252,Oncogenic,10
+clinvar_761,Oncogenic,10
+clinvar_653,Likely Oncogenic,6
+clinvar_654,Likely Oncogenic,7
+clinvar_655,Likely Oncogenic,8
+clinvar_656,Likely Oncogenic,6
+clinvar_657,VUS,5+4
+clinvar_449,Oncogenic,10
+clinvar_450,Likely Oncogenic,8
+clinvar_369,Likely Oncogenic,8
+clinvar_452,Likely Oncogenic,8
+clinvar_731,Likely Oncogenic,7
+clinvar_523,Likely Oncogenic,9
+clinvar_227,Likely Oncogenic,8
+clinvar_228,Likely Oncogenic,8
+clinvar_229,Likely Oncogenic,8
+clinvar_274,Likely Oncogenic,8
+clinvar_41,VUS,1
+clinvar_358,Likely Oncogenic,9
+clinvar_154,Oncogenic,11
+clinvar_280,Likely Oncogenic,8
+clinvar_362,VUS,1
+clinvar_370,Likely Oncogenic,9
+clinvar_112,Oncogenic,10
+clinvar_113,Likely Oncogenic,6
+clinvar_209,Likely Oncogenic,9
+clinvar_86,VUS,1
+clinvar_320,Oncogenic,13
+clinvar_303,VUS,1
+clinvar_745,Oncogenic,10
+clinvar_748,Oncogenic,10
+clinvar_372,Oncogenic,10
+clinvar_49,Oncogenic,10
+clinvar_50,Oncogenic,10
+clinvar_51,Oncogenic,10
+clinvar_507,Likely Oncogenic,9
+clinvar_508,Likely Oncogenic,8
+clinvar_531,VUS,4
+clinvar_768,Likely Oncogenic,9
+clinvar_769,Likely Oncogenic,9
+clinvar_595,VUS,5
+clinvar_700,Likely Oncogenic,9
+clinvar_669,VUS,2
+clinvar_735,Oncogenic,10
+clinvar_122,Likely Oncogenic,9
+clinvar_76,Oncogenic,10
+clinvar_123,Likely Oncogenic,9
+clinvar_124,VUS,1
+clinvar_125,Likely Oncogenic,7
+clinvar_543,VUS,4
+clinvar_126,Likely Oncogenic,7
+clinvar_127,VUS,3
+clinvar_128,VUS,3
+clinvar_131,Likely Oncogenic,8
+clinvar_134,Likely Oncogenic,7
+clinvar_135,Likely Oncogenic,7
+clinvar_136,Likely Oncogenic,7
+clinvar_560,Likely Oncogenic,8
+clinvar_137,Likely Oncogenic,6
+clinvar_143,Likely Oncogenic,8
+clinvar_55,VUS,4
+clinvar_144,Likely Oncogenic,8
+clinvar_146,Likely Oncogenic,8
+clinvar_397,VUS,3+4
+clinvar_632,VUS,2
+clinvar_724,VUS,2
+clinvar_275,Likely Oncogenic,9
+clinvar_276,Likely Oncogenic,9
+clinvar_277,Oncogenic,10
+clinvar_278,Oncogenic,10
+clinvar_82,VUS,5
+clinvar_432,Oncogenic,10
+clinvar_434,Likely Oncogenic,9
+clinvar_435,Oncogenic,12
+clinvar_39,Oncogenic,10
+clinvar_436,Oncogenic,11
+clinvar_437,Oncogenic,10
+clinvar_438,Oncogenic,10
+clinvar_173,Likely Oncogenic,9
+clinvar_439,Likely Oncogenic,9
+clinvar_440,Likely Oncogenic,9
+clinvar_441,Oncogenic,10
+clinvar_442,Likely Oncogenic,9
+clinvar_443,Oncogenic,10
+clinvar_323,VUS,4
+clinvar_445,Oncogenic,10
+clinvar_446,Likely Oncogenic,9
+clinvar_447,Likely Oncogenic,9
+clinvar_448,Oncogenic,10
+clinvar_401,Likely Oncogenic,8
+clinvar_403,Oncogenic,10
+clinvar_405,Oncogenic,10
+clinvar_407,Oncogenic,10
+clinvar_409,Likely Oncogenic,8
+clinvar_411,Oncogenic,10
+clinvar_413,Oncogenic,10
+clinvar_415,Oncogenic,10
+clinvar_417,Oncogenic,10
+clinvar_419,Oncogenic,10
+clinvar_421,Oncogenic,10
+clinvar_170,Likely Benign,-5
+clinvar_423,Oncogenic,10
+clinvar_584,VUS,5
+clinvar_425,VUS,2
+clinvar_42,Oncogenic,12
+clinvar_321,VUS,4
+clinvar_121,VUS,3
+clinvar_630,Oncogenic,10
+clinvar_34,VUS,2
+clinvar_43,Oncogenic,11
+clinvar_750,Oncogenic,11
+clinvar_504,VUS,3
+clinvar_301,Benign,-8
+clinvar_120,VUS,3
+clinvar_505,Likely Oncogenic,7
+clinvar_629,VUS,5
+clinvar_564,Oncogenic,12
+clinvar_139,VUS,3
+clinvar_396,VUS,5
+clinvar_751,Likely Oncogenic,8
+clinvar_392,VUS,4
+clinvar_487,Oncogenic,10
+clinvar_718,VUS,1
+clinvar_299,Benign,-8
+clinvar_374,Oncogenic,11
+clinvar_375,Oncogenic,11
+clinvar_376,Oncogenic,10
+clinvar_377,Oncogenic,11
+clinvar_138,VUS,4
+clinvar_145,VUS,0
+clinvar_133,Likely Oncogenic,6
+clinvar_61,VUS,4
+clinvar_494,VUS,3
+clinvar_754,VUS,1
+clinvar_755,VUS,1
+clinvar_381,VUS,4
+clinvar_721,VUS,2
+clinvar_119,VUS,3
+clinvar_612,Likely Oncogenic,9
+clinvar_36,Oncogenic,11
+clinvar_37,Oncogenic,11
+clinvar_172,Likely Oncogenic,9
+clinvar_38,Oncogenic,12
+clinvar_40,Likely Oncogenic,9
+clinvar_4,Likely Oncogenic,9
+clinvar_782,Oncogenic,10
+clinvar_283,Likely Oncogenic,9
+clinvar_304,VUS,5
+clinvar_284,Likely Oncogenic,6
+clinvar_30,Likely Oncogenic,8
+clinvar_62,Likely Oncogenic,8
+clinvar_266,VUS,4
+clinvar_631,Oncogenic,10
+clinvar_633,Likely Oncogenic,9
+clinvar_634,Oncogenic,10
+clinvar_319,VUS,3
+clinvar_140,VUS,3
+clinvar_679,VUS,4
+clinvar_635,Oncogenic,10
+clinvar_636,Oncogenic,12
+clinvar_142,VUS,2
+clinvar_305,VUS,0
+clinvar_637,Oncogenic,12
+clinvar_638,Oncogenic,10
+clinvar_646,VUS,2
+clinvar_648,VUS,2
+clinvar_639,Oncogenic,12
+clinvar_530,VUS,1
+clinvar_640,Oncogenic,10
+clinvar_641,VUS,1
+clinvar_642,Oncogenic,11
+clinvar_74,VUS,2
+clinvar_643,Oncogenic,10
+clinvar_733,VUS,1
+clinvar_644,Oncogenic,10
+clinvar_645,Oncogenic,11
+clinvar_664,VUS,4
+clinvar_647,Likely Oncogenic,9
+clinvar_758,Oncogenic,10
+clinvar_759,Oncogenic,12
+clinvar_46,Likely Oncogenic,8
+clinvar_47,Likely Oncogenic,7
+clinvar_772,VUS,3
+clinvar_486,VUS,2
+clinvar_325,VUS,3
+clinvar_217,Likely Oncogenic,9
+clinvar_118,VUS,3
+clinvar_719,VUS,5
+clinvar_311,Oncogenic,13
+clinvar_313,Likely Oncogenic,9
+clinvar_314,VUS,2
+clinvar_350,VUS,5
+clinvar_316,Oncogenic,11
+clinvar_318,Oncogenic,10
+clinvar_23,Oncogenic,10
+clinvar_519,Oncogenic,11
+clinvar_24,Oncogenic,10
+clinvar_25,Likely Oncogenic,9
+clinvar_35,VUS,1
+clinvar_115,Likely Oncogenic,8
+clinvar_116,Likely Oncogenic,9
+clinvar_288,VUS,5
+clinvar_117,Likely Oncogenic,9
+clinvar_485,VUS,2
+clinvar_427,VUS,2
+clinvar_91,Likely Oncogenic,9
+clinvar_92,Likely Oncogenic,8
+clinvar_93,Likely Oncogenic,8
+clinvar_94,Likely Oncogenic,8
+clinvar_95,Oncogenic,10
+clinvar_98,VUS,3
+clinvar_753,Oncogenic,12
+clinvar_650,VUS,5
+clinvar_99,Likely Oncogenic,8
+clinvar_100,Oncogenic,10
+clinvar_774,VUS,1
+clinvar_101,Oncogenic,10
+clinvar_102,Oncogenic,10
+clinvar_105,Likely Oncogenic,8
+clinvar_106,Likely Oncogenic,9
+clinvar_107,Likely Oncogenic,8
+clinvar_168,Oncogenic,10
+clinvar_169,Oncogenic,14
+clinvar_259,Likely Oncogenic,6
+clinvar_307,Likely Oncogenic,9
+clinvar_309,Oncogenic,10
+clinvar_326,VUS,3
+clinvar_327,VUS,1
+clinvar_328,VUS,3
+clinvar_329,Oncogenic,10
+clinvar_330,Oncogenic,10
+clinvar_331,VUS,2
+clinvar_332,VUS,5
+clinvar_797,VUS,0
+clinvar_333,Oncogenic,11
+clinvar_799,Oncogenic,11
+clinvar_800,VUS,3
+clinvar_801,VUS,3
+clinvar_89,Oncogenic,12
+clinvar_110,VUS,2
+clinvar_334,Likely Oncogenic,9
+clinvar_335,Likely Oncogenic,9
+clinvar_336,VUS,5
+clinvar_389,VUS,3
+clinvar_337,Likely Oncogenic,9
+clinvar_391,Oncogenic,11
+clinvar_338,Oncogenic,16
+clinvar_393,Oncogenic,11
+clinvar_722,VUS,2
+clinvar_726,VUS,0
+clinvar_339,VUS,4
+clinvar_340,Oncogenic,11
+clinvar_666,Oncogenic,10
+clinvar_668,VUS,1
+clinvar_670,VUS,2
+clinvar_671,VUS,3
+clinvar_672,VUS,1
+clinvar_673,VUS,4
+clinvar_674,VUS,0
+clinvar_675,VUS,0
+clinvar_341,VUS,5
+clinvar_342,Likely Oncogenic,9
+clinvar_678,VUS,5
+clinvar_680,VUS,5
+clinvar_343,Likely Oncogenic,8
+clinvar_344,Likely Oncogenic,8
+clinvar_684,VUS,5
+clinvar_346,Oncogenic,10
+clinvar_687,VUS,5
+clinvar_688,VUS,2
+clinvar_689,VUS,2
+clinvar_347,Oncogenic,12
+clinvar_693,VUS,5
+clinvar_694,VUS,3
+clinvar_696,VUS,1
+clinvar_697,VUS,2
+clinvar_698,Likely Oncogenic,9
+clinvar_348,Oncogenic,12
+clinvar_349,Oncogenic,13
+clinvar_351,Oncogenic,13
+clinvar_711,VUS,2
+clinvar_353,Likely Oncogenic,9
+clinvar_716,VUS,1
+clinvar_717,VUS,2
+clinvar_723,VUS,4
+clinvar_354,Oncogenic,11
+clinvar_355,Likely Oncogenic,8
+clinvar_356,Oncogenic,15
+clinvar_732,VUS,2
+clinvar_736,VUS,2
+clinvar_741,Likely Oncogenic,9
+clinvar_206,VUS,4
+clinvar_469,Likely Oncogenic,9
+clinvar_739,VUS,4
+clinvar_470,Oncogenic,10
+clinvar_742,VUS,1
+clinvar_471,Oncogenic,10
+clinvar_473,Oncogenic,11
+clinvar_649,VUS,3
+clinvar_757,VUS,1
+clinvar_474,Oncogenic,10
+clinvar_475,Oncogenic,11
+clinvar_760,VUS,5
+clinvar_762,VUS,5
+clinvar_763,VUS,5
+clinvar_767,Oncogenic,10
+clinvar_476,Oncogenic,10
+clinvar_477,Oncogenic,12
+clinvar_114,Likely Oncogenic,9
+clinvar_147,VUS,4
+clinvar_149,Likely Oncogenic,7
+clinvar_150,Likely Oncogenic,9
+clinvar_151,VUS,3
+clinvar_152,VUS,5
+clinvar_153,VUS,4
+clinvar_478,Likely Oncogenic,9
+clinvar_479,Oncogenic,10
+clinvar_155,VUS,2
+clinvar_166,VUS,1
+clinvar_167,VUS,3
+clinvar_480,Oncogenic,10
+clinvar_481,Oncogenic,10
+clinvar_482,Likely Oncogenic,8
+clinvar_483,Oncogenic,11
+clinvar_484,Oncogenic,10
+clinvar_770,Oncogenic,10
+clinvar_322,VUS,5
+clinvar_28,VUS,3
+clinvar_667,Likely Oncogenic,9
+clinvar_205,VUS,4
+clinvar_749,Oncogenic,12
+clinvar_156,VUS,5
+clinvar_457,Oncogenic,13
+clinvar_210,VUS,2
+clinvar_215,VUS,3
+clinvar_218,VUS,4
+clinvar_219,VUS,1
+clinvar_220,VUS,3
+clinvar_69,Likely Oncogenic,9
+clinvar_70,Oncogenic,10
+clinvar_223,Oncogenic,10
+clinvar_71,Oncogenic,10
+clinvar_225,VUS,3
+clinvar_226,VUS,4
+clinvar_72,Likely Oncogenic,9
+clinvar_73,Likely Oncogenic,9
+clinvar_54,VUS,1
+clinvar_676,Likely Oncogenic,7
+clinvar_232,Likely Oncogenic,9
+clinvar_233,VUS,3
+clinvar_506,Likely Oncogenic,9
+clinvar_235,VUS,4
+clinvar_240,VUS,2
+clinvar_243,VUS,2
+clinvar_244,VUS,5
+clinvar_245,VUS,2
+clinvar_677,Likely Oncogenic,9
+clinvar_247,VUS,1
+clinvar_253,VUS,3
+clinvar_256,VUS,5
+clinvar_257,VUS,4
+clinvar_258,VUS,5
+clinvar_20,VUS,3
+clinvar_681,Likely Oncogenic,9
+clinvar_270,VUS,0
+clinvar_272,VUS,3
+clinvar_682,Oncogenic,11
+clinvar_683,Oncogenic,12
+clinvar_685,Oncogenic,11
+clinvar_686,Oncogenic,11
+clinvar_703,Oncogenic,11
+clinvar_279,VUS,1
+clinvar_281,VUS,5
+clinvar_282,VUS,3
+clinvar_285,VUS,4
+clinvar_705,Oncogenic,11
+clinvar_302,VUS,2
+clinvar_315,VUS,4
+clinvar_707,Oncogenic,10
+clinvar_317,VUS,5
+clinvar_709,Oncogenic,10
+clinvar_713,Oncogenic,11
+clinvar_521,Oncogenic,12
+clinvar_26,Likely Oncogenic,9
+clinvar_5,Oncogenic,10
+clinvar_798,Likely Oncogenic,9
+clinvar_27,VUS,3
+clinvar_345,VUS,1
+clinvar_659,Likely Oncogenic,9
+clinvar_352,VUS,2
+clinvar_357,VUS,1
+clinvar_660,Oncogenic,10
+clinvar_359,Likely Oncogenic,9
+clinvar_360,Oncogenic,11
+clinvar_361,VUS,1
+clinvar_453,VUS,1
+clinvar_364,VUS,2
+clinvar_366,VUS,1
+clinvar_454,VUS,1
+clinvar_378,VUS,3
+clinvar_379,VUS,2
+clinvar_690,VUS,5
+clinvar_691,Oncogenic,11
+clinvar_692,Oncogenic,10
+clinvar_398,VUS,1
+clinvar_399,Oncogenic,10
+clinvar_400,VUS,1
+clinvar_90,Likely Oncogenic,9
+clinvar_3,Oncogenic,10
+clinvar_157,VUS,1
+clinvar_158,Likely Oncogenic,9
+clinvar_433,VUS,3
+clinvar_159,Likely Oncogenic,9
+clinvar_148,Likely Oncogenic,9
+clinvar_56,Oncogenic,11
+clinvar_57,Oncogenic,11
+clinvar_58,VUS,4
+clinvar_221,Oncogenic,10
+clinvar_222,Oncogenic,12
+clinvar_444,VUS,3
+clinvar_224,Oncogenic,10
+clinvar_1,Oncogenic,11
+clinvar_2,Oncogenic,11
+clinvar_532,Oncogenic,11
+clinvar_451,VUS,5
+clinvar_533,Oncogenic,10
+clinvar_534,Oncogenic,12
+clinvar_455,Oncogenic,12
+clinvar_456,VUS,3
+clinvar_458,Likely Oncogenic,9
+clinvar_535,VUS,2
+clinvar_536,Oncogenic,11
+clinvar_465,VUS,0
+clinvar_537,Oncogenic,12
+clinvar_538,Oncogenic,11
+clinvar_472,Likely Oncogenic,9
+clinvar_539,Likely Oncogenic,9
+clinvar_540,Oncogenic,10
+clinvar_541,Oncogenic,13
+clinvar_542,Oncogenic,11
+clinvar_488,VUS,3
+clinvar_492,VUS,2
+clinvar_493,VUS,0
+clinvar_544,Oncogenic,13
+clinvar_545,Likely Oncogenic,9
+clinvar_499,VUS,0
+clinvar_500,VUS,3
+clinvar_546,Oncogenic,10
+clinvar_547,Oncogenic,10
+clinvar_548,VUS,4
+clinvar_509,VUS,4
+clinvar_510,Oncogenic,11
+clinvar_512,VUS,4
+clinvar_549,Oncogenic,10
+clinvar_550,Oncogenic,10
+clinvar_517,VUS,5
+clinvar_520,VUS,4
+clinvar_552,Likely Oncogenic,9
+clinvar_522,VUS,4
+clinvar_553,Oncogenic,10
+clinvar_554,Likely Oncogenic,9
+clinvar_555,Oncogenic,10
+clinvar_556,Likely Oncogenic,9
+clinvar_557,Oncogenic,10
+clinvar_558,Oncogenic,10
+clinvar_559,Likely Oncogenic,9
+clinvar_561,Oncogenic,10
+clinvar_562,Likely Oncogenic,9
+clinvar_563,Likely Oncogenic,8
+clinvar_565,Oncogenic,12
+clinvar_566,Likely Oncogenic,8
+clinvar_567,Likely Oncogenic,9
+clinvar_568,Likely Oncogenic,9
+clinvar_44,VUS,0
+clinvar_45,VUS,2
+clinvar_569,Oncogenic,10
+clinvar_570,Likely Oncogenic,6
+clinvar_571,Oncogenic,10
+clinvar_576,Oncogenic,12
+clinvar_572,Oncogenic,10
+clinvar_48,VUS,3
+clinvar_573,Oncogenic,10
+clinvar_574,Oncogenic,10
+clinvar_600,Likely Oncogenic,9
+clinvar_575,Oncogenic,10
+clinvar_577,Likely Oncogenic,9
+clinvar_578,Oncogenic,10
+clinvar_52,VUS,2
+clinvar_579,Oncogenic,10
+clinvar_580,Likely Oncogenic,9
+clinvar_6,VUS,5
+clinvar_581,Oncogenic,12
+clinvar_582,Likely Oncogenic,9
+clinvar_59,VUS,1
+clinvar_60,VUS,4
+clinvar_63,VUS,1
+clinvar_583,Oncogenic,10
+clinvar_68,VUS,4
+clinvar_585,Likely Oncogenic,9
+clinvar_586,Likely Oncogenic,8
+clinvar_587,VUS,5
+clinvar_588,Oncogenic,13
+clinvar_589,Oncogenic,10
+clinvar_590,Oncogenic,11
+clinvar_591,Likely Oncogenic,9
+clinvar_592,Oncogenic,10
+clinvar_84,VUS,2
+clinvar_85,VUS,5
+clinvar_593,Oncogenic,11
+clinvar_594,Oncogenic,10
+clinvar_596,Oncogenic,10
+clinvar_597,Oncogenic,10
+clinvar_598,Oncogenic,10
+clinvar_97,VUS,4
+clinvar_599,Oncogenic,12
+clinvar_104,VUS,4
+clinvar_108,VUS,2
+clinvar_109,VUS,4
+clinvar_111,VUS,3
+clinvar_776,VUS,5
+clinvar_601,Oncogenic,10
+clinvar_602,Oncogenic,10
+clinvar_255,VUS,2
+clinvar_254,VUS,2
+clinvar_603,Oncogenic,10
+clinvar_740,VUS,2
+clinvar_699,VUS,5
+clinvar_216,VUS,2
+clinvar_384,Likely Oncogenic,9
+clinvar_103,VUS,5
+clinvar_287,VUS,4
+clinvar_701,VUS,1
+clinvar_604,Oncogenic,13
+clinvar_605,Likely Oncogenic,8
+clinvar_606,Oncogenic,11
+clinvar_607,Likely Oncogenic,8
+clinvar_608,Oncogenic,12
+clinvar_609,Likely Oncogenic,9
+clinvar_610,Likely Oncogenic,9
+clinvar_611,Oncogenic,10
+clinvar_613,Likely Oncogenic,9
+clinvar_614,Oncogenic,10
+clinvar_615,VUS,3
+clinvar_88,VUS,1
+clinvar_616,VUS,4
+clinvar_617,Likely Oncogenic,9
+clinvar_618,Likely Oncogenic,9
+clinvar_619,Oncogenic,12
+clinvar_80,VUS,3
+clinvar_620,Oncogenic,11
+clinvar_286,VUS,2
+clinvar_752,VUS,2
+clinvar_661,VUS,4
+clinvar_621,Oncogenic,11
+clinvar_784,VUS,1
+clinvar_622,Oncogenic,12
+clinvar_623,Oncogenic,10
+clinvar_625,Oncogenic,10
+clinvar_626,Oncogenic,11
+clinvar_627,Oncogenic,11
+clinvar_628,Oncogenic,10

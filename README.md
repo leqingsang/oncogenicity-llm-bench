@@ -2,8 +2,6 @@
 
 Leqing Sang, Yunjin Wang, Yifeng Jiao, Sha Liu, Zhenzhen Niu, Tian Tang, Li Guo, and Ying Yu
 
-> **Repository status** — Only this README is currently available. The datasets, prompts, code, and prediction files listed below are planned for release.
-
 ## Overview
 
 How accurately can large language models (LLMs) classify somatic variants by oncogenicity? Does providing clinical guidelines improve their predictions?
@@ -72,7 +70,7 @@ The binary grouping applies only to this evaluation. A VUS remains clinically un
 
 We calculated macro-F1 as the unweighted mean of class-specific F1 scores across classes present in the reference labels. We retained missing or unmappable responses as invalid predictions. Each invalid prediction counted as a false negative for its reference class and as an error in overall accuracy. We also reported the proportion of responses with a valid category.
 
-## Planned repository structure
+## Repository structure
 
 ```text
 oncogenicity-llm-bench/
